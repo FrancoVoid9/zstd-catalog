@@ -383,6 +383,7 @@ button {
 
 .info {
   padding: 10px 12px 12px;
+  min-width: 0;
 }
 
 .title {
@@ -413,6 +414,12 @@ button {
   background: var(--tag-bg);
   color: var(--tag-text);
   border: 1px solid var(--line);
+
+  /* Evita que el texto se salga de la tarjeta */
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  box-sizing: border-box;
 }
 
 /* Etiqueta de formato */
