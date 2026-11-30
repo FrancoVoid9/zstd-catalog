@@ -1902,7 +1902,7 @@ function render() {
 
     const tags = [
       i.format ? { text: `Formato: ${i.format}`, className: 'format' } : null,
-      i.format === 'ZSTD' && i.ampr ? { text: `ampr-emu-ng ${i.ampr.replace(/^ampr-emu-ng\s*/i, '')}`, className: 'ampr' } : null,
+      i.ampr ? { text: i.format === 'ZSTD' ? `ampr-emu-ng ${i.ampr.replace(/^ampr-emu-ng\s*/i, '')}` : i.ampr.replace(/^ampr-emu-ng\s*/i, ''), className: 'ampr' } : null,
       i.firmware ? { text: i.firmware, className: 'firmware' } : null,
       i.credits ? { text: `Créditos: ${i.credits}`, className: 'credits' } : null,
       i.notes ? { text: `Notas: ${i.notes}`, className: 'notes' } : null
