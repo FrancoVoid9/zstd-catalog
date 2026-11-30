@@ -344,13 +344,6 @@ button {
   transform: translateY(-2px);
 }
 
-/* Permitir seleccionar texto dentro de las tarjetas */
-.card,
-.card * {
-  -webkit-user-select: text !important;
-  user-select: text !important;
-}
-
 .cover {
   position: relative;
   aspect-ratio: 3 / 4;
@@ -1946,27 +1939,7 @@ function render() {
   /* Eventos de las tarjetas */
   grid.querySelectorAll('.card').forEach(card => {
 
-    let seleccionando = false;
-
-    card.addEventListener('mousedown', () => {
-      seleccionando = false;
-    });
-
-    card.addEventListener('mousemove', () => {
-      if (window.getSelection().toString().length > 0) {
-        seleccionando = true;
-      }
-    });
-
     card.addEventListener('click', event => {
-
-      const selection = window.getSelection();
-
-      if (seleccionando || (selection && !selection.isCollapsed)) {
-        event.preventDefault();
-        event.stopPropagation();
-        return;
-      }
 
       const index = Number(card.dataset.index);
       const item = list[index];
