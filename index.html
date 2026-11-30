@@ -345,14 +345,15 @@ button {
 }
 
 /* Permitir seleccionar y copiar texto de las tarjetas */
-.card,
-.card .info,
-.card .title,
-.card .id,
-.card .tags,
-.card .tag {
-  user-select: text;
+.card {
   -webkit-user-select: text;
+  user-select: text;
+  cursor: pointer;
+}
+
+.card * {
+  -webkit-user-select: text;
+  user-select: text;
 }
 
 .cover {
@@ -1952,10 +1953,10 @@ function render() {
 
     card.addEventListener('click', event => {
 
-      // Permite seleccionar y copiar texto sin abrir los enlaces
       const selection = window.getSelection();
 
-      if (selection && !selection.isCollapsed) {
+      if (selection && selection.toString().length > 0) {
+        event.preventDefault();
         return;
       }
 
