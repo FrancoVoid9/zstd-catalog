@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA15508",
+      "title": "The Last of Us Part II Remastered Deluxe Edition",
+      "version": "v02.001.010",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
+      "description": "[PKG] FW: 4.xx+ | Sin DLC | Créditos: Jota Muñoz",
+      "sizeBytes": 107374182400,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/wy17K9JKD3"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA21567",
       "title": "ASTRO BOT",
       "version": "01.018.000",
