@@ -2,6 +2,55 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA06899",
+      "title": "TopSpin 2K25",
+      "version": "v01.015",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0618/f71bebb32d052cd04f6a092a16e682094634eb7d89f1c3bd.png",
+      "description": "[PKG] FW: 4.00+ | DLC integrado | Créditos: Jota Muñoz",
+      "sizeBytes": 32212254720,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/A9Gdp454lC"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA15508",
+      "title": "The Last of Us Part II Remastered Deluxe Edition",
+      "version": "v02.001.010",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
+      "description": "[PKG] FW: 4.xx+ | Sin DLC | Créditos: Jota Muñoz",
+      "sizeBytes": 107374182400,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/wy17K9JKD3"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA06732",
+      "title": "Teenage Mutant Ninja Turtles Shredder's Revenge",
+      "version": "v01.010",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/1710/vdngz6PlPHhX1JM06aTnuny6.png",
+      "description": "[PKG] FW: 4.00+ | 2 links, juego base y DLC | Créditos: Jota Muñoz",
+      "sizeBytes": 1073741824,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/2rzYaYvQu2"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/aXsXVQCWSl"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA21567",
       "title": "ASTRO BOT",
       "version": "01.018.000",
