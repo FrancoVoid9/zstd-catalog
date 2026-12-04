@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA94004",
+      "title": "Grand Theft Auto IV Complete Edition",
+      "version": "v01.015",
+      "posterUrl": "",
+      "description": "[PKG] FW: 4.xx+ | DLC integrado | Créditos: Jota Muñoz",
+      "sizeBytes": 16106127360,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/xEPpQfNqbt"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA06899",
       "title": "TopSpin 2K25",
       "version": "v01.015",
