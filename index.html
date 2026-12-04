@@ -694,6 +694,18 @@ button {
           aria-pressed="false">
     ZSTD
   </button>
+
+  <button type="button"
+          data-format="PORTS"
+          aria-pressed="false">
+    Ports
+  </button>
+
+  <button type="button"
+          data-format="other"
+          aria-pressed="false">
+    Otros
+  </button>
 </div>
 
 <main class="grid" id="grid"></main>
@@ -707,7 +719,7 @@ button {
    size    : tamaño del juego
    image   : ruta o URL de la portada (opcional)
    links   : ARRAY de enlaces
-   format  : formato del archivo (ZSTD o FPKG)
+   format  : formato del archivo (ZSTD, FPKG, Ports u otro)
    ampr    : versión de ampr-emu-ng
    firmware: versión mínima de firmware
    credits : nombre o usuario del colaborador
@@ -1848,6 +1860,11 @@ const formatButtons = document.querySelectorAll('.format-filter button');
 
 let selectedFormat = 'all';
 
+function categoriaFormato(formato) {
+  const f = String(formato ?? '').trim().toUpperCase();
+  return ['ZSTD', 'FPKG', 'PORTS'].includes(f) ? f : 'other';
+}
+
 /* ============ CAMBIO DE TEMA ============ */
 
 const themeToggle = document.getElementById('themeToggle');
@@ -2039,7 +2056,7 @@ function render() {
   let list = ITEMS.filter(i =>
     (
       selectedFormat === 'all' ||
-      i.format === selectedFormat
+      categoriaFormato(i.format) === selectedFormat
     ) &&
     (
       !q ||
@@ -2086,7 +2103,7 @@ function render() {
 
     const tags = [
       i.format ? { text: `Formato: ${i.format}`, className: 'format' } : null,
-      i.ampr ? { text: i.format === 'ZSTD' ? `ampr-emu-ng ${i.ampr.replace(/^ampr-emu-ng\s*/i, '')}` : i.ampr.replace(/^ampr-emu-ng\s*/i, ''), className: 'ampr' } : null,
+      i.ampr ? { text: categoriaFormato(i.format) === 'ZSTD' ? `ampr-emu-ng ${i.ampr.replace(/^ampr-emu-ng\s*/i, '')}` : i.ampr.replace(/^ampr-emu-ng\s*/i, ''), className: 'ampr' } : null,
       i.firmware ? { text: i.firmware, className: 'firmware' } : null,
       i.credits ? { text: `Créditos: ${i.credits}`, className: 'credits' } : null,
       i.notes ? { text: `Notas: ${i.notes}`, className: 'notes' } : null
