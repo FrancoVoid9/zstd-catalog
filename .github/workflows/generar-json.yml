@@ -1,0 +1,67 @@
+name: Actualizar catalogo JSON
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'index.html'
+      - 'generar-json.js'
+      - '.github/workflows/generar-json.yml'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-catalogo-json
+  cancel-in-progress: false
+
+jobs:
+  generar-catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - name: Generar y publicar catalogo.json
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for intento in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+
+            node generar-json.js
+
+            git add catalogo.json
+
+            if git diff --cached --quiet; then
+              echo "El catalogo ya esta actualizado."
+              exit 0
+            fi
+
+            git commit -m "Actualizar catalogo.json automaticamente"
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            echo "Reintentando por cambios simultaneos..."
+            sleep 3
+          done
+
+          echo "No se pudo publicar catalogo.json."
+          exit 1
