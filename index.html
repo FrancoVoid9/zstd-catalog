@@ -619,6 +619,100 @@ button {
     font-size: 13px;
   }
 }
+
+/* ============ EXPORTAR JSON ============ */
+
+.export-dropdown {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.export-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  list-style: none;
+  transition: border-color .15s, background .15s;
+}
+
+.export-btn::-webkit-details-marker {
+  display: none;
+}
+
+.export-btn:hover,
+.export-dropdown[open] .export-btn {
+  border-color: var(--accent);
+}
+
+.export-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 10001;
+  width: 100%;
+  padding: 7px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 1px rgba(79,140,255,.12),
+    0 10px 35px rgba(0,0,0,.55),
+    0 0 22px rgba(79,140,255,.18);
+  animation: menuAppear .16s ease-out;
+}
+
+.export-menu-title {
+  padding: 9px 7px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 5px;
+}
+
+.export-menu button {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  background: transparent;
+  color: var(--text);
+  border: none;
+  border-radius: 7px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .15s, color .15s;
+}
+
+.export-menu button:hover,
+.export-menu button:focus-visible {
+  background: var(--tag-bg);
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .header-actions {
+    flex-wrap: wrap;
+  }
+
+  .export-btn {
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+}
 </style>
 </head>
 
@@ -637,6 +731,24 @@ button {
 
   <!-- Switch de tema y botón de Facebook -->
   <div class="header-actions">
+    <details class="export-dropdown" id="exportDropdown">
+      <summary class="export-btn">
+        📥 Exportar JSON ▾
+      </summary>
+
+      <div class="export-menu">
+        <div class="export-menu-title">
+          Exportar catálogo
+        </div>
+
+        <button type="button" data-export-format="all">Todos</button>
+        <button type="button" data-export-format="FPKG">FPKG</button>
+        <button type="button" data-export-format="ZSTD">ZSTD</button>
+        <button type="button" data-export-format="PORTS">Ports</button>
+        <button type="button" data-export-format="other">Otros</button>
+      </div>
+    </details>
+
     <label class="theme-switch" aria-label="Cambiar tema">
       <input type="checkbox" id="themeToggle">
       <span class="switch-track"></span>
@@ -737,6 +849,7 @@ button {
 
 const ITEMS = [
   /* BOT:INICIO */
+
   { title: "Ghost of Yotei Complete Edition", id: "PPSA26344", version: "02.002", format: "FPKG", size: "122 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/2116/395b45219557497b6580e4ce372f8dea604ee5dd16f45da5.png",
     links: ["https://vikingfile.com/f/KeVP2w4yg1", "https://vikingfile.com/f/dsHAPsi75a"],
@@ -2211,6 +2324,204 @@ sortBtn.addEventListener('click', () => {
 
   render();
 
+});
+
+/* ============ EXPORTAR JSON ============ */
+
+const exportDropdown = document.getElementById('exportDropdown');
+
+const EXPORT_FORMATS = {
+  all:   { label: 'Todos', category: 'game' },
+  FPKG:  { label: 'FPKG',  category: 'fpkg' },
+  ZSTD:  { label: 'ZSTD',  category: 'zstd' },
+  PORTS: { label: 'Ports', category: 'ports' },
+  other: { label: 'Otros', category: 'game' }
+};
+
+/* Convertir el tamaño a bytes */
+function sizeToBytes(size) {
+  const match = String(size ?? '').trim().match(
+    /^(\d+(?:[.,]\d+)?)\s*(B|KB|MB|GB|TB|KiB|MiB|GiB|TiB)?$/i
+  );
+
+  if (!match) return null;
+
+  const number = Number(match[1].replace(',', '.'));
+  const unit = (match[2] || 'GB').toUpperCase();
+
+  const units = {
+    B: 1,
+    KB: 1024,
+    KIB: 1024,
+    MB: 1024 ** 2,
+    MIB: 1024 ** 2,
+    GB: 1024 ** 3,
+    GIB: 1024 ** 3,
+    TB: 1024 ** 4,
+    TIB: 1024 ** 4
+  };
+
+  const bytes = Math.round(number * units[unit]);
+
+  return Number.isSafeInteger(bytes) && bytes >= 0
+    ? bytes
+    : null;
+}
+
+/* Identificar el servidor de descarga */
+function downloadLinkName(url) {
+  try {
+    const hostname = new URL(url, location.href)
+      .hostname
+      .toLowerCase()
+      .replace(/^www\./, '');
+
+    const servers = {
+      'vikingfile.com': 'VikingFile',
+      'vik1ngfile.site': 'VikingFile',
+      'vik1ngf1le.online': 'VikingFile',
+      'gofile.io': 'GoFile',
+      'mega.nz': 'MEGA',
+      'mega.co.nz': 'MEGA',
+      'mediafire.com': 'MediaFire',
+      'drive.google.com': 'Google Drive',
+      '1fichier.com': '1fichier',
+      'pixeldrain.com': 'Pixeldrain',
+      'terabox.com': 'TeraBox',
+      'dropbox.com': 'Dropbox'
+    };
+
+    return servers[hostname] || hostname;
+
+  } catch {
+    return 'Enlace';
+  }
+}
+
+/* Construir la descripción */
+function exportDescription(item) {
+  const format = String(item.format ?? '').trim();
+  const firmware = String(item.firmware ?? '').trim();
+  const notes = String(item.notes ?? '').trim();
+  const credits = String(item.credits ?? '').trim();
+
+  const parts = [];
+
+  const first = [
+    format ? `[${format.toUpperCase()}]` : '',
+    firmware ? `FW: ${firmware}` : ''
+  ].filter(Boolean).join(' ');
+
+  if (first) parts.push(first);
+  if (notes) parts.push(notes);
+  if (credits) parts.push(`Créditos: ${credits}`);
+
+  return parts.join(' | ');
+}
+
+/* Obtener una URL de portada utilizable */
+function exportPosterUrl(image) {
+  const url = String(image ?? '').trim();
+
+  if (!url) return '';
+
+  return safeUrl(url) || '';
+}
+
+/* Exportar la categoría seleccionada */
+function exportCatalog(format) {
+  const config = EXPORT_FORMATS[format];
+
+  if (!config) return;
+
+  const items = ITEMS.filter(item =>
+    format === 'all' ||
+    categoriaFormato(item.format) === format
+  );
+
+  const invalidSizes = items.filter(item =>
+    sizeToBytes(item.size) === null
+  );
+
+  if (invalidSizes.length) {
+    alert(
+      'No se pudo exportar el catálogo. ' +
+      'Los siguientes juegos tienen un tamaño inválido:\n\n' +
+      invalidSizes.map(item =>
+        `${item.title} (${item.id}): ${item.size}`
+      ).join('\n')
+    );
+
+    return;
+  }
+
+  const catalog = {
+    name: `Catálogo PS5 jailbreak - ${config.label}`,
+
+    packages: items.map(item => ({
+      titleId: String(item.id ?? ''),
+      title: String(item.title ?? ''),
+      version: String(item.version ?? ''),
+      posterUrl: exportPosterUrl(item.image),
+      description: exportDescription(item),
+      sizeBytes: sizeToBytes(item.size),
+      category: config.category,
+
+      downloadLinks: (
+        Array.isArray(item.links) ? item.links : []
+      )
+        .filter(url => safeUrl(url))
+        .map(url => ({
+          name: downloadLinkName(url),
+          url: url
+        }))
+    }))
+  };
+
+  const json = JSON.stringify(catalog, null, 2);
+
+  const blob = new Blob([json], {
+    type: 'application/json;charset=utf-8'
+  });
+
+  const url = URL.createObjectURL(blob);
+
+  const link = document.createElement('a');
+
+  link.href = url;
+  link.download = `catalogo-${config.label}.json`;
+
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+
+  setTimeout(() => {
+    URL.revokeObjectURL(url);
+  }, 30000);
+}
+
+/* Eventos del menú de exportación */
+exportDropdown.querySelectorAll('[data-export-format]')
+  .forEach(button => {
+    button.addEventListener('click', () => {
+      exportDropdown.open = false;
+      exportCatalog(button.dataset.exportFormat);
+    });
+  });
+
+/* Cerrar el menú al hacer clic fuera */
+document.addEventListener('click', event => {
+  if (!exportDropdown.contains(event.target)) {
+    exportDropdown.open = false;
+  }
+});
+
+/* Cerrar el menú con Escape */
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && exportDropdown.open) {
+    exportDropdown.open = false;
+    exportDropdown.querySelector('summary').focus();
+  }
 });
 
 /* ============ INICIAR CATÁLOGO ============ */
