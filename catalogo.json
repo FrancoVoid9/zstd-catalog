@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA05925",
+      "title": "Anno Mutationem",
+      "version": "1.200.100",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2803/bHb9XyzZTghVpitXJznJINjN.jpg",
+      "description": "[PKG] FW: 12.xx+ | Sin DLC | Créditos: Lui Re",
+      "sizeBytes": 10146860237,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/Wgpioah9Vr"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA94004",
       "title": "Grand Theft Auto IV Complete Edition",
       "version": "v01.015",
