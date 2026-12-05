@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA32193",
+      "title": "The Adventures of Elliot The Millennium Tales",
+      "version": "v01.100.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/b5a499582e76829925ef74ec1b9b11b7068c93267dfb429b.jpg",
+      "description": "[ZSTD] FW: 11xx | Créditos: Raymond",
+      "sizeBytes": 15354508083,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/Tmbyhpg8QA"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA05925",
       "title": "Anno Mutationem",
       "version": "1.200.100",
