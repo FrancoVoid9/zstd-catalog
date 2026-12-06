@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold Edición Deluxe",
+      "version": "(v01.000.000)",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/a1848584c4116a3c173d2f03bf7abfc8bb34bfc47cbda507.jpg",
+      "description": "[ZSTD] FW: 12.xx+ | Descomprimir y copiar lo de la carpeta en data/homebrew de tu almacenamiento interno, DLCs instalar como PKG normal, montar con shadowmount plus y a jugar! | Créditos: Edy Contreras",
+      "sizeBytes": 27090506220,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/JiZlIBRVME"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/8hoe0c2Kw2"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA32193",
       "title": "The Adventures of Elliot The Millennium Tales",
       "version": "v01.100.000",
