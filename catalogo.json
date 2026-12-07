@@ -55,21 +55,6 @@
       ]
     },
     {
-      "titleId": "PPSA13197-2",
-      "title": "PRUEBA WEB",
-      "version": "1.00",
-      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2211/a66e399e454256181c758f156c1bdeeb7dae40e21fb92504.jpg",
-      "description": "[ZSTD] FW: 4.xx+ | Prueba de integración web | Créditos: TEST",
-      "sizeBytes": 5368709120,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "example.com",
-          "url": "https://example.com/"
-        }
-      ]
-    },
-    {
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold Edición Deluxe",
       "version": "(v01.000.000)",
