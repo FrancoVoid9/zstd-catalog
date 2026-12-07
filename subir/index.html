@@ -634,6 +634,18 @@
       }
     }
 
+  
+    /* Formulario de aportes: conserva las variables y colores existentes. */
+    [hidden] { display: none !important; }
+    .web-fields { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:20px; }
+    .web-fields label {display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:650;min-width:0;}
+    .web-fields input,.web-fields textarea {width:100%;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-weight:400;}
+    .web-fields textarea {resize:vertical;min-height:70px;}
+    .web-full {grid-column:1/-1;}
+    .web-options {display:flex;align-items:flex-start;gap:8px;margin:14px 0;color:var(--muted);font-size:13px;}
+    #webStatus {white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;}
+    @media(max-width:600px){.web-fields{grid-template-columns:1fr;}}
+
   </style>
 </head>
 
@@ -694,11 +706,30 @@
 
         <h2>Comparte tus juegos</h2>
 
-        <p>Selecciona un archivo para subirlo a la comunidad. La carga se realiza directamente a la cuenta premium de VikingFile y al terminar recibirás un enlace para compartir.</p>
+        <p>Completa los datos del aporte y selecciona el archivo. La carga se realiza directamente a VikingFile y el aporte se registra en el catálogo.</p>
 
       </section>
 
       <section class="card" aria-label="Formulario de subida">
+
+
+        <form id="webForm" onsubmit="return false">
+          <h3 style="margin:0 0 15px">Datos del aporte</h3>
+          <p class="status" style="margin-bottom:15px">Los campos marcados con * son obligatorios. El ID final se asigna automáticamente.</p>
+          <div class="web-fields">
+            <label class="web-full">Nombre *<input id="web_title" maxlength="100" minlength="2" required placeholder="Nombre del juego"></label>
+            <label>ID original *<input id="web_id" required maxlength="9" pattern="[Pp][Pp][Ss][Aa][0-9]{5}" placeholder="PPSA12345" autocapitalize="characters"></label>
+            <label>Versión *<input id="web_version" maxlength="20" required placeholder="v01.000.000"></label>
+            <label>Formato *<input id="web_format" maxlength="512" required list="webFormats" placeholder="ZSTD, FPKG, Ports u otro"><datalist id="webFormats"><option value="ZSTD"><option value="FPKG"><option value="Ports"><option value="PKG"><option value="LZ4"></datalist></label>
+            <label>Tamaño del juego *<input id="web_size" required placeholder="15.5 GB (sin unidad = GB)"></label>
+            <label>AMPR (opcional)<input id="web_ampr" maxlength="30" placeholder="0.4.1"></label>
+            <label>Firmware *<input id="web_firmware" maxlength="30" required placeholder="4.xx+"></label>
+            <label class="web-full">Créditos *<input id="web_credits" maxlength="100" required placeholder="Tu nombre o alias"></label>
+            <label class="web-full">Notas (opcional)<textarea id="web_notes" maxlength="300" rows="3"></textarea></label>
+            <label class="web-full">Links * (automáticos)<textarea id="webLinks" readonly rows="2" placeholder="Se completará al finalizar la subida"></textarea></label>
+          </div>
+          <label class="web-options"><input type="checkbox" id="moreFiles"> Este aporte tiene más archivos: no publicar todavía al terminar esta subida.</label>
+        </form>
 
         <div class="dropzone" id="dropzone">
 
@@ -745,7 +776,7 @@
 
           <span class="chip">Un archivo por carga</span>
 
-          <span class="chip">Sin limite de tamaño</span>
+          <span class="chip">Sin límite de tamaño impuesto por la página</span>
 
           <span class="chip">Si el juego esta en varias partes, sube una por una</span>
 
@@ -794,7 +825,7 @@
 
           <h3>¡Archivo subido correctamente!</h3>
 
-          <p>Tu archivo ya está disponible en VikingFile. Copia el enlace público para compartirlo.</p>
+          <p>Tu archivo ya está disponible en VikingFile. Puedes copiar el último enlace público; todos los enlaces aparecen en la plantilla.</p>
 
           <div class="link-row">
 
@@ -813,6 +844,14 @@
 
         </div>
 
+        <p id="webStatus" class="status" aria-live="polite"></p>
+        <p id="webStorageWarning" class="status" hidden>No se pudo guardar el borrador en este navegador. Mantén esta pestaña abierta y copia los enlaces como respaldo.</p>
+        <div class="actions">
+          <button class="btn secondary" id="retryComplete" type="button" hidden>Reintentar finalización</button>
+          <button class="btn primary" id="publishButton" type="button" hidden>Publicar aporte</button>
+          <button class="btn secondary" id="newContribution" type="button" hidden>Nuevo aporte</button>
+        </div>
+
         <div class="notice">
           Mantén esta pestaña abierta mientras se realiza la subida. Los archivos grandes pueden tardar bastante, dependiendo de tu conexión.
         </div>
@@ -829,7 +868,6 @@
     "use strict";
 
     const WORKER_URL = "https://prueba-vikingfile.yared-cf.workers.dev";
-    const MAX_FILE_SIZE = 200_000_000_000;
     const PARALLEL_UPLOADS = 2;
 
     // Se utiliza la misma clave de tema que el catálogo.
@@ -962,7 +1000,7 @@
 
       $("errorBox").textContent = "";
 
-      $("resultBox").classList.remove("visible");
+      if (!draft.receipts.length) $("resultBox").classList.remove("visible");
 
     }
 
@@ -987,7 +1025,7 @@
 
     function setFile(file) {
 
-      if (uploading) return;
+      if (uploading || publishing || draft.locked || draft.completion || draft.published || draft.receipts.length >= 10) return;
 
       clearMessages();
 
@@ -1008,20 +1046,6 @@
         selectedFile = null;
 
         showError("El archivo está vacío.");
-
-        $("selectedFile").classList.remove("visible");
-
-        uploadButton.disabled = true;
-
-        return;
-
-      }
-
-      if (selectedFile.size > MAX_FILE_SIZE) {
-
-        selectedFile = null;
-
-        showError("El archivo supera el límite de 200 GB.");
 
         $("selectedFile").classList.remove("visible");
 
@@ -1149,11 +1173,14 @@
 
     uploadButton.addEventListener("click", async () => {
 
-      if (!selectedFile || uploading) return;
+      if (!selectedFile || uploading || publishing || draft.locked || draft.completion || draft.published || draft.receipts.length >= 10) return;
 
+      if (!webForm.reportValidity()) return;
       const file = selectedFile;
+      const hasMore = $('moreFiles').checked;
 
       uploading = true;
+      renderDraft();
 
       uploadButton.disabled = true;
 
@@ -1173,6 +1200,7 @@
 
       try {
 
+        await validateWebForm();
         // Crear sesión; el secreto de la cuenta permanece en Cloudflare.
 
         const session = await fetchJson(`${WORKER_URL}/start`, {
@@ -1440,44 +1468,10 @@
           "Todas las partes se subieron. VikingFile está ensamblando el archivo."
         );
 
-        const result = await fetchJson(`${WORKER_URL}/complete`, {
-
-          method: "POST",
-
-          headers: {
-            "Content-Type": "application/json"
-          },
-
-          body: JSON.stringify({
-            token: session.token,
-            parts
-          })
-
-        });
-
-        if (
-          !result.url ||
-          typeof result.url !== "string" ||
-          !/^https:\/\/vikingfile\.com\//i.test(result.url)
-        ) {
-
-          throw new Error(
-            "VikingFile no devolvió un enlace público válido."
-          );
-
-        }
-
-        $("publicLink").value = result.url;
-
-        $("resultBox").classList.add("visible");
-
-        setProgress(
-          100,
-          "Carga completada",
-          "Tu archivo está listo para compartir."
-        );
-
-        $("copyButton").textContent = "Copiar enlace";
+        // Persistir ETags antes de finalizar; permite recuperar una respuesta perdida.
+        draft.completion={token:session.token,parts,more:hasMore};
+        persistDraft();
+        await finishWebUpload();
 
       } catch (error) {
 
@@ -1486,21 +1480,18 @@
           "Ocurrió un error durante la subida."
         );
 
-        setProgress(
-          0,
-          "No se pudo completar la carga",
-          "Revisa el mensaje de error. Puedes volver a intentarlo."
-        );
+        if (draft.completion) {
+          webStatus('Las partes se enviaron. Reintenta la finalización sin volver a transferir el archivo.');
+          setProgress(100,'Finalización pendiente','Reintenta la finalización de VikingFile.');
+        } else {
+          setProgress(0,"No se pudo completar la carga","Revisa el mensaje de error. Puedes volver a intentarlo.");
+        }
 
       } finally {
 
         uploading = false;
 
-        chooseButton.disabled = false;
-
-        $("removeButton").disabled = false;
-
-        uploadButton.disabled = !selectedFile;
+        renderDraft();
 
       }
 
@@ -1539,6 +1530,142 @@
       }, 2200);
 
     });
+
+    /* REGISTRO WEB: no modifica la transferencia multipart. */
+    const WEB_DRAFT_KEY = 'zstd-catalog:web-aporte:v1';
+    const webFields = ['title','id','version','format','size','ampr','firmware','credits','notes'];
+    const webForm = $('webForm');
+    let draft = {fields:null, receipts:[], completion:null, locked:false, published:false, id:null};
+    let publishing = false;
+    let storageFailed = false;
+    let checkTimer = null;
+    let autoChecks = 0;
+    function schedulePublicationCheck() {
+      clearTimeout(checkTimer);
+      if (!draft.id || draft.published || draft.completion || !draft.locked || autoChecks >= 10) return;
+      checkTimer = setTimeout(() => {
+        if (document.hidden) { schedulePublicationCheck(); return; }
+        autoChecks++;
+        publishWeb();
+      }, 60000);
+    }
+    function persistDraft() {
+      try { localStorage.setItem(WEB_DRAFT_KEY,JSON.stringify(draft)); storageFailed=false; }
+      catch { storageFailed=true; }
+    }
+    function readFields() {
+      return Object.fromEntries(webFields.map(k=>[k,$('web_'+k).value]));
+    }
+    function restoreFields(fields) {
+      if (!fields) return;
+      for (const k of webFields) $('web_'+k).value=fields[k]??'';
+    }
+    function renderDraft() {
+      const busy=uploading||publishing;
+      const locked=draft.locked||!!draft.completion||draft.published;
+      for (const k of webFields) $('web_'+k).disabled=busy||locked;
+      $('moreFiles').disabled=busy||locked;
+      chooseButton.disabled=busy||locked||draft.receipts.length>=10;
+      $('removeButton').disabled=busy||locked;
+      uploadButton.disabled=busy||locked||!selectedFile||draft.receipts.length>=10;
+      $('webLinks').value=draft.receipts.map(x=>x.url).join('\n');
+      const last=draft.receipts.at(-1);
+      const backup=draft.completion?.backupUrl;
+      if (backup||last) {
+        $('publicLink').value=backup||last.url;
+        $('resultBox').classList.add('visible');
+      } else {
+        $('publicLink').value=''; $('resultBox').classList.remove('visible');
+      }
+      $('retryComplete').hidden=!draft.completion;
+      $('retryComplete').disabled=busy;
+      $('publishButton').hidden=!draft.receipts.length||!!draft.completion||draft.published;
+      $('publishButton').disabled=busy;
+      $('publishButton').textContent=draft.locked?'Reintentar registro / comprobar publicación':'Publicar aporte';
+      $('newContribution').hidden=!draft.receipts.length&&!draft.completion&&!draft.locked;
+      $('newContribution').disabled=busy;
+      $('newContribution').textContent=draft.published?'Nuevo aporte':'Descartar borrador';
+      $('webStorageWarning').hidden=!storageFailed;
+    }
+    function webStatus(message) { $('webStatus').textContent=message; }
+    function webRequest(path,body) {
+      return fetchJson(`${WORKER_URL}${path}`, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+    }
+    async function validateWebForm() {
+      if (!webForm.reportValidity()) throw new Error('Revisa los campos obligatorios.');
+      const data=await webRequest('/validate',{fields:readFields()});
+      if (!data.fields) throw new Error('El servidor no validó la plantilla.');
+      draft.fields=data.fields;
+      restoreFields(data.fields);
+    }
+    function clearSelectedFile() {
+      selectedFile=null; fileInput.value='';
+      $('selectedFile').classList.remove('visible');
+    }
+    async function publishWeb() {
+      if (publishing||draft.published||draft.completion||!draft.receipts.length) return;
+      publishing=true;
+      try {
+        if (!draft.locked) { await validateWebForm(); draft.locked=true; persistDraft(); }
+        renderDraft();
+        webStatus('Archivo(s) subido(s). Registrando en D1…');
+        const result=await webRequest('/publish',{fields:draft.fields,receipts:draft.receipts.map(x=>x.receipt)});
+        if (!result.registered) throw new Error('No se pudo confirmar el registro.');
+        draft.id=result.id;
+        draft.published=result.published===true;
+        persistDraft();
+        webStatus(`D1: guardado · ID: ${result.id} · Formato: ${result.format}. ${draft.published?'GitHub: confirmado. GitHub Pages y catalogo.json se actualizarán mediante sus procesos habituales.':'GitHub: pendiente. '+(result.message||'Puedes comprobar la publicación sin volver a subir los archivos.')}`);
+      } catch (error) {
+        webStatus('Los enlaces se conservan. '+(error.message||'No se pudo confirmar el registro.')+' Reintenta desde aquí, sin subir de nuevo.');
+      } finally { publishing=false; renderDraft(); schedulePublicationCheck(); }
+    }
+    async function finishWebUpload() {
+      if (!draft.completion) throw new Error('No hay sesión pendiente de finalizar.');
+      const result=await webRequest('/complete', {token:draft.completion.token,parts:draft.completion.parts});
+      if (typeof result.url!=='string'||!/^https:\/\/vikingfile\.com\//i.test(result.url)) throw new Error('VikingFile no devolvió un enlace público válido.');
+      // Conserva el enlace incluso si se desplegó por error el Worker antiguo.
+      if (!result.receipt) {
+        draft.completion.backupUrl=result.url; persistDraft(); renderDraft();
+        throw new Error('Se obtuvo el enlace, pero falta el comprobante del Worker actualizado. Copia el enlace como respaldo.');
+      }
+      const more=draft.completion.more;
+      draft.receipts.push({url:result.url,receipt:result.receipt});
+      draft.completion=null;
+      persistDraft();
+      clearSelectedFile();
+      renderDraft();
+      $('copyButton').textContent='Copiar enlace';
+      setProgress(100,'Archivo subido correctamente','Tu archivo está disponible en VikingFile.');
+      webStatus(`${draft.receipts.length} archivo(s) completado(s).`);
+      if (!more||draft.receipts.length===10) await publishWeb();
+      else webStatus('Archivo completado. Selecciona la siguiente parte o pulsa Publicar aporte.');
+    }
+    $('publishButton').addEventListener('click',()=>{autoChecks=0;publishWeb();});
+    $('retryComplete').addEventListener('click',async()=>{
+      if(uploading||publishing||!draft.completion)return;
+      uploading=true; renderDraft();
+      try {await finishWebUpload();}
+      catch(e){webStatus('Finalización pendiente: '+e.message);}
+      finally {uploading=false;renderDraft();}
+    });
+    $('newContribution').addEventListener('click',()=>{
+      if(uploading||publishing)return;
+      if(!draft.published&&!confirm('¿Descartar el borrador? Los archivos ya subidos seguirán en VikingFile y un registro D1 que ya exista no se eliminará.'))return;
+      clearTimeout(checkTimer); autoChecks=0;
+      draft={fields:null,receipts:[],completion:null,locked:false,published:false,id:null};
+      webForm.reset(); clearSelectedFile();
+      $('progressArea').classList.remove('visible'); $('errorBox').classList.remove('visible');
+      webStatus(''); persistDraft(); renderDraft();
+    });
+    try {
+      const saved=JSON.parse(localStorage.getItem(WEB_DRAFT_KEY)||'null');
+      if(saved&&Array.isArray(saved.receipts)&&saved.receipts.length<=10) { draft=saved; restoreFields(draft.fields); }
+    } catch { storageFailed=true; }
+    if(draft.published) webStatus(`Aporte ${draft.id||''} publicado en GitHub. Puedes iniciar otro aporte.`);
+    else if(draft.completion) webStatus('Hay una transferencia terminada pendiente de confirmar con VikingFile. Reintenta la finalización.');
+    else if(draft.id) webStatus(`Aporte ${draft.id} registrado en D1. Comprobando publicación pendiente en GitHub.`);
+    else if(draft.receipts.length) webStatus(`Se recuperaron ${draft.receipts.length} archivo(s). Puedes continuar sin volver a subirlos.`);
+    renderDraft(); schedulePublicationCheck();
 
   </script>
 
