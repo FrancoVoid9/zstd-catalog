@@ -706,7 +706,7 @@
 
         <h2>Comparte tus juegos</h2>
 
-        <p>Completa los datos del aporte y selecciona el archivo. La carga se realiza directamente a VikingFile y el aporte se registra en el catálogo.</p>
+        <p>Completa los datos del aporte y selecciona el archivo o introduce enlaces de descarga existentes. El aporte se registra automáticamente en el catálogo.</p>
 
       </section>
 
@@ -726,11 +726,13 @@
             <label>Firmware *<input id="web_firmware" maxlength="30" required placeholder="4.xx+"></label>
             <label class="web-full">Créditos *<input id="web_credits" maxlength="100" required placeholder="Tu nombre o alias"></label>
             <label class="web-full">Notas (opcional)<textarea id="web_notes" maxlength="300" rows="3"></textarea></label>
-            <label class="web-full">Links * (automáticos)<textarea id="webLinks" readonly rows="2" placeholder="Se completará al finalizar la subida"></textarea></label>
+            <label class="web-full"><span id="webLinksLabel">Links * (automáticos)</span><textarea id="webLinks" readonly rows="2" placeholder="Se completará al finalizar la subida"></textarea><span class="status" id="manualHelp" hidden>Introduce enlaces HTTP o HTTPS separados por comas o saltos de línea. Máximo 10.</span></label>
           </div>
-          <label class="web-options"><input type="checkbox" id="moreFiles"> Este aporte tiene más archivos: no publicar todavía al terminar esta subida.</label>
+          <label class="web-options"><input type="checkbox" id="manualMode"> Ya tengo los enlaces de descarga</label>
+          <label class="web-options" id="moreFilesOption"><input type="checkbox" id="moreFiles"> Este aporte tiene más archivos: no publicar todavía al terminar esta subida.</label>
         </form>
 
+        <div id="uploadControls">
         <div class="dropzone" id="dropzone">
 
           <div class="upload-icon" aria-hidden="true">⇧</div>
@@ -819,6 +821,7 @@
 
         </div>
 
+        </div><!-- uploadControls -->
         <div class="error" id="errorBox" role="alert"></div>
 
         <div class="result" id="resultBox">
@@ -852,7 +855,7 @@
           <button class="btn secondary" id="newContribution" type="button" hidden>Nuevo aporte</button>
         </div>
 
-        <div class="notice">
+        <div class="notice" id="uploadNotice">
           Mantén esta pestaña abierta mientras se realiza la subida. Los archivos grandes pueden tardar bastante, dependiendo de tu conexión.
         </div>
 
@@ -1025,7 +1028,7 @@
 
     function setFile(file) {
 
-      if (uploading || publishing || draft.locked || draft.completion || draft.published || draft.receipts.length >= 10) return;
+      if (draft.manual || uploading || publishing || draft.locked || draft.completion || draft.published || draft.receipts.length >= 10) return;
 
       clearMessages();
 
@@ -1173,7 +1176,7 @@
 
     uploadButton.addEventListener("click", async () => {
 
-      if (!selectedFile || uploading || publishing || draft.locked || draft.completion || draft.published || draft.receipts.length >= 10) return;
+      if (draft.manual || !selectedFile || uploading || publishing || draft.locked || draft.completion || draft.published || draft.receipts.length >= 10) return;
 
       if (!webForm.reportValidity()) return;
       const file = selectedFile;
@@ -1535,7 +1538,8 @@
     const WEB_DRAFT_KEY = 'zstd-catalog:web-aporte:v1';
     const webFields = ['title','id','version','format','size','ampr','firmware','credits','notes'];
     const webForm = $('webForm');
-    let draft = {fields:null, receipts:[], completion:null, locked:false, published:false, id:null};
+    const emptyDraft = () => ({fields:null, receipts:[], completion:null, locked:false, published:false, id:null, manual:false, manualLinks:"", requestId:null});
+    let draft = emptyDraft();
     let publishing = false;
     let storageFailed = false;
     let checkTimer = null;
@@ -1564,11 +1568,22 @@
       const busy=uploading||publishing;
       const locked=draft.locked||!!draft.completion||draft.published;
       for (const k of webFields) $('web_'+k).disabled=busy||locked;
-      $('moreFiles').disabled=busy||locked;
+      const manual=!!draft.manual;
+      $('manualMode').checked=manual;
+      $('manualMode').disabled=busy||locked||draft.receipts.length>0;
+      $('moreFilesOption').hidden=manual;
+      $('uploadControls').hidden=manual;
+      $('uploadNotice').hidden=manual;
+      $('manualHelp').hidden=!manual;
+      $('webLinksLabel').textContent=manual?'Links * (manuales)':'Links * (automáticos)';
+      $('webLinks').readOnly=!manual||busy||locked;
+      $('webLinks').required=manual;
+      $('webLinks').placeholder=manual?'https://vikingfile.com/f/...\nhttps://gofile.io/d/...':'Se completará al finalizar la subida';
+      $('moreFiles').disabled=busy||locked||manual;
       chooseButton.disabled=busy||locked||draft.receipts.length>=10;
       $('removeButton').disabled=busy||locked;
       uploadButton.disabled=busy||locked||!selectedFile||draft.receipts.length>=10;
-      $('webLinks').value=draft.receipts.map(x=>x.url).join('\n');
+      $('webLinks').value=manual?(draft.manualLinks||''):draft.receipts.map(x=>x.url).join('\n');
       const last=draft.receipts.at(-1);
       const backup=draft.completion?.backupUrl;
       if (backup||last) {
@@ -1579,10 +1594,10 @@
       }
       $('retryComplete').hidden=!draft.completion;
       $('retryComplete').disabled=busy;
-      $('publishButton').hidden=!draft.receipts.length||!!draft.completion||draft.published;
+      $('publishButton').hidden=(!manual&&!draft.receipts.length)||!!draft.completion||draft.published;
       $('publishButton').disabled=busy;
       $('publishButton').textContent=draft.locked?'Reintentar registro / comprobar publicación':'Publicar aporte';
-      $('newContribution').hidden=!draft.receipts.length&&!draft.completion&&!draft.locked;
+      $('newContribution').hidden=!manual&&!draft.receipts.length&&!draft.completion&&!draft.locked;
       $('newContribution').disabled=busy;
       $('newContribution').textContent=draft.published?'Nuevo aporte':'Descartar borrador';
       $('webStorageWarning').hidden=!storageFailed;
@@ -1593,30 +1608,42 @@
     }
     async function validateWebForm() {
       if (!webForm.reportValidity()) throw new Error('Revisa los campos obligatorios.');
-      const data=await webRequest('/validate',{fields:readFields()});
+      const fields=readFields();
+      if (draft.manual) { draft.fields=fields; renderDraft(); }
+      const data=await webRequest('/validate',{fields,...(draft.manual?{mode:'manual',manualLinks:draft.manualLinks}:{})});
       if (!data.fields) throw new Error('El servidor no validó la plantilla.');
       draft.fields=data.fields;
       restoreFields(data.fields);
+      if (draft.manual) {
+        if (!Array.isArray(data.links)||!data.links.length) throw new Error('El servidor no validó los enlaces.');
+        draft.manualLinks=data.links.join('\n');
+      }
     }
     function clearSelectedFile() {
       selectedFile=null; fileInput.value='';
       $('selectedFile').classList.remove('visible');
     }
     async function publishWeb() {
-      if (publishing||draft.published||draft.completion||!draft.receipts.length) return;
+      if (publishing||draft.published||draft.completion||(!draft.manual&&!draft.receipts.length)) return;
+      if (uploading&&draft.manual) return;
       publishing=true;
       try {
-        if (!draft.locked) { await validateWebForm(); draft.locked=true; persistDraft(); }
+        if (!draft.locked) {
+          if (draft.manual) draft.manualLinks=$('webLinks').value;
+          await validateWebForm();
+          if (draft.manual && !draft.requestId) draft.requestId=crypto.randomUUID();
+          draft.locked=true; persistDraft();
+        }
         renderDraft();
-        webStatus('Archivo(s) subido(s). Registrando en D1…');
-        const result=await webRequest('/publish',{fields:draft.fields,receipts:draft.receipts.map(x=>x.receipt)});
+        webStatus(draft.manual?'Enlaces validados. Registrando en D1…':'Archivo(s) subido(s). Registrando en D1…');
+        const result=await webRequest('/publish',{fields:draft.fields,...(draft.manual?{mode:'manual',requestId:draft.requestId,manualLinks:draft.manualLinks}:{receipts:draft.receipts.map(x=>x.receipt)})});
         if (!result.registered) throw new Error('No se pudo confirmar el registro.');
         draft.id=result.id;
         draft.published=result.published===true;
         persistDraft();
         webStatus(`D1: guardado · ID: ${result.id} · Formato: ${result.format}. ${draft.published?'GitHub: confirmado. GitHub Pages y catalogo.json se actualizarán mediante sus procesos habituales.':'GitHub: pendiente. '+(result.message||'Puedes comprobar la publicación sin volver a subir los archivos.')}`);
       } catch (error) {
-        webStatus('Los enlaces se conservan. '+(error.message||'No se pudo confirmar el registro.')+' Reintenta desde aquí, sin subir de nuevo.');
+        webStatus('Los enlaces se conservan. '+(error.message||'No se pudo confirmar el registro.')+(draft.manual?' Corrige los datos si es necesario o reintenta el registro.':' Reintenta desde aquí, sin subir de nuevo.'));
       } finally { publishing=false; renderDraft(); schedulePublicationCheck(); }
     }
     async function finishWebUpload() {
@@ -1640,6 +1667,20 @@
       if (!more||draft.receipts.length===10) await publishWeb();
       else webStatus('Archivo completado. Selecciona la siguiente parte o pulsa Publicar aporte.');
     }
+    $('manualMode').addEventListener('change',()=>{
+      if(uploading||publishing||draft.locked||draft.completion||draft.published||draft.receipts.length) { renderDraft(); return; }
+      draft.manual=$('manualMode').checked;
+      draft.fields=readFields();
+      draft.manualLinks=''; draft.requestId=null;
+      clearSelectedFile();
+      $('moreFiles').checked=false;
+      $('progressArea').classList.remove('visible'); $('errorBox').classList.remove('visible');
+      webStatus(''); persistDraft(); renderDraft();
+    });
+    webForm.addEventListener('input',()=>{
+      if (!draft.manual||draft.locked||uploading||publishing) return;
+      draft.fields=readFields(); draft.manualLinks=$('webLinks').value; persistDraft();
+    });
     $('publishButton').addEventListener('click',()=>{autoChecks=0;publishWeb();});
     $('retryComplete').addEventListener('click',async()=>{
       if(uploading||publishing||!draft.completion)return;
@@ -1652,19 +1693,20 @@
       if(uploading||publishing)return;
       if(!draft.published&&!confirm('¿Descartar el borrador? Los archivos ya subidos seguirán en VikingFile y un registro D1 que ya exista no se eliminará.'))return;
       clearTimeout(checkTimer); autoChecks=0;
-      draft={fields:null,receipts:[],completion:null,locked:false,published:false,id:null};
+      draft=emptyDraft();
       webForm.reset(); clearSelectedFile();
       $('progressArea').classList.remove('visible'); $('errorBox').classList.remove('visible');
       webStatus(''); persistDraft(); renderDraft();
     });
     try {
       const saved=JSON.parse(localStorage.getItem(WEB_DRAFT_KEY)||'null');
-      if(saved&&Array.isArray(saved.receipts)&&saved.receipts.length<=10) { draft=saved; restoreFields(draft.fields); }
+      if(saved&&Array.isArray(saved.receipts)&&saved.receipts.length<=10) { draft={...emptyDraft(),...saved}; restoreFields(draft.fields); }
     } catch { storageFailed=true; }
     if(draft.published) webStatus(`Aporte ${draft.id||''} publicado en GitHub. Puedes iniciar otro aporte.`);
     else if(draft.completion) webStatus('Hay una transferencia terminada pendiente de confirmar con VikingFile. Reintenta la finalización.');
     else if(draft.id) webStatus(`Aporte ${draft.id} registrado en D1. Comprobando publicación pendiente en GitHub.`);
     else if(draft.receipts.length) webStatus(`Se recuperaron ${draft.receipts.length} archivo(s). Puedes continuar sin volver a subirlos.`);
+    else if(draft.manual&&draft.locked) webStatus('Se recuperó el aporte manual pendiente. Reintenta el registro sin duplicarlo.');
     renderDraft(); schedulePublicationCheck();
 
   </script>
