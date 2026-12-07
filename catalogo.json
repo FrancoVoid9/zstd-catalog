@@ -2,6 +2,29 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA13197-3",
+      "title": "Prueba 4",
+      "version": "4",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2211/a66e399e454256181c758f156c1bdeeb7dae40e21fb92504.jpg",
+      "description": "[FPKG] FW: 4 | 4 | Créditos: 4",
+      "sizeBytes": 10737418240,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/JhzsLmpUWX"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/l8AJ8b16of"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/PeJAK1rGLm"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA13197-2",
       "title": "Prueba 3",
       "version": "3.0",
