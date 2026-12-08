@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA00010",
+      "title": "3v",
+      "version": "3",
+      "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0001/CUSA00010_00/US4NCAJYPPkVtniLblOOTn0G4Uy293sB.png",
+      "description": "[FPKG] FW: 3 | 3 | Créditos: 3",
+      "sizeBytes": 3221225472,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA02429",
       "title": "prueba",
       "version": "2",
