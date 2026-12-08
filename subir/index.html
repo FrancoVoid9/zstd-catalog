@@ -1001,9 +1001,19 @@
 
     }
 
+    function mensajeVisible(message) {
+      return String(message ?? "")
+        .replace(/\bD1_ERROR\b/gi, "Error de base de datos")
+        .replace(/\bbase D1\b/gi, "base de datos")
+        .replace(/\bD1\b/gi, "la base de datos")
+        .replace(/\bGitHub Pages\b/gi, "la página del catálogo")
+        .replace(/\bGitHub\b/gi, "el catálogo")
+        .replace(/\bindex\.html en el catálogo\b/gi, "la página del catálogo");
+    }
+
     function showError(message) {
 
-      $("errorBox").textContent = message;
+      $("errorBox").textContent = mensajeVisible(message);
 
       $("errorBox").classList.add("visible");
 
@@ -1647,15 +1657,22 @@
           draft.locked=true; persistDraft();
         }
         renderDraft();
-        webStatus(draft.manual?'Enlaces validados. Registrando en D1…':'Archivo(s) subido(s). Registrando en D1…');
+        webStatus(draft.manual?'Enlaces validados. Registrando el aporte en la base de datos…':'Archivo(s) subido(s). Registrando el aporte en la base de datos…');
         const result=await webRequest('/publish',{fields:draft.fields,...(draft.manual?{mode:'manual',requestId:draft.requestId,manualLinks:draft.manualLinks}:{receipts:draft.receipts.map(x=>x.receipt)})});
         if (!result.registered) throw new Error('No se pudo confirmar el registro.');
         draft.id=result.id;
         draft.published=result.published===true;
         persistDraft();
-        webStatus(`D1: guardado · ID: ${result.id} · Formato: ${result.format}. ${draft.published?'GitHub: confirmado. GitHub Pages y catalogo.json se actualizarán mediante sus procesos habituales.':'GitHub: pendiente. '+(result.message||'Puedes comprobar la publicación sin volver a subir los archivos.')}`);
+        const identification=`ID: ${result.id} · Formato: ${result.format}`;
+        if (draft.published) {
+          webStatus(`¡Aporte publicado correctamente!\n${identification}\n\nTu aporte se ha guardado en la base de datos y se ha enviado correctamente al catálogo. Los cambios se reflejarán en la página en unos minutos.\n\nYa puedes cerrar esta página.`);
+        } else {
+          const detail=String(result.message||'');
+          const queued=!detail||/En cola para la siguiente publicación automática/i.test(detail)||/Publicación procesada/i.test(detail);
+          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\nTu aporte se ha guardado en la base de datos. ${queued?'Está en cola para publicarse automáticamente en el catálogo.':'La publicación en el catálogo está pendiente. '+mensajeVisible(detail)}\n\nYa puedes cerrar esta página sin volver a subir los archivos. ${queued?'':'Si la publicación no se completa, avisa a un administrador.'}`.trim());
+        }
       } catch (error) {
-        webStatus('Los enlaces se conservan. '+(error.message||'No se pudo confirmar el registro.')+(draft.manual?' Corrige los datos si es necesario o reintenta el registro.':' Reintenta desde aquí, sin subir de nuevo.'));
+        webStatus('Los enlaces se conservan. '+mensajeVisible(error.message||'No se pudo confirmar el registro.')+(draft.manual?' Corrige los datos si es necesario o reintenta el registro.':' Reintenta desde aquí, sin subir de nuevo.'));
       } finally { publishing=false; renderDraft(); schedulePublicationCheck(); }
     }
     async function finishWebUpload() {
@@ -1698,12 +1715,12 @@
       if(uploading||publishing||!draft.completion)return;
       uploading=true; renderDraft();
       try {await finishWebUpload();}
-      catch(e){webStatus('Finalización pendiente: '+e.message);}
+      catch(e){webStatus('Finalización pendiente: '+mensajeVisible(e.message));}
       finally {uploading=false;renderDraft();}
     });
     $('newContribution').addEventListener('click',()=>{
       if(uploading||publishing)return;
-      if(!draft.published&&!confirm('¿Descartar el borrador? Los archivos ya subidos seguirán en VikingFile y un registro D1 que ya exista no se eliminará.'))return;
+      if(!draft.published&&!confirm('¿Descartar el borrador? Los archivos ya subidos seguirán en VikingFile y un registro que ya exista en la base de datos no se eliminará.'))return;
       clearTimeout(checkTimer); autoChecks=0;
       draft=emptyDraft();
       webForm.reset(); clearSelectedFile();
@@ -1714,9 +1731,9 @@
       const saved=JSON.parse(localStorage.getItem(WEB_DRAFT_KEY)||'null');
       if(saved&&Array.isArray(saved.receipts)&&saved.receipts.length<=10) { draft={...emptyDraft(),...saved}; restoreFields(draft.fields); }
     } catch { storageFailed=true; }
-    if(draft.published) webStatus(`Aporte ${draft.id||''} publicado en GitHub. Puedes iniciar otro aporte.`);
+    if(draft.published) webStatus(`Aporte ${draft.id||''} guardado en la base de datos y enviado al catálogo. Ya puedes cerrar esta página o iniciar otro aporte.`);
     else if(draft.completion) webStatus('Hay una transferencia terminada pendiente de confirmar con VikingFile. Reintenta la finalización.');
-    else if(draft.id) webStatus(`Aporte ${draft.id} registrado en D1. Comprobando publicación pendiente en GitHub.`);
+    else if(draft.id) webStatus(`Aporte ${draft.id} guardado en la base de datos. Comprobando publicación pendiente en el catálogo. Ya puedes cerrar esta página.`);
     else if(draft.receipts.length) webStatus(`Se recuperaron ${draft.receipts.length} archivo(s). Puedes continuar sin volver a subirlos.`);
     else if(draft.manual&&draft.locked) webStatus('Se recuperó el aporte manual pendiente. Reintenta el registro sin duplicarlo.');
     renderDraft(); schedulePublicationCheck();
