@@ -1670,7 +1670,7 @@
         } else {
           const detail=String(result.message||'');
           const queued=!detail||/En cola para la siguiente publicación automática/i.test(detail)||/Publicación procesada/i.test(detail);
-          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\n${queued?'Tu aporte está guardado en la base de datos y se publicará automáticamente en el catálogo.':'Tu aporte está guardado en la base de datos. La publicación en el catálogo está pendiente. '+mensajeVisible(detail)+' Si la publicación no se completa, avisa a un administrador.'}\n\n${consultaOpcional}`);
+          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\n${queued?'Tu aporte está guardado en la base de datos y se publicará automáticamente en el catálogo (Puede demorar 5 minutos).':'Tu aporte está guardado en la base de datos. La publicación en el catálogo está pendiente. '+mensajeVisible(detail)+' Si la publicación no se completa, avisa a un administrador.'}\n\n${consultaOpcional}`);
         }
       } catch (error) {
         if (draft.id) {
