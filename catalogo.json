@@ -2,36 +2,6 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
-      "titleId": "CUSA00010",
-      "title": "sdsds",
-      "version": "4",
-      "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0001/CUSA00010_00/US4NCAJYPPkVtniLblOOTn0G4Uy293sB.png",
-      "description": "[PKG] FW: 4 | 4 | Créditos: 4",
-      "sizeBytes": 4294967296,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/ARPnFgeR7r"
-        }
-      ]
-    },
-    {
-      "titleId": "CUSA00010",
-      "title": "3v",
-      "version": "3",
-      "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0001/CUSA00010_00/US4NCAJYPPkVtniLblOOTn0G4Uy293sB.png",
-      "description": "[FPKG] FW: 3 | 3 | Créditos: 3",
-      "sizeBytes": 3221225472,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "example.com",
-          "url": "https://example.com/"
-        }
-      ]
-    },
-    {
       "titleId": "PPSA94004-2",
       "title": "Grand Theft Auto IV (Con DLCS)",
       "version": "v01.015",
