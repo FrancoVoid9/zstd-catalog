@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA02429",
+      "title": "Battlefield 1",
+      "version": "1.27",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1011/1df0e0d4500b7df558286487031f4404661f619331f11caf.png",
+      "description": "[PKG] FW: 5,05 | Link 1 juego base Link 2 Update 1.27 | Créditos: Jota Aravena",
+      "sizeBytes": 42949672960,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/3MUkPng4vB"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/3PFhAnQoqB"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA05732",
       "title": "Way of the Hunter",
       "version": "1.000.000",
