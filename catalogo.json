@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA00010-3",
+      "title": "dfgfd",
+      "version": "454",
+      "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0001/CUSA00010_00/US4NCAJYPPkVtniLblOOTn0G4Uy293sB.png",
+      "description": "[ZSTD] FW: 454 | 45 | Créditos: 454",
+      "sizeBytes": 48318382080,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/A5Lwd1iJj2"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA00010-2",
       "title": "rwe",
       "version": "45",
