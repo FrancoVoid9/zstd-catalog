@@ -1618,13 +1618,14 @@
       $('retryComplete').disabled=busy;
       $('publishButton').hidden=(!manual&&!draft.receipts.length)||!!draft.completion||draft.published;
       $('publishButton').disabled=busy;
-      $('publishButton').textContent=draft.locked?'Reintentar registro / comprobar publicación':'Publicar aporte';
+      $('publishButton').textContent=draft.id?'Consultar estado de publicación':draft.locked?'Reintentar registro':'Publicar aporte';
       $('newContribution').hidden=!manual&&!draft.receipts.length&&!draft.completion&&!draft.locked;
       $('newContribution').disabled=busy;
       $('newContribution').textContent=draft.published?'Nuevo aporte':'Descartar borrador';
       $('webStorageWarning').hidden=!storageFailed;
     }
     function webStatus(message) { $('webStatus').textContent=message; }
+    const consultaOpcional='No necesitas realizar ninguna otra acción. Puedes cerrar esta página.\n\nTambién puedes consultar el estado de la publicación con el botón de abajo (opcional).';
     function webRequest(path,body) {
       return fetchJson(`${WORKER_URL}${path}`, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
     }
@@ -1657,7 +1658,7 @@
           draft.locked=true; persistDraft();
         }
         renderDraft();
-        webStatus(draft.manual?'Enlaces validados. Registrando el aporte en la base de datos…':'Archivo(s) subido(s). Registrando el aporte en la base de datos…');
+        webStatus(draft.id?`Consultando el estado de publicación en el catálogo…\n\n${consultaOpcional}`:draft.manual?'Enlaces validados. Registrando el aporte en la base de datos…':'Archivo(s) subido(s). Registrando el aporte en la base de datos…');
         const result=await webRequest('/publish',{fields:draft.fields,...(draft.manual?{mode:'manual',requestId:draft.requestId,manualLinks:draft.manualLinks}:{receipts:draft.receipts.map(x=>x.receipt)})});
         if (!result.registered) throw new Error('No se pudo confirmar el registro.');
         draft.id=result.id;
@@ -1665,14 +1666,20 @@
         persistDraft();
         const identification=`ID: ${result.id} · Formato: ${result.format}`;
         if (draft.published) {
-          webStatus(`¡Aporte publicado correctamente!\n${identification}\n\nTu aporte se ha guardado en la base de datos y se ha enviado correctamente al catálogo. Los cambios se reflejarán en la página en unos minutos.\n\nYa puedes cerrar esta página.`);
+          webStatus(`¡Aporte publicado correctamente!\n${identification}\n\nTu aporte se ha guardado en la base de datos y se ha enviado correctamente al catálogo. Los cambios se reflejarán en la página en unos minutos.\n\nYa puedes cerrar esta página o realizar un nuevo aporte.`);
         } else {
           const detail=String(result.message||'');
           const queued=!detail||/En cola para la siguiente publicación automática/i.test(detail)||/Publicación procesada/i.test(detail);
-          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\nTu aporte se ha guardado en la base de datos. ${queued?'Está en cola para publicarse automáticamente en el catálogo.':'La publicación en el catálogo está pendiente. '+mensajeVisible(detail)}\n\nYa puedes cerrar esta página sin volver a subir los archivos. ${queued?'':'Si la publicación no se completa, avisa a un administrador.'}`.trim());
+          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\n${queued?'Tu aporte está guardado en la base de datos y se publicará automáticamente en el catálogo.':'Tu aporte está guardado en la base de datos. La publicación en el catálogo está pendiente. '+mensajeVisible(detail)+' Si la publicación no se completa, avisa a un administrador.'}\n\n${consultaOpcional}`);
         }
       } catch (error) {
-        webStatus('Los enlaces se conservan. '+mensajeVisible(error.message||'No se pudo confirmar el registro.')+(draft.manual?' Corrige los datos si es necesario o reintenta el registro.':' Reintenta desde aquí, sin subir de nuevo.'));
+        if (draft.id) {
+          webStatus(`No se pudo confirmar el estado de publicación.\n${mensajeVisible(error.message||'No se recibió respuesta del servidor.')}\n\nEl registro del aporte se había confirmado anteriormente. No necesitas volver a subir los archivos. Puedes cerrar esta página o consultar de nuevo el estado (opcional).`);
+        } else if (!draft.manual && draft.locked) {
+          webStatus(`No se pudo registrar el aporte.\n\nTus archivos ya están subidos. Reintenta el registro sin necesidad de volver a subirlos.\n\n${mensajeVisible(error.message||'No se pudo confirmar el registro.')}`);
+        } else {
+          webStatus((draft.locked?'No se pudo confirmar el registro del aporte. ':'')+'Los enlaces se conservan. '+mensajeVisible(error.message||'No se pudo confirmar el registro.')+(draft.manual?' Corrige los datos si es necesario o reintenta el registro.':' Reintenta desde aquí, sin subir de nuevo.'));
+        }
       } finally { publishing=false; renderDraft(); schedulePublicationCheck(); }
     }
     async function finishWebUpload() {
@@ -1733,7 +1740,7 @@
     } catch { storageFailed=true; }
     if(draft.published) webStatus(`Aporte ${draft.id||''} guardado en la base de datos y enviado al catálogo. Ya puedes cerrar esta página o iniciar otro aporte.`);
     else if(draft.completion) webStatus('Hay una transferencia terminada pendiente de confirmar con VikingFile. Reintenta la finalización.');
-    else if(draft.id) webStatus(`Aporte ${draft.id} guardado en la base de datos. Comprobando publicación pendiente en el catálogo. Ya puedes cerrar esta página.`);
+    else if(draft.id) webStatus(`Aporte ${draft.id} guardado en la base de datos. La publicación en el catálogo está pendiente de confirmación.\n\n${consultaOpcional}`);
     else if(draft.receipts.length) webStatus(`Se recuperaron ${draft.receipts.length} archivo(s). Puedes continuar sin volver a subirlos.`);
     else if(draft.manual&&draft.locked) webStatus('Se recuperó el aporte manual pendiente. Reintenta el registro sin duplicarlo.');
     renderDraft(); schedulePublicationCheck();
