@@ -2,6 +2,36 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA94004-2",
+      "title": "Grand Theft Auto IV (Con DLCS)",
+      "version": "v01.015",
+      "posterUrl": "",
+      "description": "[PKG] FW: 4.xx+ | Tomé la carpeta subida por Jota Muñoz y la compilé en pkg con dump forge para que simplemente tenga que instalarse en la consola, sin procesos adicionales. Funciona a la perfección con los DLCs. Instalé con web file manager. FW 13.60. | Créditos: C4RDO",
+      "sizeBytes": 17179869184,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/vUAHfRl0eP"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA14453",
+      "title": "TIEBREAK Official game of the ATP and WTA",
+      "version": "v01.000.046",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1913/3bb8d8607279dd24e903bb218d68deafea6dee5cf2b3f5e4.jpg",
+      "description": "[PKG] FW: 4.xx+ | Créditos: Jota Aravena",
+      "sizeBytes": 45097156608,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/UrAIOk3Lry"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA02429",
       "title": "Battlefield 1",
       "version": "1.27",
