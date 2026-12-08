@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA02429",
+      "title": "prueba",
+      "version": "2",
+      "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0006/CUSA02429_00/j3LhPOWeXJ2s16TmQ8kBoRRMPRtrbofn.png",
+      "description": "[FPKG] FW: 2 | 2 | Créditos: 2",
+      "sizeBytes": 2147483648,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/IryaDrPm7c"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA07187",
       "title": "ps4",
       "version": "1",
