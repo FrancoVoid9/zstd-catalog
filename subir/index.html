@@ -718,7 +718,7 @@
 
         <h2>Comparte tus juegos</h2>
 
-        <p>Completa los datos del juego y selecciona el archivo o introduce enlaces de descarga existentes. El juego se registra automáticamente en el catálogo.</p>
+        <p>Completa los datos del aporte y selecciona el archivo o introduce enlaces de descarga existentes. El aporte se registra automáticamente en el catálogo.</p>
 
       </section>
 
@@ -726,11 +726,11 @@
 
 
         <form id="webForm" onsubmit="return false">
-          <h3 style="margin:0 0 15px">Datos del juego</h3>
+          <h3 style="margin:0 0 15px">Datos del aporte</h3>
           <p class="status" style="margin-bottom:15px">Los campos marcados con * son obligatorios. El ID final se asigna automáticamente.</p>
           <div class="web-fields">
             <label class="web-full">Nombre *<input id="web_title" maxlength="100" minlength="2" required placeholder="Nombre del juego"></label>
-            <label>ID original *<input id="web_id" required maxlength="9" pattern="[Pp][Pp][Ss][Aa][0-9]{5}" placeholder="PPSA12345" autocapitalize="characters"></label>
+            <label>ID original *<input id="web_id" required maxlength="9" pattern="(?:[Pp][Pp][Ss][Aa]|[Cc][Uu][Ss][Aa])[0-9]{5}" placeholder="PPSA12345 o CUSA00010" title="PPSA o CUSA seguido de 5 dígitos, sin sufijo" autocapitalize="characters"></label>
             <label>Versión *<input id="web_version" maxlength="20" required placeholder="v01.000.000"></label>
             <label>Formato *<input id="web_format" maxlength="512" required list="webFormats" placeholder="ZSTD, FPKG, Ports u otro"><datalist id="webFormats"><option value="ZSTD"><option value="FPKG"><option value="Ports"><option value="PKG"><option value="LZ4"></datalist></label>
             <label>Tamaño del juego *<input id="web_size" required placeholder="15.5 GB (sin unidad = GB)"></label>
