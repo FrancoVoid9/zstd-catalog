@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA18605-2",
+      "title": "pueba",
+      "version": "45",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0914/da9f50007c771345aba1636b0e3aa47e3210fa36991b36f7.jpg",
+      "description": "[FPKG] FW: 10 | 10 | Créditos: 10",
+      "sizeBytes": 10737418240,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA05732",
       "title": "Way of the Hunter",
       "version": "1.000.000",
