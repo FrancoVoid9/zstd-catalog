@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA18605",
+      "title": "Ready or Not",
+      "version": "1.001.008",
+      "posterUrl": "",
+      "description": "[FPKG] FW: 4.xx+ | Créditos: eishox",
+      "sizeBytes": 31009663877,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/Ch6vOcNSDc"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold Edición Deluxe",
       "version": "(v01.000.000)",
