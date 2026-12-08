@@ -36,7 +36,7 @@
       "title": "Battlefield 1",
       "version": "1.27",
       "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0006/CUSA02429_00/j3LhPOWeXJ2s16TmQ8kBoRRMPRtrbofn.png",
-      "description": "[PKG] FW: 5,05 | Link 1 juego base Link 2 Update 1.27 | Créditos: Jota Aravena",
+      "description": "[FPKG] FW: 5,05 | Link 1 juego base Link 2 Update 1.27 | Créditos: Jota Aravena",
       "sizeBytes": 42949672960,
       "category": "game",
       "downloadLinks": [
@@ -55,7 +55,7 @@
       "title": "Way of the Hunter",
       "version": "1.000.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1316/Ojt8ZgZet9fLH7nFXY6f6bZx.jpg",
-      "description": "[FPKG] FW: 4.xx+ | https://vik1ngf1le.online/f/90nBaeny44 | Créditos: eishox",
+      "description": "[PKG] FW: 4.xx+ | https://vik1ngf1le.online/f/90nBaeny44 | Créditos: eishox",
       "sizeBytes": 8375186227,
       "category": "game",
       "downloadLinks": [
@@ -70,7 +70,7 @@
       "title": "Ready or Not",
       "version": "1.001.008",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0914/da9f50007c771345aba1636b0e3aa47e3210fa36991b36f7.jpg",
-      "description": "[FPKG] FW: 4.xx+ | Créditos: eishox",
+      "description": "[PKG] FW: 4.xx+ | Créditos: eishox",
       "sizeBytes": 31009663877,
       "category": "game",
       "downloadLinks": [
@@ -198,7 +198,7 @@
       "title": "ASTRO BOT",
       "version": "01.018.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png",
-      "description": "[FPKG] FW: 4.00 BACKPORT | Notas para el juego (opcionales) | Créditos: THEBALDEAGLE",
+      "description": "[PKG] FW: 4.00 BACKPORT | Notas para el juego (opcionales) | Créditos: THEBALDEAGLE",
       "sizeBytes": 44023414784,
       "category": "game",
       "downloadLinks": [
@@ -213,7 +213,7 @@
       "title": "Ghost of Yotei Complete Edition",
       "version": "02.002",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2116/395b45219557497b6580e4ce372f8dea604ee5dd16f45da5.png",
-      "description": "[FPKG] FW: 4.xx+ | 2 links en orden: juego base y DLC. Audio y textos en español latino. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | 2 links en orden: juego base y DLC. Audio y textos en español latino. | Créditos: Jota Muñoz",
       "sizeBytes": 130996502528,
       "category": "game",
       "downloadLinks": [
@@ -232,7 +232,7 @@
       "title": "Marvel's Spider-Man: Miles Morales",
       "version": "v01.015.001",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
-      "description": "[FPKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
       "sizeBytes": 56349970924,
       "category": "game",
       "downloadLinks": [
@@ -247,7 +247,7 @@
       "title": "Marvel's Spider-Man Remastered",
       "version": "v01.008.001",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
-      "description": "[FPKG] FW: 13.42 | Audio en español latino y textos en español. Sin backport aplicado. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 13.42 | Audio en español latino y textos en español. Sin backport aplicado. | Créditos: Jota Muñoz",
       "sizeBytes": 71618579661,
       "category": "game",
       "downloadLinks": [
@@ -262,7 +262,7 @@
       "title": "STAR WARS: Galactic Racer",
       "version": "v01.003",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
-      "description": "[FPKG] FW: 13.42 | Audio en español latino y textos en español. Backport no especificado. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 13.42 | Audio en español latino y textos en español. Backport no especificado. | Créditos: Jota Muñoz",
       "sizeBytes": 35497904701,
       "category": "game",
       "downloadLinks": [
@@ -277,7 +277,7 @@
       "title": "Mafia: The Old Country",
       "version": "v01.011.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3a17cd4420cb18ae2dd25416fb25653afb8cbffc0ad5808b.png",
-      "description": "[FPKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
       "sizeBytes": 43830141256,
       "category": "game",
       "downloadLinks": [
@@ -292,7 +292,7 @@
       "title": "Senua's Saga: Hellblade II",
       "version": "v01.002",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/06bcdfa98de134bbf3e467cb5adc6409227cf037e156a79b.png",
-      "description": "[FPKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
       "sizeBytes": 45709189448,
       "category": "game",
       "downloadLinks": [
@@ -307,7 +307,7 @@
       "title": "Marvel's Spider-Man 2",
       "version": "v01.004.003",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
-      "description": "[FPKG] FW: 13.42 | Audio en español latino y textos en español. Sin backport aplicado. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 13.42 | Audio en español latino y textos en español. Sin backport aplicado. | Créditos: Jota Muñoz",
       "sizeBytes": 114246130074,
       "category": "game",
       "downloadLinks": [
@@ -322,7 +322,7 @@
       "title": "STAR WARS Jedi: Survivor",
       "version": "v01.000.013",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2222/P9bgtvy2nFHcam3CDXAjAgh9.png",
-      "description": "[FPKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Muñoz",
       "sizeBytes": 150560078561,
       "category": "game",
       "downloadLinks": [
@@ -383,7 +383,7 @@
       "title": "CONTROL Resonant",
       "version": "01.300.300",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
-      "description": "[FPKG] FW: 4.xx+ | 2 links en orden: juego base y DLC. Audio y textos en español latino. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | 2 links en orden: juego base y DLC. Audio y textos en español latino. | Créditos: Jota Muñoz",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
@@ -402,7 +402,7 @@
       "title": "ELDEN RING Deluxe Edition",
       "version": "01.018.001",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/0902/8ew9QqHI1eLFFq5XdIOhN2Q2.jpg",
-      "description": "[FPKG] FW: 3.xx+ | DLC incluido. Audio en inglés y textos en español. Para que los textos aparezcan en español, la consola debe estar configurada en Español (España). | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 3.xx+ | DLC incluido. Audio en inglés y textos en español. Para que los textos aparezcan en español, la consola debe estar configurada en Español (España). | Créditos: Jota Muñoz",
       "sizeBytes": 77309411328,
       "category": "game",
       "downloadLinks": [
@@ -417,7 +417,7 @@
       "title": "Final Fantasy XVI Complete Edition",
       "version": "v01.003.004",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0108/yPQHi9pITw5RwQnuQcY0262O.jpg",
-      "description": "[FPKG] FW: 4.xx+ | 2 links en orden: juego base y backport. Audio en inglés, francés, alemán, italiano, japonés y español latino. Textos en árabe, inglés, francés, alemán, italiano, japonés, polaco, portugués de Brasil, ruso, español y español latino. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | 2 links en orden: juego base y backport. Audio en inglés, francés, alemán, italiano, japonés y español latino. Textos en árabe, inglés, francés, alemán, italiano, japonés, polaco, portugués de Brasil, ruso, español y español latino. | Créditos: Jota Muñoz",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
@@ -432,7 +432,7 @@
       "title": "Final Fantasy VII Rebirth Deluxe Edition",
       "version": "v01.080.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/6de6b1c4b0c475b5c28fd2011655ab8206ed846926fa1671.png",
-      "description": "[FPKG] FW: 4.xx+ | Audio en alemán, francés, inglés y japonés. Textos en alemán, español, español latino, francés, inglés, italiano, japonés y portugués de Brasil. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | Audio en alemán, francés, inglés y japonés. Textos en alemán, español, español latino, francés, inglés, italiano, japonés y portugués de Brasil. | Créditos: Jota Muñoz",
       "sizeBytes": 147102629888,
       "category": "game",
       "downloadLinks": [
@@ -447,7 +447,7 @@
       "title": "Horizon Zero Dawn Remastered",
       "version": "01.008.001",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0221/fyJ8d0eAliPhYzpjHioDPzLg.png",
-      "description": "[FPKG] FW: 4.xx+ | DLC incluido. Audio y textos en español latino | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | DLC incluido. Audio y textos en español latino | Créditos: Jota Muñoz",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
@@ -462,7 +462,7 @@
       "title": "Horizon Forbidden West – Complete Edition",
       "version": "01.030",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/f2jH2HOP0yYYQtDPd8LjqErv.jpg",
-      "description": "[FPKG] FW: 4.xx+ | DLC incluido. Audio y textos en español latino. Región USA. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | DLC incluido. Audio y textos en español latino. Región USA. | Créditos: Jota Muñoz",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
@@ -477,7 +477,7 @@
       "title": "Rise of the Ronin",
       "version": "01.009",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/2201/HVGaSUgC1tFjZxeXER055twO.jpg",
-      "description": "[FPKG] FW: 4.xx+ | Audio y textos en español latino. Región EUR. DLC por separado: https://vikingfile.com/f/rgSSoUGfFh | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | Audio y textos en español latino. Región EUR. DLC por separado: https://vikingfile.com/f/rgSSoUGfFh | Créditos: Jota Muñoz",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
@@ -492,7 +492,7 @@
       "title": "Death Stranding Director's Cut",
       "version": "01.005",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/rS7dirQTbNRco8GdBQdeLV2d.png",
-      "description": "[FPKG] FW: 3.xx+ | DLC integrado. Audio y textos en español. Región USA. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 3.xx+ | DLC integrado. Audio y textos en español. Región USA. | Créditos: Jota Muñoz",
       "sizeBytes": 68719476736,
       "category": "game",
       "downloadLinks": [
@@ -507,7 +507,7 @@
       "title": "DOOM Eternal",
       "version": "01.011",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0114/b4Q1XWYaTdJLUvRuALuqr0wP.png",
-      "description": "[FPKG] FW: 3.xx+ | Audio y textos en español. Región USA. DLC por separado: https://vikingfile.com/f/tgU0KHoYht | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 3.xx+ | Audio y textos en español. Región USA. DLC por separado: https://vikingfile.com/f/tgU0KHoYht | Créditos: Jota Muñoz",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
@@ -522,7 +522,7 @@
       "title": "WWE 2K26 Monday Night War Edition",
       "version": "01.018",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
-      "description": "[FPKG] FW: 4.xx+ | DLC integrado. Audio en inglés y textos en español. Región USA. | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 4.xx+ | DLC integrado. Audio en inglés y textos en español. Región USA. | Créditos: Jota Muñoz",
       "sizeBytes": 140660178944,
       "category": "game",
       "downloadLinks": [
@@ -537,7 +537,7 @@
       "title": "Clive Barker's Hellraiser: Revival",
       "version": "01.005.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
-      "description": "[FPKG] FW: 4.03 BACKPORT | Créditos: THEBALDEAGLE",
+      "description": "[PKG] FW: 4.03 BACKPORT | Créditos: THEBALDEAGLE",
       "sizeBytes": 56908316672,
       "category": "game",
       "downloadLinks": [
@@ -567,7 +567,7 @@
       "title": "Resident Evil 4",
       "version": "01.590.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2509/85p2Dwh5iDhUzRKe40QeNYh3.png",
-      "description": "[FPKG] FW: 7.00+ | Incluye dlcs, en caso de ser necesario, activar shadow mount plus para activarlos. | Créditos: Kaz Marín",
+      "description": "[PKG] FW: 7.00+ | Incluye dlcs, en caso de ser necesario, activar shadow mount plus para activarlos. | Créditos: Kaz Marín",
       "sizeBytes": 82141249536,
       "category": "game",
       "downloadLinks": [
@@ -597,7 +597,7 @@
       "title": "Trails in the sky 1st chapter",
       "version": "1.006.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2002/e99b45be8bb20858c45f4af61d156d86aa48493774bcb4d0.png",
-      "description": "[FPKG] FW: 13.42 Y 13.60 | Ninguna | Créditos: Jota Muñoz",
+      "description": "[PKG] FW: 13.42 Y 13.60 | Ninguna | Créditos: Jota Muñoz",
       "sizeBytes": 22967337615,
       "category": "game",
       "downloadLinks": [
@@ -612,7 +612,7 @@
       "title": "Resident Evil Village",
       "version": "01.210.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/FkzwjnJknkrFlozkTdeQBMub.png",
-      "description": "[FPKG] FW: 4.XX+ | En caso de que no se activen los dlcs o pantalla negra, activar shadow mount plus. | Créditos: Kaz Marín",
+      "description": "[PKG] FW: 4.XX+ | En caso de que no se activen los dlcs o pantalla negra, activar shadow mount plus. | Créditos: Kaz Marín",
       "sizeBytes": 44023414784,
       "category": "game",
       "downloadLinks": [
@@ -627,7 +627,7 @@
       "title": "Returnal",
       "version": "v03.000.005",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0415/FlDoLAOQRrIR6On9aIwBu3it.jpg",
-      "description": "[FPKG] FW: 9.xx+ | Audio y subtitulos en español latino desbloqueado siendo la versión EUR, probado en versión 11.20 ps5 slim | Créditos: H1kar2",
+      "description": "[PKG] FW: 9.xx+ | Audio y subtitulos en español latino desbloqueado siendo la versión EUR, probado en versión 11.20 ps5 slim | Créditos: H1kar2",
       "sizeBytes": 69256347648,
       "category": "game",
       "downloadLinks": [
@@ -642,7 +642,7 @@
       "title": "SAROS",
       "version": "v01.005.002",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/89c3538003fb34870e745493412408eeeed5f02b32c55d23.png",
-      "description": "[FPKG] FW: 11.xx+ | Audio y subtitulos en español latino, fue una conversión de la versión ZSTD de @Jalvarez132. Probado en fw 11.20 ps5 slim | Créditos: H1kar2",
+      "description": "[PKG] FW: 11.xx+ | Audio y subtitulos en español latino, fue una conversión de la versión ZSTD de @Jalvarez132. Probado en fw 11.20 ps5 slim | Créditos: H1kar2",
       "sizeBytes": 87756919276,
       "category": "game",
       "downloadLinks": [
@@ -672,7 +672,7 @@
       "title": "GTA VI Ultimate Edition",
       "version": "v01.002",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
-      "description": "[FPKG] FW: 4.xx+ | Dump de Pippo, incluye backport hasta 4.xx y solución al error al cerrar el juego. DLC incluido en el segundo link. No olvides seguir a Pippo en X y unirte a su grupo de Telegram: https://telegram.me/+fkqbayWD0K1iYmE0 | Créditos: @itz_pippo\nDLC: PSXJowie",
+      "description": "[PKG] FW: 4.xx+ | Dump de Pippo, incluye backport hasta 4.xx y solución al error al cerrar el juego. DLC incluido en el segundo link. No olvides seguir a Pippo en X y unirte a su grupo de Telegram: https://telegram.me/+fkqbayWD0K1iYmE0 | Créditos: @itz_pippo\nDLC: PSXJowie",
       "sizeBytes": 211527139328,
       "category": "game",
       "downloadLinks": [
@@ -691,7 +691,7 @@
       "title": "God Of War Ragnarok",
       "version": "06.600",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1e48e3b7d11fc2da3de62ad8a2a2d3c2882e1bb4ce6caadb.jpg",
-      "description": "[FPKG] FW: 7.00+ | Una vez instalado se debe activar shadow Mount Plus 1.7 beta 12 para evitar pantalla negra al iniciar y para que se active el dlc Valhala. El enlace de 102gb ya tiene el dlc incluido solo se debe hacer lo mencionado anteriormente, | Créditos: Kaz Marín",
+      "description": "[PKG] FW: 7.00+ | Una vez instalado se debe activar shadow Mount Plus 1.7 beta 12 para evitar pantalla negra al iniciar y para que se active el dlc Valhala. El enlace de 102gb ya tiene el dlc incluido solo se debe hacer lo mencionado anteriormente, | Créditos: Kaz Marín",
       "sizeBytes": 110509508526,
       "category": "game",
       "downloadLinks": [
@@ -759,7 +759,7 @@
       "title": "Grand Theft Auto VI",
       "version": "v01.002",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
-      "description": "[FPKG] FW: 11.60+ | Incluye en el segundo link el parche 60FPS y solución al error al cerrar el juego | Créditos: @yared_cf",
+      "description": "[PKG] FW: 11.60+ | Incluye en el segundo link el parche 60FPS y solución al error al cerrar el juego | Créditos: @yared_cf",
       "sizeBytes": 220976067379,
       "category": "game",
       "downloadLinks": [
@@ -793,7 +793,7 @@
       "title": "The Last Of Us",
       "version": "v02.000.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/aZKLRcjaZ8HL03ODxYMZDfaH.png",
-      "description": "[FPKG] FW: 4.xx (Backport) | Tiene Audio (Español Latino) | Créditos: @Romina-Pol",
+      "description": "[PKG] FW: 4.xx (Backport) | Tiene Audio (Español Latino) | Créditos: @Romina-Pol",
       "sizeBytes": 79370995630,
       "category": "game",
       "downloadLinks": [
@@ -808,7 +808,7 @@
       "title": "Spiderman Remaster",
       "version": "v01.008.001",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
-      "description": "[FPKG] FW: 4.xx+ | Probado en 13.60 con la 3era version del Kstuff | Créditos: Sugus",
+      "description": "[PKG] FW: 4.xx+ | Probado en 13.60 con la 3era version del Kstuff | Créditos: Sugus",
       "sizeBytes": 69793218560,
       "category": "game",
       "downloadLinks": [
@@ -823,7 +823,7 @@
       "title": "Resident Evil Requiem",
       "version": "01.310.000",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
-      "description": "[FPKG] FW: 4.00+ | FPKG con dlcs y Leo Must Die añadidos, solo debes activar kstuff y shadow Mount Plus para validar las licencias de los dlc´s. | Créditos: Kaz Marín",
+      "description": "[PKG] FW: 4.00+ | FPKG con dlcs y Leo Must Die añadidos, solo debes activar kstuff y shadow Mount Plus para validar las licencias de los dlc´s. | Créditos: Kaz Marín",
       "sizeBytes": 77846282240,
       "category": "game",
       "downloadLinks": [
@@ -838,7 +838,7 @@
       "title": "Marvel Spiderman - Miles Morales",
       "version": "v01.015.001",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
-      "description": "[FPKG] FW: 5.xx+ | FPKG español latino | Créditos: Luifer",
+      "description": "[PKG] FW: 5.xx+ | FPKG español latino | Créditos: Luifer",
       "sizeBytes": 52409338429,
       "category": "game",
       "downloadLinks": [
@@ -853,7 +853,7 @@
       "title": "Ratchet & Clank: Drift Apart",
       "version": "v01.005.003",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2921/CrGbGyUFNdkZKbg9DM2qPTE1.jpg",
-      "description": "[FPKG] FW: 4.xx+ | FPKG con audio latino | Créditos: Luifer",
+      "description": "[PKG] FW: 4.xx+ | FPKG con audio latino | Créditos: Luifer",
       "sizeBytes": 43057047142,
       "category": "game",
       "downloadLinks": [
