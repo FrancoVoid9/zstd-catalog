@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA05732",
+      "title": "Way of the Hunter",
+      "version": "1.000.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1316/Ojt8ZgZet9fLH7nFXY6f6bZx.jpg",
+      "description": "[FPKG] FW: 4.xx+ | https://vik1ngf1le.online/f/90nBaeny44 | Créditos: eishox",
+      "sizeBytes": 8375186227,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/90nBaeny44"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA18605",
       "title": "Ready or Not",
       "version": "1.001.008",
