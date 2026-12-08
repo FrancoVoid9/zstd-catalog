@@ -742,9 +742,10 @@ button {
         </div>
 
         <button type="button" data-export-format="all">Todos</button>
-        <button type="button" data-export-format="FPKG">FPKG</button>
+        <button type="button" data-export-format="PKG">PKG</button>
         <button type="button" data-export-format="ZSTD">ZSTD</button>
         <button type="button" data-export-format="PORTS">Ports</button>
+        <button type="button" data-export-format="FPKG">FPKG</button>
         <button type="button" data-export-format="other">Otros</button>
       </div>
     </details>
@@ -796,9 +797,9 @@ button {
   </button>
 
   <button type="button"
-          data-format="FPKG"
+          data-format="PKG"
           aria-pressed="false">
-    FPKG
+    PKG
   </button>
 
   <button type="button"
@@ -811,6 +812,12 @@ button {
           data-format="PORTS"
           aria-pressed="false">
     Ports
+  </button>
+
+  <button type="button"
+          data-format="FPKG"
+          aria-pressed="false">
+    FPKG
   </button>
 
   <button type="button"
@@ -831,7 +838,7 @@ button {
    size    : tamaño del juego
    image   : ruta o URL de la portada (opcional)
    links   : ARRAY de enlaces
-   format  : formato del archivo (ZSTD, FPKG, Ports u otro)
+   format  : formato del archivo (PKG, ZSTD, Ports, FPKG u otro)
    ampr    : versión de ampr-emu-ng
    firmware: versión mínima de firmware
    credits : nombre o usuario del colaborador
@@ -861,19 +868,19 @@ const ITEMS = [
     ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "" },
 
-  { title: "Battlefield 1", id: "CUSA02429", version: "1.27", format: "PKG", size: "40 GB",
+  { title: "Battlefield 1", id: "CUSA02429", version: "1.27", format: "FPKG", size: "40 GB",
     image: "https://apollo2.dl.playstation.net/cdn/UP0006/CUSA02429_00/j3LhPOWeXJ2s16TmQ8kBoRRMPRtrbofn.png",
     links: ["https://vikingfile.com/f/3MUkPng4vB", "https://vikingfile.com/f/3PFhAnQoqB"],
     ampr: "", firmware: "5,05", credits: "Jota Aravena",
     notes: "Link 1 juego base Link 2 Update 1.27" },
 
-  { title: "Way of the Hunter", id: "PPSA05732", version: "1.000.000", format: "FPKG", size: "7.8 GB",
+  { title: "Way of the Hunter", id: "PPSA05732", version: "1.000.000", format: "PKG", size: "7.8 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202204/1316/Ojt8ZgZet9fLH7nFXY6f6bZx.jpg",
     links: ["https://vikingfile.com/f/90nBaeny44"],
     ampr: "", firmware: "4.xx+", credits: "eishox",
     notes: "https://vik1ngf1le.online/f/90nBaeny44" },
 
-  { title: "Ready or Not", id: "PPSA18605", version: "1.001.008", format: "FPKG", size: "28.88 GB",
+  { title: "Ready or Not", id: "PPSA18605", version: "1.001.008", format: "PKG", size: "28.88 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/0914/da9f50007c771345aba1636b0e3aa47e3210fa36991b36f7.jpg",
     links: ["https://vikingfile.com/f/Ch6vOcNSDc"],
     ampr: "", firmware: "4.xx+", credits: "eishox",
@@ -921,56 +928,56 @@ const ITEMS = [
     ampr: "", firmware: "4.00+", credits: "Jota Muñoz",
     notes: "2 links, juego base y DLC" },
 
-  { title: "ASTRO BOT", id: "PPSA21567", version: "01.018.000", format: "FPKG", size: "41.0 GB",
+  { title: "ASTRO BOT", id: "PPSA21567", version: "01.018.000", format: "PKG", size: "41.0 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png",
     links: ["https://vikingfile.com/f/dSA48gJ3vG#PPSA21567.pkg"],
     ampr: "", firmware: "4.00 BACKPORT", credits: "THEBALDEAGLE",
     notes: "Notas para el juego (opcionales)" },
 
 
-  { title: "Ghost of Yotei Complete Edition", id: "PPSA26344", version: "02.002", format: "FPKG", size: "122 GB",
+  { title: "Ghost of Yotei Complete Edition", id: "PPSA26344", version: "02.002", format: "PKG", size: "122 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/2116/395b45219557497b6580e4ce372f8dea604ee5dd16f45da5.png",
     links: ["https://vikingfile.com/f/KeVP2w4yg1", "https://vikingfile.com/f/dsHAPsi75a"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "2 links en orden: juego base y DLC. Audio y textos en español latino." },
 
-  { title: "Marvel's Spider-Man: Miles Morales", id: "PPSA01411", version: "v01.015.001", format: "FPKG", size: "52.48 GB",
+  { title: "Marvel's Spider-Man: Miles Morales", id: "PPSA01411", version: "v01.015.001", format: "PKG", size: "52.48 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
     links: ["https://vikingfile.com/f/7otn26jUrP"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "Audio en español latino y textos en español." },
 
-  { title: "Marvel's Spider-Man Remastered", id: "PPSA01467", version: "v01.008.001", format: "FPKG", size: "66.70 GB",
+  { title: "Marvel's Spider-Man Remastered", id: "PPSA01467", version: "v01.008.001", format: "PKG", size: "66.70 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
     links: ["https://vikingfile.com/f/mPMeeqNzhw"],
     ampr: "", firmware: "13.42", credits: "Jota Muñoz",
     notes: "Audio en español latino y textos en español. Sin backport aplicado." },
 
-  { title: "STAR WARS: Galactic Racer", id: "PPSA28416", version: "v01.003", format: "FPKG", size: "33.06 GB",
+  { title: "STAR WARS: Galactic Racer", id: "PPSA28416", version: "v01.003", format: "PKG", size: "33.06 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
     links: ["https://vikingfile.com/f/W8eiC9CjHV"],
     ampr: "", firmware: "13.42", credits: "Jota Muñoz",
     notes: "Audio en español latino y textos en español. Backport no especificado." },
 
-  { title: "Mafia: The Old Country", id: "PPSA14299", version: "v01.011.000", format: "FPKG", size: "40.82 GB",
+  { title: "Mafia: The Old Country", id: "PPSA14299", version: "v01.011.000", format: "PKG", size: "40.82 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3a17cd4420cb18ae2dd25416fb25653afb8cbffc0ad5808b.png",
     links: ["https://vikingfile.com/f/UeX3aekX4D"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "Audio en español latino y textos en español." },
 
-  { title: "Senua's Saga: Hellblade II", id: "PPSA25991", version: "v01.002", format: "FPKG", size: "42.57 GB",
+  { title: "Senua's Saga: Hellblade II", id: "PPSA25991", version: "v01.002", format: "PKG", size: "42.57 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/06bcdfa98de134bbf3e467cb5adc6409227cf037e156a79b.png",
     links: ["https://vikingfile.com/f/ouYD0BybcH"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "Audio en español latino y textos en español." },
 
-  { title: "Marvel's Spider-Man 2", id: "PPSA03016", version: "v01.004.003", format: "FPKG", size: "106.40 GB",
+  { title: "Marvel's Spider-Man 2", id: "PPSA03016", version: "v01.004.003", format: "PKG", size: "106.40 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
     links: ["https://vikingfile.com/f/vaWi5NsmSc"],
     ampr: "", firmware: "13.42", credits: "Jota Muñoz",
     notes: "Audio en español latino y textos en español. Sin backport aplicado." },
 
-  { title: "STAR WARS Jedi: Survivor", id: "PPSA07783", version: "v01.000.013", format: "FPKG", size: "140.22 GB",
+  { title: "STAR WARS Jedi: Survivor", id: "PPSA07783", version: "v01.000.013", format: "PKG", size: "140.22 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202211/2222/P9bgtvy2nFHcam3CDXAjAgh9.png",
     links: ["https://vikingfile.com/f/rl7eeIgqN2"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
@@ -988,67 +995,67 @@ const ITEMS = [
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "Formato LZ4. 3 links en orden: juego base, DLC y backport. Tamaño comprimido de 32 GB aproximadamente. Compatible con almacenamiento interno y externo." },
 
-  { title: "CONTROL Resonant", id: "PPSA34547", version: "01.300.300", format: "FPKG", size: "80 GB",
+  { title: "CONTROL Resonant", id: "PPSA34547", version: "01.300.300", format: "PKG", size: "80 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
     links: ["https://vikingfile.com/f/eAr86sm2jG", "https://vikingfile.com/f/qdecR1a2fO"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "2 links en orden: juego base y DLC. Audio y textos en español latino." },
 
-  { title: "ELDEN RING Deluxe Edition", id: "PPSA04609", version: "01.018.001", format: "FPKG", size: "72 GB",
+  { title: "ELDEN RING Deluxe Edition", id: "PPSA04609", version: "01.018.001", format: "PKG", size: "72 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202107/0902/8ew9QqHI1eLFFq5XdIOhN2Q2.jpg",
     links: ["https://vikingfile.com/f/Q8MCTjA1wo"],
     ampr: "", firmware: "3.xx+", credits: "Jota Muñoz",
     notes: "DLC incluido. Audio en inglés y textos en español. Para que los textos aparezcan en español, la consola debe estar configurada en Español (España)." },
 
-  { title: "Final Fantasy XVI Complete Edition", id: "PPSA10665", version: "v01.003.004", format: "FPKG", size: "100 GB",
+  { title: "Final Fantasy XVI Complete Edition", id: "PPSA10665", version: "v01.003.004", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202212/0108/yPQHi9pITw5RwQnuQcY0262O.jpg",
     links: ["https://vikingfile.com/f/5XsLC8H042"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "2 links en orden: juego base y backport. Audio en inglés, francés, alemán, italiano, japonés y español latino. Textos en árabe, inglés, francés, alemán, italiano, japonés, polaco, portugués de Brasil, ruso, español y español latino." },
 
-  { title: "Final Fantasy VII Rebirth Deluxe Edition", id: "PPSA08668", version: "v01.080.000", format: "FPKG", size: "137 GB",
+  { title: "Final Fantasy VII Rebirth Deluxe Edition", id: "PPSA08668", version: "v01.080.000", format: "PKG", size: "137 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/6de6b1c4b0c475b5c28fd2011655ab8206ed846926fa1671.png",
     links: ["https://vikingfile.com/f/JY8Y7Zl6bk"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "Audio en alemán, francés, inglés y japonés. Textos en alemán, español, español latino, francés, inglés, italiano, japonés y portugués de Brasil." },
 
-  { title: "Horizon Zero Dawn Remastered", id: "PPSA13428", version: "01.008.001", format: "FPKG", size: "80 GB",
+  { title: "Horizon Zero Dawn Remastered", id: "PPSA13428", version: "01.008.001", format: "PKG", size: "80 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202010/0221/fyJ8d0eAliPhYzpjHioDPzLg.png",
     links: ["https://vikingfile.com/f/v0SYUmsFft"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "DLC incluido. Audio y textos en español latino" },
 
-  { title: "Horizon Forbidden West – Complete Edition", id: "PPSA17905", version: "01.030", format: "FPKG", size: "100 GB",
+  { title: "Horizon Forbidden West – Complete Edition", id: "PPSA17905", version: "01.030", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/f2jH2HOP0yYYQtDPd8LjqErv.jpg",
     links: ["https://vikingfile.com/f/MXHFa6Te9q"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "DLC incluido. Audio y textos en español latino. Región USA." },
 
-  { title: "Rise of the Ronin", id: "PPSA04540", version: "01.009", format: "FPKG", size: "100 GB",
+  { title: "Rise of the Ronin", id: "PPSA04540", version: "01.009", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202212/2201/HVGaSUgC1tFjZxeXER055twO.jpg",
     links: ["https://vikingfile.com/f/L4dL7wzyLN"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "Audio y textos en español latino. Región EUR. DLC por separado: https://vikingfile.com/f/rgSSoUGfFh" },
 
-  { title: "Death Stranding Director's Cut", id: "PPSA01969", version: "01.005", format: "FPKG", size: "64 GB",
+  { title: "Death Stranding Director's Cut", id: "PPSA01969", version: "01.005", format: "PKG", size: "64 GB",
     image: "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/rS7dirQTbNRco8GdBQdeLV2d.png",
     links: ["https://vikingfile.com/f/VrHsbuigl0"],
     ampr: "", firmware: "3.xx+", credits: "Jota Muñoz",
     notes: "DLC integrado. Audio y textos en español. Región USA." },
 
-  { title: "DOOM Eternal", id: "PPSA01982", version: "01.011", format: "FPKG", size: "80 GB",
+  { title: "DOOM Eternal", id: "PPSA01982", version: "01.011", format: "PKG", size: "80 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202010/0114/b4Q1XWYaTdJLUvRuALuqr0wP.png",
     links: ["https://vikingfile.com/f/uqfjxT2qNQ"],
     ampr: "", firmware: "3.xx+", credits: "Jota Muñoz",
     notes: "Audio y textos en español. Región USA. DLC por separado: https://vikingfile.com/f/tgU0KHoYht" },
 
-  { title: "WWE 2K26 Monday Night War Edition", id: "PPSA34299", version: "01.018", format: "FPKG", size: "131 GB",
+  { title: "WWE 2K26 Monday Night War Edition", id: "PPSA34299", version: "01.018", format: "PKG", size: "131 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
     links: ["https://vikingfile.com/f/o1POfZmjYq"],
     ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
     notes: "DLC integrado. Audio en inglés y textos en español. Región USA." },
 
-  { title: "Clive Barker's Hellraiser: Revival", id: "PPSA25642", version: "01.005.000", format: "FPKG", size: "53.0 GB",
+  { title: "Clive Barker's Hellraiser: Revival", id: "PPSA25642", version: "01.005.000", format: "PKG", size: "53.0 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
     links: ["https://vikingfile.com/f/9YAHjYBcpj#"],
     ampr: "", firmware: "4.03 BACKPORT", credits: "THEBALDEAGLE",
@@ -1060,7 +1067,7 @@ const ITEMS = [
     ampr: "", firmware: "11.60+", credits: "Marco",
     notes: "Recopilación lista para jugar, 60FPS" },
 
-  { title: "Resident Evil 4", id: "PPSA07411", version: "01.590.000", format: "FPKG", size: "76.50 GB",
+  { title: "Resident Evil 4", id: "PPSA07411", version: "01.590.000", format: "PKG", size: "76.50 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202207/2509/85p2Dwh5iDhUzRKe40QeNYh3.png",
     links: ["https://vikingfile.com/f/OTmuycipxT"],
     ampr: "", firmware: "7.00+", credits: "Kaz Marín",
@@ -1072,25 +1079,25 @@ const ITEMS = [
     ampr: "", firmware: "13.60", credits: "Francisco M Chavez",
     notes: "Descarguen el archivo, coloquen el contenido en la carpeta homebrew y móntenlo con ShadowMount Plus. ⚠️ La primera ejecución tarda aproximadamente 1 hora y media compilando shaders. ¡No cierren el juego! Las siguientes veces iniciará normalmente." },
 
-  { title: "Trails in the sky 1st chapter", id: "PPSA28465", version: "1.006.000", format: "FPKG", size: "21.39 GB",
+  { title: "Trails in the sky 1st chapter", id: "PPSA28465", version: "1.006.000", format: "PKG", size: "21.39 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202501/2002/e99b45be8bb20858c45f4af61d156d86aa48493774bcb4d0.png",
     links: ["https://vikingfile.com/f/BhGTe1USKb"],
     ampr: "", firmware: "13.42 Y 13.60", credits: "Jota Muñoz",
     notes: "Ninguna" },
 
-  { title: "Resident Evil Village", id: "PPSA01556", version: "01.210.000", format: "FPKG", size: "41 GB",
+  { title: "Resident Evil Village", id: "PPSA01556", version: "01.210.000", format: "PKG", size: "41 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/FkzwjnJknkrFlozkTdeQBMub.png",
     links: ["https://vikingfile.com/f/kCPhhhQI9s"],
     ampr: "", firmware: "4.XX+", credits: "Kaz Marín",
     notes: "En caso de que no se activen los dlcs o pantalla negra, activar shadow mount plus." },
 
-  { title: "Returnal", id: "PPSA01285", version: "v03.000.005", format: "FPKG", size: "64.5 GB",
+  { title: "Returnal", id: "PPSA01285", version: "v03.000.005", format: "PKG", size: "64.5 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202011/0415/FlDoLAOQRrIR6On9aIwBu3it.jpg",
     links: ["https://vikingfile.com/f/82f3Kskjhk"],
     ampr: "", firmware: "9.xx+", credits: "H1kar2",
     notes: "Audio y subtitulos en español latino desbloqueado siendo la versión EUR, probado en versión 11.20 ps5 slim" },
 
-  { title: "SAROS", id: "PPSA07632", version: "v01.005.002", format: "FPKG", size: "81.73 GiB",
+  { title: "SAROS", id: "PPSA07632", version: "v01.005.002", format: "PKG", size: "81.73 GiB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/89c3538003fb34870e745493412408eeeed5f02b32c55d23.png",
     links: ["https://vikingfile.com/f/sQMoKHz3G8"],
     ampr: "", firmware: "11.xx+", credits: "H1kar2",
@@ -1102,13 +1109,13 @@ const ITEMS = [
     ampr: "0.4.2.1", firmware: "10.xx Backport", credits: "Luis Gómez",
     notes: "Se realizó backport version 10.xx desde 13.xx y se convirtio de carpeta a ZSTD desde dlpsgame" },
 
-  { title: "GTA VI Ultimate Edition", id: "PPSA38500-2", version: "v01.002", format: "FPKG", size: "197 GB",
+  { title: "GTA VI Ultimate Edition", id: "PPSA38500-2", version: "v01.002", format: "PKG", size: "197 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
     links: ["https://vikingfile.com/f/ukskoQ2XGF", "https://vikingfile.com/f/TGXCJrpQAL"],
     ampr: "", firmware: "4.xx+", credits: "@itz_pippo\nDLC: PSXJowie",
     notes: "Dump de Pippo, incluye backport hasta 4.xx y solución al error al cerrar el juego. DLC incluido en el segundo link. No olvides seguir a Pippo en X y unirte a su grupo de Telegram: https://telegram.me/+fkqbayWD0K1iYmE0" },
 
-  { title: "God Of War Ragnarok", id: "PPSA08329", version: "06.600", format: "FPKG", size: "102.92 GB",
+  { title: "God Of War Ragnarok", id: "PPSA08329", version: "06.600", format: "PKG", size: "102.92 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1e48e3b7d11fc2da3de62ad8a2a2d3c2882e1bb4ce6caadb.jpg",
     links: ["https://vikingfile.com/f/wqRasHFldE", "https://vikingfile.com/f/ZRR9Vw8hBt", "https://vikingfile.com/f/usJJDcaSjR"],
     ampr: "Probado con kstuff test3", firmware: "7.00+", credits: "Kaz Marín",
@@ -1132,7 +1139,7 @@ const ITEMS = [
     ampr: "0.5.1", firmware: "12.00", credits: "Waton Pablo",
     notes: "probado con kstuff 1.11 + shadowmount , m2 interna, (fallos minimos de texturas 2 o 3 segundos)" },
 
-  { title: "Grand Theft Auto VI", id: "PPSA38500", version: "v01.002", format: "FPKG", size: "205.8 GB",
+  { title: "Grand Theft Auto VI", id: "PPSA38500", version: "v01.002", format: "PKG", size: "205.8 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
     links: ["https://vikingfile.com/f/0vbDG3eK1C", "https://vikingfile.com/f/ShlDREbOUQ"],
     ampr: "", firmware: "11.60+", credits: "@yared_cf",
@@ -1144,31 +1151,31 @@ const ITEMS = [
     ampr: "ampr-emu-ng 0.5.1", firmware: "7.00+", credits: "PSXJowie",
     notes: "Sigueme aca https://www.facebook.com/groups/1360606341513689/ o https://francovoid9.github.io/zstd-catalog/. Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1." },
 
-  { title: "The Last Of Us", id: "PPSA03396", version: "v02.000.000", format: "FPKG", size: "73.92 GB",
+  { title: "The Last Of Us", id: "PPSA03396", version: "v02.000.000", format: "PKG", size: "73.92 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/aZKLRcjaZ8HL03ODxYMZDfaH.png",
     links: ["https://vikingfile.com/f/2euOu3M6BQ"],
     firmware: "4.xx (Backport)", credits: "@Romina-Pol",
     notes: "Tiene Audio (Español Latino)" },
 
-  { title: "Spiderman Remaster", id: "PPSA01467-2", version: "v01.008.001", format: "FPKG", size: "65 GB",
+  { title: "Spiderman Remaster", id: "PPSA01467-2", version: "v01.008.001", format: "PKG", size: "65 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
     links: ["https://vikingfile.com/f/SzrRK2spNw"],
     firmware: "4.xx+", credits: "Sugus",
     notes: "Probado en 13.60 con la 3era version del Kstuff" },
 
-  { title: "Resident Evil Requiem", id: "PPSA31246", version: "01.310.000", format: "FPKG", size: "72.50 GB",
+  { title: "Resident Evil Requiem", id: "PPSA31246", version: "01.310.000", format: "PKG", size: "72.50 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
     links: ["https://vikingfile.com/f/vBnhH0pe4o"],
     firmware: "4.00+", credits: "Kaz Marín",
     notes: "FPKG con dlcs y Leo Must Die añadidos, solo debes activar kstuff y shadow Mount Plus para validar las licencias de los dlc´s." },
 
-  { title: "Marvel Spiderman - Miles Morales", id: "PPSA01411-2", version: "v01.015.001", format: "FPKG", size: "48.81 GB",
+  { title: "Marvel Spiderman - Miles Morales", id: "PPSA01411-2", version: "v01.015.001", format: "PKG", size: "48.81 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
     links: ["https://vikingfile.com/f/uwVLTizBxR"],
     firmware: "5.xx+", credits: "Luifer",
     notes: "FPKG español latino" },
 
-  { title: "Ratchet & Clank: Drift Apart", id: "PPSA01473", version: "v01.005.003", format: "FPKG", size: "40.10 GB",
+  { title: "Ratchet & Clank: Drift Apart", id: "PPSA01473", version: "v01.005.003", format: "PKG", size: "40.10 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202101/2921/CrGbGyUFNdkZKbg9DM2qPTE1.jpg",
     links: ["https://vikingfile.com/f/5KWtRoxild"],
     firmware: "4.xx+", credits: "Luifer",
@@ -2053,7 +2060,7 @@ let selectedFormat = 'all';
 
 function categoriaFormato(formato) {
   const f = String(formato ?? '').trim().toUpperCase();
-  return ['ZSTD', 'FPKG', 'PORTS'].includes(f) ? f : 'other';
+  return ['PKG', 'ZSTD', 'PORTS', 'FPKG'].includes(f) ? f : 'other';
 }
 
 /* ============ CAMBIO DE TEMA ============ */
@@ -2410,9 +2417,10 @@ const exportDropdown = document.getElementById('exportDropdown');
 
 const EXPORT_FORMATS = {
   all:   { label: 'Todos', category: 'game' },
-  FPKG:  { label: 'FPKG',  category: 'fpkg' },
+  PKG:   { label: 'PKG',   category: 'pkg' },
   ZSTD:  { label: 'ZSTD',  category: 'zstd' },
   PORTS: { label: 'Ports', category: 'ports' },
+  FPKG:  { label: 'FPKG',  category: 'fpkg' },
   other: { label: 'Otros', category: 'game' }
 };
 
