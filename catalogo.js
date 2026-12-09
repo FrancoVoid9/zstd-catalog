@@ -584,7 +584,7 @@ if(isDetail){
   const all=groupItems(currentGroup);
   document.title=currentGroup.title+' · Catálogo PS5';
   document.getElementById('detailHead').hidden=false;
-  document.getElementById('detailHead').innerHTML=coverHtml(all.find(i=>i.image)||all[0],currentGroup.title)+`<div><h2>${esc(currentGroup.title)}</h2><p>${all.length} aportes independientes</p><p>${esc([...new Set(all.map(baseID))].join(' · '))}</p><p>Consulta ID, versión, formato y notas de cada aporte. Agrupar no confirma compatibilidad.</p></div>`;
+  document.getElementById('detailHead').innerHTML=coverHtml(all.find(i=>i.image)||all[0],currentGroup.title)+`<div><h2>${esc(currentGroup.title)}</h2><p>${all.length} aportes independientes</p><p>${esc([...new Set(all.map(baseID))].join(' · '))}</p><p>Consulta ID, versión, formato y notas de cada aporte.</p></div>`;
   document.getElementById('detailFilters').hidden=false;
   for(const [el,values] of [[idFilter,[...new Set(all.map(i=>String(i.id)))]],[versionFilter,[...new Set(all.map(i=>i.version))]]]){
    for(const v of values){const o=document.createElement('option');o.value=v;o.textContent=v;el.append(o);} el.addEventListener('change',render);
