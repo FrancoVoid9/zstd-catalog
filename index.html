@@ -867,6 +867,138 @@ button {
 
 const ITEMS = [
   /* BOT:INICIO */
+
+Loading older messages…
+Continued from
+Modificar worker Cloudflare (1)
+Gracias, ahora otro request para la página de subir. Note que al dar clic en la casilla de formato sí te deja escribir, pero automáticamente se despliegan las opciones. No quiero que se desplieguen automáticamente al dar clic en el campo de escribir. Solo que se desplieguen si se da clic en la flecha. Y una vez dando clic en la flecha, quiero que solamente estén PKG como primera opción, después CTCTD, luego F PKG y luego PORT. Quiero que PKG entre paréntesis tenga PS5 y F PKG entre paréntesis tenga PS4
+Listo. Modifiqué el campo Formato para que las opciones no se desplieguen automáticamente al hacer clic o escribir.
+
+Descargar index.html actualizado⁠
+
+Así funcionará ahora
+Formato *
+Escribe o selecciona un formato
+Demostración interactiva. Puedes escribir libremente o pulsar la flecha.
+Comportamiento
+Al pulsar el campo, únicamente podrás escribir.
+
+Al pulsar la flecha, aparecerán las cuatro opciones en el orden solicitado.
+
+Las indicaciones (PS5) y (PS4) son únicamente visuales. Se registrará PKG o FPKG respectivamente.
+
+Se seguirá permitiendo escribir cualquier otro formato, incluyendo LZ4.
+
+Interpreté CTCTD como ZSTD y PORT como Ports, para mantener la nomenclatura del catálogo.
+
+Verificaciones realizadas
+Probé el selector en Chromium con dimensiones de escritorio y móvil. Funcionaron correctamente la escritura libre, la selección de formatos, el cierre del menú, la navegación por teclado y el bloqueo del campo durante el registro.
+
+El código pasó de 1,751 a 1,813 líneas debido a la incorporación del selector personalizado. La lógica de subida y publicación permanece intacta. Falta comprobarlo en producción.
+
+Solo debes reemplazar subir/index.html en GitHub. No necesitas modificar los Workers ni la base de datos.
+
+
+index.html
+HTML
+
+Pasted text.txt
+Document
+ahora, para los items de catalogo y la base de datos, hay que cambiar unos creditos. Todos los que sea de Jota Aravena o Jota Muñoz, cambiarlos a unicamente Jota Aravena:
+
+
+
+Listo. Unifiqué los créditos utilizando la lista actualizada de los 202 aportes que me compartiste.
+
+1. Correcciones realizadas
+Créditos anteriores
+
+Cantidad
+
+Créditos finales
+
+Jota Muñoz
+
+25
+
+Jota Aravena
+
+Jota Aravena Muñoz
+
+6
+
+Jota Aravena
+
+Jota Aravena
+
+3
+
+Sin cambios
+
+Total
+
+34
+
+Jota Aravena
+
+Se modificaron 31 aportes. Los otros 171 permanecen intactos.
+
+2. Archivos actualizados
+Descargar index.html completo⁠
+
+Descargar únicamente los ITEMS corregidos⁠
+
+El HTML completo conserva el botón verde «Sube tus juegos», la búsqueda por créditos, los filtros y la exportación JSON.
+
+Comprobé los 202 registros individualmente y confirmé que únicamente cambiaron los créditos correspondientes. También completé la llave de cierre del último item, que faltaba en el texto pegado. La sintaxis JavaScript es correcta.
+
+3. Actualizar la base de datos D1
+Como siempre, primero verificaremos los registros antes de modificarlos.
+
+Ejecuta esta consulta en la consola de D1:
+
+SELECT credits, COUNT(*) AS cantidad
+FROM files
+WHERE status = 'subido'
+  AND TRIM(credits) COLLATE NOCASE IN (
+    'Jota Aravena',
+    'Jota Muñoz',
+    'Jota Aravena Muñoz'
+  )
+GROUP BY credits;
+
+El resultado esperado es:
+
+credits
+
+cantidad
+
+Jota Aravena
+
+3
+
+Jota Aravena Muñoz
+
+6
+
+Jota Muñoz
+
+25
+
+No he modificado los nombres de colaboradores que aparezcan dentro de las notas ni otros campos.
+
+Todavía no reemplaces el HTML en GitHub. Compárteme primero el resultado de D1 y continuamos con la corrección de la base de datos.
+
+
+index.html
+HTML
+
+items_corregidos.txt
+Document
+
+
+
+
   { title: "Split Fiction", id: "PPSA08560", version: "V01.500.000", format: "PKG", size: "77.3 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/2f22fe90e5d24b586128d129bd40fe6a336a6803b4cf36aa.png",
     links: ["https://vikingfile.com/f/kcasyR3Q0M", "https://vikingfile.com/f/hzPDrleQ31"],
@@ -942,25 +1074,25 @@ const ITEMS = [
   { title: "Grand Theft Auto IV Complete Edition", id: "PPSA94004", version: "v01.015", format: "PKG", size: "15 GB",
     image: "https://m.media-amazon.com/images/M/MV5BNTI1ZmUzNTktYTQ1Mi00ODIwLWI4YzAtZWU1YjY5MjA5ZDk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     links: ["https://vikingfile.com/f/xEPpQfNqbt"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "DLC integrado" },
 
   { title: "TopSpin 2K25", id: "PPSA06899", version: "v01.015", format: "PKG", size: "30 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202403/0618/f71bebb32d052cd04f6a092a16e682094634eb7d89f1c3bd.png",
     links: ["https://vikingfile.com/f/A9Gdp454lC"],
-    ampr: "", firmware: "4.00+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.00+", credits: "Jota Aravena",
     notes: "DLC integrado" },
 
   { title: "The Last of Us Part II Remastered Deluxe Edition", id: "PPSA15508", version: "v02.001.010", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
     links: ["https://vikingfile.com/f/wy17K9JKD3"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Sin DLC" },
 
   { title: "Teenage Mutant Ninja Turtles Shredder's Revenge", id: "PPSA06732", version: "v01.010", format: "PKG", size: "1 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202206/1710/vdngz6PlPHhX1JM06aTnuny6.png",
     links: ["https://vikingfile.com/f/2rzYaYvQu2", "https://vikingfile.com/f/aXsXVQCWSl"],
-    ampr: "", firmware: "4.00+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.00+", credits: "Jota Aravena",
     notes: "2 links, juego base y DLC" },
 
   { title: "ASTRO BOT", id: "PPSA21567", version: "01.018.000", format: "PKG", size: "41.0 GB",
@@ -973,121 +1105,121 @@ const ITEMS = [
   { title: "Ghost of Yotei Complete Edition", id: "PPSA26344", version: "02.002", format: "PKG", size: "122 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/2116/395b45219557497b6580e4ce372f8dea604ee5dd16f45da5.png",
     links: ["https://vikingfile.com/f/KeVP2w4yg1", "https://vikingfile.com/f/dsHAPsi75a"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "2 links en orden: juego base y DLC. Audio y textos en español latino." },
 
   { title: "Marvel's Spider-Man: Miles Morales", id: "PPSA01411", version: "v01.015.001", format: "PKG", size: "52.48 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
     links: ["https://vikingfile.com/f/7otn26jUrP"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español." },
 
   { title: "Marvel's Spider-Man Remastered", id: "PPSA01467", version: "v01.008.001", format: "PKG", size: "66.70 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
     links: ["https://vikingfile.com/f/mPMeeqNzhw"],
-    ampr: "", firmware: "13.42", credits: "Jota Muñoz",
+    ampr: "", firmware: "13.42", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español. Sin backport aplicado." },
 
   { title: "STAR WARS: Galactic Racer", id: "PPSA28416", version: "v01.003", format: "PKG", size: "33.06 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
     links: ["https://vikingfile.com/f/W8eiC9CjHV"],
-    ampr: "", firmware: "13.42", credits: "Jota Muñoz",
+    ampr: "", firmware: "13.42", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español. Backport no especificado." },
 
   { title: "Mafia: The Old Country", id: "PPSA14299", version: "v01.011.000", format: "PKG", size: "40.82 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3a17cd4420cb18ae2dd25416fb25653afb8cbffc0ad5808b.png",
     links: ["https://vikingfile.com/f/UeX3aekX4D"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español." },
 
   { title: "Senua's Saga: Hellblade II", id: "PPSA25991", version: "v01.002", format: "PKG", size: "42.57 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/06bcdfa98de134bbf3e467cb5adc6409227cf037e156a79b.png",
     links: ["https://vikingfile.com/f/ouYD0BybcH"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español." },
 
   { title: "Marvel's Spider-Man 2", id: "PPSA03016", version: "v01.004.003", format: "PKG", size: "106.40 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
     links: ["https://vikingfile.com/f/vaWi5NsmSc"],
-    ampr: "", firmware: "13.42", credits: "Jota Muñoz",
+    ampr: "", firmware: "13.42", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español. Sin backport aplicado." },
 
   { title: "STAR WARS Jedi: Survivor", id: "PPSA07783", version: "v01.000.013", format: "PKG", size: "140.22 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202211/2222/P9bgtvy2nFHcam3CDXAjAgh9.png",
     links: ["https://vikingfile.com/f/rl7eeIgqN2"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Audio en español latino y textos en español." },
 
   { title: "DRAGON BALL Sparking! ZERO", id: "PPSA15210-3", version: "3.000.005", format: "ZSTD", size: "57 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
     links: ["https://vikingfile.com/f/flq5aWb3rO", "https://vikingfile.com/f/JvBtakr9CW", "https://vikingfile.com/f/9vEWJlOuiB"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "3 links en orden: juego base, DLC y backport. Tamaño comprimido de 32 GB aproximadamente. Compatible con almacenamiento interno y externo." },
 
   { title: "DRAGON BALL Sparking! ZERO", id: "PPSA15210-2", version: "3.000.005", format: "LZ4", size: "57 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
     links: ["https://vikingfile.com/f/ZPK6D9dH0q", "https://vikingfile.com/f/JvBtakr9CW", "https://vikingfile.com/f/9vEWJlOuiB"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Formato LZ4. 3 links en orden: juego base, DLC y backport. Tamaño comprimido de 32 GB aproximadamente. Compatible con almacenamiento interno y externo." },
 
   { title: "CONTROL Resonant", id: "PPSA34547", version: "01.300.300", format: "PKG", size: "80 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
     links: ["https://vikingfile.com/f/eAr86sm2jG", "https://vikingfile.com/f/qdecR1a2fO"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "2 links en orden: juego base y DLC. Audio y textos en español latino." },
 
   { title: "ELDEN RING Deluxe Edition", id: "PPSA04609", version: "01.018.001", format: "PKG", size: "72 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202107/0902/8ew9QqHI1eLFFq5XdIOhN2Q2.jpg",
     links: ["https://vikingfile.com/f/Q8MCTjA1wo"],
-    ampr: "", firmware: "3.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "3.xx+", credits: "Jota Aravena",
     notes: "DLC incluido. Audio en inglés y textos en español. Para que los textos aparezcan en español, la consola debe estar configurada en Español (España)." },
 
   { title: "Final Fantasy XVI Complete Edition", id: "PPSA10665", version: "v01.003.004", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202212/0108/yPQHi9pITw5RwQnuQcY0262O.jpg",
     links: ["https://vikingfile.com/f/5XsLC8H042"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "2 links en orden: juego base y backport. Audio en inglés, francés, alemán, italiano, japonés y español latino. Textos en árabe, inglés, francés, alemán, italiano, japonés, polaco, portugués de Brasil, ruso, español y español latino." },
 
   { title: "Final Fantasy VII Rebirth Deluxe Edition", id: "PPSA08668", version: "v01.080.000", format: "PKG", size: "137 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/6de6b1c4b0c475b5c28fd2011655ab8206ed846926fa1671.png",
     links: ["https://vikingfile.com/f/JY8Y7Zl6bk"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Audio en alemán, francés, inglés y japonés. Textos en alemán, español, español latino, francés, inglés, italiano, japonés y portugués de Brasil." },
 
   { title: "Horizon Zero Dawn Remastered", id: "PPSA13428", version: "01.008.001", format: "PKG", size: "80 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202010/0221/fyJ8d0eAliPhYzpjHioDPzLg.png",
     links: ["https://vikingfile.com/f/v0SYUmsFft"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "DLC incluido. Audio y textos en español latino" },
 
   { title: "Horizon Forbidden West – Complete Edition", id: "PPSA17905", version: "01.030", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/f2jH2HOP0yYYQtDPd8LjqErv.jpg",
     links: ["https://vikingfile.com/f/MXHFa6Te9q"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "DLC incluido. Audio y textos en español latino. Región USA." },
 
   { title: "Rise of the Ronin", id: "PPSA04540", version: "01.009", format: "PKG", size: "100 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202212/2201/HVGaSUgC1tFjZxeXER055twO.jpg",
     links: ["https://vikingfile.com/f/L4dL7wzyLN"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "Audio y textos en español latino. Región EUR. DLC por separado: https://vikingfile.com/f/rgSSoUGfFh" },
 
   { title: "Death Stranding Director's Cut", id: "PPSA01969", version: "01.005", format: "PKG", size: "64 GB",
     image: "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/rS7dirQTbNRco8GdBQdeLV2d.png",
     links: ["https://vikingfile.com/f/VrHsbuigl0"],
-    ampr: "", firmware: "3.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "3.xx+", credits: "Jota Aravena",
     notes: "DLC integrado. Audio y textos en español. Región USA." },
 
   { title: "DOOM Eternal", id: "PPSA01982", version: "01.011", format: "PKG", size: "80 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202010/0114/b4Q1XWYaTdJLUvRuALuqr0wP.png",
     links: ["https://vikingfile.com/f/uqfjxT2qNQ"],
-    ampr: "", firmware: "3.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "3.xx+", credits: "Jota Aravena",
     notes: "Audio y textos en español. Región USA. DLC por separado: https://vikingfile.com/f/tgU0KHoYht" },
 
   { title: "WWE 2K26 Monday Night War Edition", id: "PPSA34299", version: "01.018", format: "PKG", size: "131 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
     links: ["https://vikingfile.com/f/o1POfZmjYq"],
-    ampr: "", firmware: "4.xx+", credits: "Jota Muñoz",
+    ampr: "", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "DLC integrado. Audio en inglés y textos en español. Región USA." },
 
   { title: "Clive Barker's Hellraiser: Revival", id: "PPSA25642", version: "01.005.000", format: "PKG", size: "53.0 GB",
@@ -1117,7 +1249,7 @@ const ITEMS = [
   { title: "Trails in the sky 1st chapter", id: "PPSA28465", version: "1.006.000", format: "PKG", size: "21.39 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202501/2002/e99b45be8bb20858c45f4af61d156d86aa48493774bcb4d0.png",
     links: ["https://vikingfile.com/f/BhGTe1USKb"],
-    ampr: "", firmware: "13.42 Y 13.60", credits: "Jota Muñoz",
+    ampr: "", firmware: "13.42 Y 13.60", credits: "Jota Aravena",
     notes: "Ninguna" },
 
   { title: "Resident Evil Village", id: "PPSA01556", version: "01.210.000", format: "PKG", size: "41 GB",
@@ -1339,19 +1471,19 @@ const ITEMS = [
   { title: "Senua's Saga: Hellblade II", id: "PPSA25991", version: "v01.002", format: "ZSTD", size: "45 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/06bcdfa98de134bbf3e467cb5adc6409227cf037e156a79b.png",
     links: ["https://vikingfile.com/f/Meb5Y8xKRc"],
-    ampr: "0.3.4", firmware: "10.xx", credits: "Jota Aravena Muñoz",
+    ampr: "0.3.4", firmware: "10.xx", credits: "Jota Aravena",
     notes: "" },
 
   { title: "WWE 2K26", id: "PPSA34299", version: "v01.018", format: "ZSTD", size: "138 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
     links: ["https://vikingfile.com/f/iolMERe33Z"],
-    ampr: "0.3.4", firmware: "4.xx", credits: "Jota Aravena Muñoz",
+    ampr: "0.3.4", firmware: "4.xx", credits: "Jota Aravena",
     notes: "" },
 
   { title: "Star Wars: Galactic Racer", id: "PPSA28416", version: "v01.003.001", format: "ZSTD", size: "35 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
     links: ["https://vikingfile.com/f/Ys86NOIlm9"],
-    ampr: "0.3.4", firmware: "13.xx", credits: "Jota Aravena Muñoz",
+    ampr: "0.3.4", firmware: "13.xx", credits: "Jota Aravena",
     notes: "No incluye backport. Descargar de DLPS o SuperPSX" },
 
   { title: "Dead Island 2", id: "PPSA03098", version: "01.000.011", format: "ZSTD", size: "67.03 GB",
@@ -1435,7 +1567,7 @@ const ITEMS = [
   { title: "Death Stranding Director's Cut", id: "PPSA01969", version: "v01.005", format: "ZSTD", size: "65 GB",
     image: "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/rS7dirQTbNRco8GdBQdeLV2d.png",
     links: ["https://vikingfile.com/f/57HkQsT7um"],
-    ampr: "0.3.4", firmware: "11.xx+", credits: "Jota Aravena Muñoz",
+    ampr: "0.3.4", firmware: "11.xx+", credits: "Jota Aravena",
     notes: "" },
 
   { title: "Bleach: Rebirth of Souls", id: "PPSA03639", version: "01.040.003", format: "ZSTD", size: "31.9 GB",
@@ -1514,13 +1646,13 @@ const ITEMS = [
   { title: "Days Gone Remastered", id: "PPSA28180", version: "v1.036.180", format: "ZSTD", size: "45 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202011/0921/SypC9OYevRfIB2A4VfFi8qC5.jpg",
     links: ["https://vikingfile.com/f/Y62Sj5rag7"],
-    ampr: "0.3.4", firmware: "10.xx+", credits: "Jota Aravena Muñoz",
+    ampr: "0.3.4", firmware: "10.xx+", credits: "Jota Aravena",
     notes: "" },
 
   { title: "Mafia: The Old Country", id: "PPSA14299", version: "v1.011", format: "ZSTD", size: "41 GB",
     image: "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3a17cd4420cb18ae2dd25416fb25653afb8cbffc0ad5808b.png",
     links: ["https://vikingfile.com/f/tiWai0vfke"],
-    ampr: "0.3.4", firmware: "4.xx+", credits: "Jota Aravena Muñoz",
+    ampr: "0.3.4", firmware: "4.xx+", credits: "Jota Aravena",
     notes: "" },
 
   { title: "Dragon's Dogma 2", id: "PPSA09663", version: "04.000.000", format: "ZSTD", size: "82.5 GB",
@@ -2079,6 +2211,7 @@ const ITEMS = [
     links: ["https://vikingfile.com/f/BNgeKDXD1Q"],
     ampr: "v0.3.4", firmware: "4.xx+", credits: "Alejandro",
     notes: "" },
+
 
 ];
 
