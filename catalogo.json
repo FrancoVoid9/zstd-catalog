@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA08587",
+      "title": "Dragon ball XenoVerse 2",
+      "version": "v1.005.00",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2208/08fcbcbef5550d33d84dfd9c672a931bb66aa534ba633a50.png",
+      "description": "[PKG] FW: 4.xx | Dragon ball XenoVerse 2 + dlc | Créditos: Santiago A.",
+      "sizeBytes": 38192996680,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/WsamZHpchE"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03974",
       "title": "Cyberpunk 2077 Ultimate Edition",
       "version": "v02.310.100",
