@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA15210",
+      "title": "Dragon ball Sparkin Zero NEO",
+      "version": "v3.000.005",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
+      "description": "[PKG] FW: 4.xx | Dragon ball Sparkin Zero NEO+ dlc pkg | Créditos: Santiago Acosta",
+      "sizeBytes": 35970351104,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/pxcsSpL0n7"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA94011",
       "title": "Pokemon: Pokopia",
       "version": "1.2.1",
