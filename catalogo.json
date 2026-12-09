@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA00000",
+      "title": "Call Of Duty 3",
+      "version": "1.0",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4++ | Version de Xbox 360 Copiar carpeta a Homebrew | Créditos: Jota Aravena",
+      "sizeBytes": 4724464026,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/OolqxIWinN"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold",
       "version": "v01.000.000",
