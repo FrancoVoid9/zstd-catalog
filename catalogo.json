@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA09790",
+      "title": "Dragon Ball FighterZ",
+      "version": "v01.010",
+      "posterUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08992_00/2/i_f13f6b1fd57e69ddecc9fe236a32c2ebcbf9464e896d66ad62ed3dfadc6f5054/i/icon0.png",
+      "description": "[PKG] FW: 4.xx | Dragon Ball FighterZ + dlc incluído daima formato pkg | Créditos: Santiago Acosta",
+      "sizeBytes": 8181912699,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/0URkrAdKi4"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/o8NNG2xcK8"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA15210-2",
       "title": "Dragon ball Sparkin Zero NEO",
       "version": "v3.000.005",
