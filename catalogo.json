@@ -2,6 +2,44 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA13795",
+      "title": "Crash Team Racing Nitro Fueled",
+      "version": "v1.21",
+      "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0002/CUSA13795_00/NArMrNBkoQP6JFiyxllNL4F3YzEj52qQ.png",
+      "description": "[PKG] FW: 6.72 | Link 1 juego base Link 2 Update v1.21 Link 3 DLC | Créditos: Jota Aravena",
+      "sizeBytes": 13958643712,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/hu1848Mtg9"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/gofq9FH0Hj"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/ZOk0h9sf57"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA20747",
+      "title": "Beneath the earth - Backrooms",
+      "version": "v01.000.000",
+      "posterUrl": "",
+      "description": "[PKG] FW: 8++ | Créditos: Jota Aravena",
+      "sizeBytes": 2147483648,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/c08oRx0C2x"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28183",
       "title": "Assassin’s Creed Black Flag Resynced",
       "version": "v01.006.038",
