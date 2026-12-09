@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA28336",
+      "title": "S.T.A.L.K.E.R. 2 Heart of Chornobyl",
+      "version": "v01.022",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/f985fcf5dc5ca4e7b5d88af6f3489df134acbb878a226713.jpg",
+      "description": "[PKG] FW: 4.++ | Dlc y Backport 4++ acplicados | Créditos: Jota Aravena",
+      "sizeBytes": 190052302848,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/ukxn8GcV8b"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA20560",
       "title": "DOOM The Dark Ages",
       "version": "v01.016",
