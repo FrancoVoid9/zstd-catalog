@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA24701",
+      "title": "Digimon Story Time Stranger",
+      "version": "v01.000.012",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1318/4b7994e18a27cf87e3ca8c79ed3fc5f5fa32bece7032c8c0.png",
+      "description": "[PKG] FW: 10.xx+ | Incluye DLC | Créditos: kXmpX",
+      "sizeBytes": 21066814587,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/EnPcEwSU7l"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28180",
       "title": "Days Gone Remastered",
       "version": "v01.036.178",
