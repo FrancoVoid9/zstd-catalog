@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Catálogo PS5 · Prototipo</title><link rel="stylesheet" href="../estilos.css"></head>
+<body data-page="detail">
+
+<header>
+  <div class="brand">
+    
+
+    <div id="brand-text">
+      <h1>Catálogo PS5 · Prototipo</h1>
+      <p>Vista experimental por juegos y aportes</p>
+      <p id="count" class="count"></p>
+    </div>
+  </div>
+
+  <!-- Switch de tema y botón de Facebook -->
+  <div class="header-actions">
+    <details class="export-dropdown" id="exportDropdown">
+      <summary class="export-btn">
+        📥 Exportar JSON ▾
+      </summary>
+
+      <div class="export-menu">
+        <div class="export-menu-title">
+          Exportar catálogo
+        </div>
+
+        <button type="button" data-export-format="all">Todos</button>
+        <button type="button" data-export-format="PKG">PKG</button>
+        <button type="button" data-export-format="ZSTD">ZSTD</button>
+        <button type="button" data-export-format="PORTS">Ports</button>
+        <button type="button" data-export-format="FPKG">FPKG</button>
+        <button type="button" data-export-format="other">Otros</button>
+      </div>
+    </details>
+
+    <label class="theme-switch" aria-label="Cambiar tema">
+      <input type="checkbox" id="themeToggle">
+      <span class="switch-track"></span>
+      <span id="themeLabel">Oscuro</span>
+    </label>
+  </div>
+</header>
+
+<p class="prototype-note">Copia de prueba: 202 aportes de la última lista disponible. No modifica el catálogo real ni la base de datos. Las portadas y enlaces originales requieren internet.</p>
+<div class="mode-bar" id="modeBar"><span class="mode-label">Mostrar por:</span><button type="button" id="gamesMode" aria-pressed="true" class="active">Juegos</button><button type="button" id="entriesMode" aria-pressed="false">Aportes</button></div>
+<div class="mode-bar" id="backBar" hidden><a id="backLink" class="back-link" href="../index.html">← Volver al catálogo</a></div>
+<section class="detail-head" id="detailHead" hidden></section>
+<div class="bar">
+  <button id="sort"
+          type="button"
+          aria-pressed="false"
+          aria-label="Ordenar de la A a la Z"
+          title="Ordenar de la A a la Z">
+    <span class="ico">🔤</span>
+    <span class="txt">A–Z</span>
+  </button>
+
+  <input id="search"
+         type="search"
+         placeholder="Buscar por título, ID o créditos..."
+         aria-label="Buscar">
+
+  <button id="view"
+          title="Cambiar entre cuadrícula y lista"
+          aria-label="Cambiar entre cuadrícula y lista">
+    &#9776;
+  </button>
+</div>
+
+<!-- Filtros de formato -->
+<div class="format-filter">
+  <button type="button"
+          class="active"
+          data-format="all"
+          aria-pressed="true">
+    Todos
+  </button>
+
+  <button type="button"
+          data-format="PKG"
+          aria-pressed="false">
+    PKG (PS5)
+  </button>
+
+  <button type="button"
+          data-format="ZSTD"
+          aria-pressed="false">
+    ZSTD
+  </button>
+
+  <button type="button"
+          data-format="PORTS"
+          aria-pressed="false">
+    Ports
+  </button>
+
+  <button type="button"
+          data-format="FPKG"
+          aria-pressed="false">
+    FPKG (PS4)
+  </button>
+
+  <button type="button"
+          data-format="other"
+          aria-pressed="false">
+    Otros
+  </button>
+</div>
+
+<div class="detail-filters" id="detailFilters" hidden><label>ID <select id="idFilter"><option value="all">Todos los IDs</option></select></label><label>Versión <select id="versionFilter"><option value="all">Todas las versiones</option></select></label></div>
+<p id="resultsCount" class="results-count" aria-live="polite"></p>
+<main class="grid" id="grid"></main>
+
+
+<script src="../datos.js"></script>
+<script src="../catalogo.js"></script>
+</body></html>

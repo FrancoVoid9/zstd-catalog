@@ -1,0 +1,14 @@
+PROTOTIPO LOCAL — CATÁLOGO POR JUEGOS
+
+1. Extrae el ZIP completo en una carpeta nueva.
+2. Abre index.html con Chrome, Edge o Firefox. No hace falta instalar nada.
+3. Alterna Juegos / Aportes. Abre Resident Evil Requiem para ver dos IDs, o Split Fiction para ver tres aportes distintos.
+4. En la ficha, filtra por ID, versión, formato o busca por título, ID y créditos. Vuelve con el enlace superior.
+5. El JSON de prueba se descarga localmente; conserva el esquema y un paquete por aporte.
+
+Los enlaces de los aportes y portadas son los originales. No se infiere DLC, Backport ni compatibilidad. Las notas siguen tal cual.
+No subir estos archivos al repositorio de producción: esta es una copia estática sin integración de Workers.
+Base: 202 aportes del último HTML disponible con créditos Jota unificados y Battlefield 1 en PKG. Las cuatro asociaciones entre IDs distintos son visuales y provisionales: Resident Evil Requiem, Ratchet & Clank Rift Apart, The Last of Us Part II Remastered y The Adventures of Elliot. No se han verificado externamente los IDs.
+La plantilla reutilizable es juego/index.html?id=...; datos.js contiene una sola copia de los ITEMS.
+
+Pruebas: sintaxis JavaScript y lógica con DOM simulado verificadas. No se pudo abrir el navegador de pruebas por una restricción del entorno; falta revisar visualmente en un navegador real.
