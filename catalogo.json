@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA28180",
+      "title": "Days Gone Remastered",
+      "version": "v01.036.178",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0921/SypC9OYevRfIB2A4VfFi8qC5.jpg",
+      "description": "[PKG] FW: 10.xx+ | Español Latino DLC preorder | Créditos: kXmpX",
+      "sizeBytes": 36485747180,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/UnmVx0HFPI"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99426",
       "title": "Xenoblade Chronicles: Definitive Edition",
       "version": "2.0.0",
