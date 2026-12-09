@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA20560",
+      "title": "DOOM The Dark Ages",
+      "version": "v01.016",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/1893e77387eec1591406d71c98f8d4074b7c32664c3bf5af.jpg",
+      "description": "[ZSTD] FW: 4++ | Link 1 Juego base Link 2 Backport 4++ + DLC | Créditos: Jota Aravena",
+      "sizeBytes": 107374182400,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/S6FMYmkqPV"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/OiuBE2md48"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA00000",
       "title": "Call Of Duty 3",
       "version": "1.0",
