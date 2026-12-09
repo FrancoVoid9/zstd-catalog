@@ -2,6 +2,40 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA15210-2",
+      "title": "Dragon ball Sparkin Zero NEO",
+      "version": "v3.000.005",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
+      "description": "[PKG] FW: 4.xx | Dragon ball Sparkin Zero NEO + dlc formato pkg | Créditos: Santiago Acosta",
+      "sizeBytes": 35970351104,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/pxcsSpL0n7"
+        },
+        {
+          "name": "akirabox.to",
+          "url": "https://akirabox.to/dZxG5RVBYmVj/file"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA07862",
+      "title": "Monster Hunter Wilds",
+      "version": "v01.041.040",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0506/ad5fa6b96324ad533229a4efa620e84b5c9935a35e8ee3f0.png",
+      "description": "[ZSTD] FW: 4.xx+ | ZSTD dentro de un solo archivo exfat | Créditos: kXmpX",
+      "sizeBytes": 67817533604,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/z090AwkqWp"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA15210",
       "title": "Dragon ball Sparkin Zero NEO",
       "version": "v3.000.005",
