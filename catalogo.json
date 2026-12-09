@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA08560",
+      "title": "Split Fiction",
+      "version": "v01.500.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/2f22fe90e5d24b586128d129bd40fe6a336a6803b4cf36aa.png",
+      "description": "[FPKG] FW: 4.xx+ | el juego necesita el Dlc para funcionar ofline se instala normal como pkg viene incluido en el segundo link | Créditos: Luiferr",
+      "sizeBytes": 83000242995,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/kcasyR3Q0M"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA94004-2",
       "title": "Grand Theft Auto IV (Con DLCS)",
       "version": "v01.015",
