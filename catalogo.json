@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99426",
+      "title": "Xenoblade Chronicles: Definitive Edition",
+      "version": "2.0.0",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4.xx+ (probado en 13.60) | Créditos: Nemurenai",
+      "sizeBytes": 14796162335,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/XGV4wEBsCu"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA09790",
       "title": "Dragon Ball FighterZ",
       "version": "v01.010",
