@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold",
+      "version": "v01.000.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/a1848584c4116a3c173d2f03bf7abfc8bb34bfc47cbda507.jpg",
+      "description": "[PKG] FW: 12 | Link 1 juego base Link 2 Backport 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 24696061952,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/N7ExkjMbFs"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/U3avORv0EP"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA08587",
       "title": "Dragon ball XenoVerse 2",
       "version": "v1.005.00",
