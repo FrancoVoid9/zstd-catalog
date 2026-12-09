@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA94011",
+      "title": "Pokemon: Pokopia",
+      "version": "1.2.1",
+      "posterUrl": "",
+      "description": "[PKG] FW: 4.xx+ (Probado en 13.60) | Créditos: Nemurenai",
+      "sizeBytes": 8375186227,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/tiepM5NHnG"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99199",
       "title": "The legend of zelda TOTK port ps5",
       "version": "v01.0",
