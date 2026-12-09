@@ -646,6 +646,15 @@
     .web-fields label {display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:650;min-width:0;}
     .web-fields input,.web-fields textarea {width:100%;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-weight:400;}
     .web-fields textarea {resize:vertical;min-height:70px;}
+    .web-format-field {display:flex;flex-direction:column;gap:6px;min-width:0;}
+    .web-format-control {position:relative;display:flex;align-items:stretch;min-width:0;}
+    .web-format-control #web_format {flex:1;border-radius:8px 0 0 8px;}
+    #webFormatToggle {flex:0 0 40px;display:grid;place-items:center;border:1px solid var(--line);border-left:0;border-radius:0 8px 8px 0;background:var(--bg);color:var(--text);}
+    #webFormatToggle:hover:not(:disabled) {color:var(--accent);}
+    #webFormatToggle[aria-expanded="true"] svg {transform:rotate(180deg);}
+    #webFormatOptions {position:absolute;top:calc(100% + 4px);left:0;right:0;z-index:20;padding:5px;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);}
+    #webFormatOptions button {display:block;width:100%;padding:9px 12px;text-align:left;background:transparent;color:var(--text);border:0;border-radius:5px;font-size:13px;}
+    #webFormatOptions button:hover,#webFormatOptions button:focus-visible {background:var(--bg);color:var(--accent);}
     .web-full {grid-column:1/-1;}
     .web-options {display:flex;align-items:flex-start;gap:8px;margin:14px 0;color:var(--muted);font-size:13px;}
     #webStatus {white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;}
@@ -732,7 +741,21 @@
             <label class="web-full">Nombre *<input id="web_title" maxlength="100" minlength="2" required placeholder="Nombre del juego"></label>
             <label>ID original *<input id="web_id" required maxlength="9" pattern="(?:[Pp][Pp][Ss][Aa]|[Cc][Uu][Ss][Aa])[0-9]{5}" placeholder="PPSA12345 o CUSA00010" title="PPSA o CUSA seguido de 5 dígitos, sin sufijo" autocapitalize="characters"></label>
             <label>Versión *<input id="web_version" maxlength="20" required placeholder="v01.000.000"></label>
-            <label>Formato *<input id="web_format" maxlength="512" required list="webFormats" placeholder="ZSTD, FPKG, Ports u otro"><datalist id="webFormats"><option value="ZSTD"><option value="FPKG"><option value="Ports"><option value="PKG"><option value="LZ4"></datalist></label>
+            <div class="web-format-field">
+              <label for="web_format">Formato *</label>
+              <div class="web-format-control" id="webFormatControl">
+                <input id="web_format" maxlength="512" required placeholder="Escribe o selecciona un formato" autocomplete="off">
+                <button id="webFormatToggle" type="button" aria-label="Mostrar opciones de formato" aria-expanded="false" aria-controls="webFormatOptions">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div id="webFormatOptions" role="group" aria-label="Formatos sugeridos" hidden>
+                  <button type="button" data-format="PKG">PKG (PS5)</button>
+                  <button type="button" data-format="ZSTD">ZSTD</button>
+                  <button type="button" data-format="FPKG">FPKG (PS4)</button>
+                  <button type="button" data-format="Ports">Ports</button>
+                </div>
+              </div>
+            </div>
             <label>Tamaño del juego *<input id="web_size" required placeholder="15.5 GB (sin unidad = GB)"></label>
             <label>AMPR (opcional)<input id="web_ampr" maxlength="30" placeholder="0.4.1"></label>
             <label>Firmware *<input id="web_firmware" maxlength="30" required placeholder="4.xx+"></label>
@@ -1560,6 +1583,43 @@
     const WEB_DRAFT_KEY = 'zstd-catalog:web-aporte:v1';
     const webFields = ['title','id','version','format','size','ampr','firmware','credits','notes'];
     const webForm = $('webForm');
+    // Las sugerencias solo se abren mediante la flecha; el formato sigue siendo libre.
+    const webFormatInput = $('web_format');
+    const webFormatToggle = $('webFormatToggle');
+    const webFormatOptions = $('webFormatOptions');
+    const webFormatControl = $('webFormatControl');
+    function setFormatOptions(open) {
+      webFormatOptions.hidden = !open;
+      webFormatToggle.setAttribute('aria-expanded', String(open));
+      webFormatToggle.setAttribute('aria-label', open ? 'Ocultar opciones de formato' : 'Mostrar opciones de formato');
+    }
+    webFormatToggle.addEventListener('click', () => {
+      if (!webFormatInput.disabled) setFormatOptions(webFormatOptions.hidden);
+    });
+    webFormatOptions.addEventListener('click', event => {
+      const option = event.target.closest('button[data-format]');
+      if (!option || webFormatInput.disabled) return;
+      webFormatInput.value = option.dataset.format;
+      setFormatOptions(false);
+      webFormatInput.focus();
+      webFormatInput.dispatchEvent(new Event('input', {bubbles:true}));
+      webFormatInput.dispatchEvent(new Event('change', {bubbles:true}));
+    });
+    webFormatInput.addEventListener('focus', () => setFormatOptions(false));
+    webFormatInput.addEventListener('input', () => setFormatOptions(false));
+    document.addEventListener('click', event => {
+      if (!webFormatControl.contains(event.target)) setFormatOptions(false);
+    });
+    webFormatControl.addEventListener('focusout', event => {
+      if (!webFormatControl.contains(event.relatedTarget)) setFormatOptions(false);
+    });
+    webFormatControl.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !webFormatOptions.hidden) {
+        event.preventDefault();
+        setFormatOptions(false);
+        webFormatToggle.focus();
+      }
+    });
     const emptyDraft = () => ({fields:null, receipts:[], completion:null, locked:false, published:false, id:null, manual:false, manualLinks:"", requestId:null});
     let draft = emptyDraft();
     let publishing = false;
@@ -1590,6 +1650,8 @@
       const busy=uploading||publishing;
       const locked=draft.locked||!!draft.completion||draft.published;
       for (const k of webFields) $('web_'+k).disabled=busy||locked;
+      webFormatToggle.disabled=busy||locked;
+      if (webFormatToggle.disabled) setFormatOptions(false);
       const manual=!!draft.manual;
       $('manualMode').checked=manual;
       $('manualMode').disabled=busy||locked||draft.receipts.length>0;
@@ -1670,7 +1732,7 @@
         } else {
           const detail=String(result.message||'');
           const queued=!detail||/En cola para la siguiente publicación automática/i.test(detail)||/Publicación procesada/i.test(detail);
-          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\n${queued?'Tu aporte está guardado en la base de datos y se publicará automáticamente en el catálogo (Puede demorar 5 minutos).':'Tu aporte está guardado en la base de datos. La publicación en el catálogo está pendiente. '+mensajeVisible(detail)+' Si la publicación no se completa, avisa a un administrador.'}\n\n${consultaOpcional}`);
+          webStatus(`¡Aporte registrado correctamente!\n${identification}\n\n${queued?'Tu aporte está guardado en la base de datos y se publicará automáticamente en el catálogo.':'Tu aporte está guardado en la base de datos. La publicación en el catálogo está pendiente. '+mensajeVisible(detail)+' Si la publicación no se completa, avisa a un administrador.'}\n\n${consultaOpcional}`);
         }
       } catch (error) {
         if (draft.id) {
