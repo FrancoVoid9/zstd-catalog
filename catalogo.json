@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03974",
+      "title": "Cyberpunk 2077 Ultimate Edition",
+      "version": "v02.310.100",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/6bAF2VVEamgKclalI0oBnoAe.jpg",
+      "description": "[PKG] FW: 4.xx+ | Probado en 13.60. DLC Incluidos, versión USA, audios en español latino. | Créditos: eishox",
+      "sizeBytes": 136365211648,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/dko2MECMao"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA24701",
       "title": "Digimon Story Time Stranger",
       "version": "v01.000.012",
