@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01341",
+      "title": "Demon’s Souls",
+      "version": "v01.007.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1717/qHFrrJINxIfsvIyudYAyjfDq.png",
+      "description": "[ZSTD] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 55834574848,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/SlffaRza9o"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA13795",
       "title": "Crash Team Racing Nitro Fueled",
       "version": "v1.21",
