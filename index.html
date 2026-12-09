@@ -777,7 +777,7 @@ button {
 
   <input id="search"
          type="search"
-         placeholder="Buscar por título o ID..."
+         placeholder="Buscar por título, ID o créditos..."
          aria-label="Buscar">
 
   <button id="view"
@@ -2259,7 +2259,8 @@ function render() {
     (
       !q ||
       i.title.toLowerCase().includes(q) ||
-      String(i.id).toLowerCase().includes(q)
+      String(i.id).toLowerCase().includes(q) ||
+      String(i.credits ?? '').toLowerCase().includes(q)
     )
   );
 
