@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA08560",
+      "title": "Split Fiction",
+      "version": "V01.500.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/2f22fe90e5d24b586128d129bd40fe6a336a6803b4cf36aa.png",
+      "description": "[PKG] FW: 4.xx+ | El juego necesita el Dic para funcionar ofline se instala normal como pkg viene incluido en el segundo link. De preferencia no abrir hasta instalar el DLC. | Créditos: Luiferr",
+      "sizeBytes": 83000242995,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/kcasyR3Q0M"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/hzPDrleQ31"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA05389",
       "title": "Uncharted Legacy of Thieves Collection",
       "version": "v01.002.000",
