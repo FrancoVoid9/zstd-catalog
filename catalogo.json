@@ -2,6 +2,48 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA12771",
+      "title": "Horizon Chase 2",
+      "version": "v01.007",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2118/58459928228a2f8ceb36f2cf6d75a733b959907fd76de1ba.jpg",
+      "description": "[PKG] FW: 4.++ | Link 1 juego base Link 2 Backport 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 4294967296,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/8rnwjX8yio"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/fXi7eNVjms"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA07408",
+      "title": "God of War",
+      "version": "v1.0",
+      "posterUrl": "https://vulcan.dl.playstation.net/img/rnd/202011/1021/X3WIAh63yKhRRiMohLoJMeQu.png",
+      "description": "[PKG] FW: 7.50 | Link 1 juego base Link 2 Update Link 3 DLC Sin backport 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 39728447488,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/8ezvgqmvNf"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/QXYoU5BdWA"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/AcZshUQahb"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17525",
       "title": "Gears of War Reloaded",
       "version": "v01.008.001",
