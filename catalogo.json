@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA18653",
+      "title": "Age of Mythology Retold",
+      "version": "v01.043",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2218/a4e6ac343b8a301764ee50891725333ab0a8bea1bfb9f50e.jpg",
+      "description": "[PKG] FW: 4.++ | DLC y Backport 4++ aplicados | Créditos: Jota Aravena",
+      "sizeBytes": 18253611008,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/wrPAUNhwKz"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28336",
       "title": "S.T.A.L.K.E.R. 2 Heart of Chornobyl",
       "version": "v01.022",
