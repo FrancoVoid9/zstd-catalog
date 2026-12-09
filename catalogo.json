@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99199",
+      "title": "The legend of zelda TOTK port ps5",
+      "version": "v01.0",
+      "posterUrl": "",
+      "description": "[PORTS] FW: probado en 10.xx | Las instrucciones vienen dentro del zip | Créditos: marco",
+      "sizeBytes": 17072495002,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/8m3ibuLrFt"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA08560",
       "title": "Split Fiction",
       "version": "V01.500.000",
