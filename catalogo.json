@@ -2,6 +2,38 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA20560",
+      "title": "DOOM The Dark Ages",
+      "version": "v01.016",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/1893e77387eec1591406d71c98f8d4074b7c32664c3bf5af.jpg",
+      "description": "[PKG] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 107374182400,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.016, Jota Aravena)",
+          "url": "https://vikingfile.com/f/hEbjdIUAJi"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA01341",
+      "title": "Demons Souls",
+      "version": "v1.007",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1717/qHFrrJINxIfsvIyudYAyjfDq.png",
+      "description": "[PKG] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 53687091200,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.007, Jota Aravena)",
+          "url": "https://vikingfile.com/f/Wz54wyWYFW"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA03041",
       "title": "RED DEAD REDEMPTION 2",
       "version": "v1.29",
