@@ -1,0 +1,100 @@
+{
+  "name": "PS5 Catalog - PRUEBA format (no descargar)",
+  "packages": [
+    {
+      "titleId": "PPSA99001",
+      "title": "PRUEBA - PKG",
+      "version": "1.00",
+      "posterUrl": "",
+      "description": "[PKG] FW: 4.xx+ | Prueba de compatibilidad, no es un juego real. | Créditos: Prueba",
+      "sizeBytes": 1048576,
+      "category": "game",
+      "format": "PKG",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/?pegasus-format-test=1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99002",
+      "title": "PRUEBA - ZSTD",
+      "version": "1.00",
+      "posterUrl": "",
+      "description": "[ZSTD] FW: 4.xx+ | Prueba de compatibilidad, no es un juego real. | Créditos: Prueba",
+      "sizeBytes": 1048576,
+      "category": "game",
+      "format": "ZSTD",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/?pegasus-format-test=2"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA99003",
+      "title": "PRUEBA - FPKG",
+      "version": "1.00",
+      "posterUrl": "",
+      "description": "[FPKG] FW: 4.xx+ | Prueba de compatibilidad, no es un juego real. | Créditos: Prueba",
+      "sizeBytes": 1048576,
+      "category": "game",
+      "format": "FPKG",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/?pegasus-format-test=3"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99004",
+      "title": "PRUEBA - PORTS",
+      "version": "1.00",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4.xx+ | Prueba de compatibilidad, no es un juego real. | Créditos: Prueba",
+      "sizeBytes": 1048576,
+      "category": "game",
+      "format": "PORTS",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/?pegasus-format-test=4"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99005",
+      "title": "PRUEBA - LZ4",
+      "version": "1.00",
+      "posterUrl": "",
+      "description": "[LZ4] FW: 4.xx+ | Prueba de compatibilidad, no es un juego real. | Créditos: Prueba",
+      "sizeBytes": 1048576,
+      "category": "game",
+      "format": "LZ4",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/?pegasus-format-test=5"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99006",
+      "title": "PRUEBA - CONTROL SIN FORMAT",
+      "version": "1.00",
+      "posterUrl": "",
+      "description": "[PKG] FW: 4.xx+ | Prueba de compatibilidad, no es un juego real. | Créditos: Prueba",
+      "sizeBytes": 1048576,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "example.com",
+          "url": "https://example.com/?pegasus-format-test=6"
+        }
+      ]
+    }
+  ]
+}
