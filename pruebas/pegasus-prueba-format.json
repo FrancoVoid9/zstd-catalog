@@ -1,225 +1,87 @@
 {
-  "name": "PS5 Catalog - PRUEBA H tamaños (no descargar)",
+  "name": "PS5 Catalog - Prueba J H3 mejorada",
   "packages": [
     {
-      "titleId": "PPSA99141",
-      "title": "PRUEBA H1 - Sin tamaño general",
-      "category": "game",
-      "posterUrl": "",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com (v1.00, Colaborador A)",
-          "url": "https://example.com/?pegasus-size-test=h1-a",
-          "format": "PKG",
-          "version": "1.00",
-          "sizeBytes": 12884901888,
-          "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A, prueba ficticia; no descargar. | Créditos: Colaborador A",
-          "firmware": "4.xx+",
-          "credits": "Colaborador A",
-          "notes": "Marcador A"
-        },
-        {
-          "name": "PKG - example.com (v2.00, Colaborador B)",
-          "url": "https://example.com/?pegasus-size-test=h1-b",
-          "format": "PKG",
-          "version": "2.00",
-          "sizeBytes": 51539607552,
-          "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B, prueba ficticia; no descargar. | Créditos: Colaborador B",
-          "firmware": "6.xx+",
-          "credits": "Colaborador B",
-          "notes": "Marcador B"
-        },
-        {
-          "name": "PKG - example.com (v2.00, Colaborador C)",
-          "url": "https://example.com/?pegasus-size-test=h1-c",
-          "format": "PKG",
-          "version": "2.00",
-          "sizeBytes": 103079215104,
-          "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C, prueba ficticia; no descargar. | Créditos: Colaborador C",
-          "firmware": "7.xx+",
-          "credits": "Colaborador C",
-          "notes": "Marcador C"
-        },
-        {
-          "name": "ZSTD - example.com (v3.00, Colaborador D)",
-          "url": "https://example.com/?pegasus-size-test=h1-d",
-          "format": "ZSTD",
-          "version": "3.00",
-          "sizeBytes": 25769803776,
-          "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D, prueba ficticia; no descargar. | Créditos: Colaborador D",
-          "firmware": "8.xx+",
-          "credits": "Colaborador D",
-          "notes": "Marcador D"
-        },
-        {
-          "name": "ZSTD - example.com (v4.00, Colaborador E)",
-          "url": "https://example.com/?pegasus-size-test=h1-e",
-          "format": "ZSTD",
-          "version": "4.00",
-          "sizeBytes": 64424509440,
-          "description": "[ZSTD] | Version: 4.00 | FW: 9.xx+ | Notas: Marcador E, prueba ficticia; no descargar. | Créditos: Colaborador E",
-          "firmware": "9.xx+",
-          "credits": "Colaborador E",
-          "notes": "Marcador E"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99142",
-      "title": "PRUEBA H2 - Un paquete por formato",
-      "category": "game",
-      "posterUrl": "",
-      "format": "PKG",
-      "version": "0.01",
-      "sizeBytes": 82678120448,
-      "description": "[PKG] | METADATOS GENERALES DE CONTROL | 77 GiB | No descargar",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com (v1.00, Colaborador A)",
-          "url": "https://example.com/?pegasus-size-test=h2-a",
-          "format": "PKG",
-          "version": "1.00",
-          "sizeBytes": 12884901888,
-          "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A, prueba ficticia; no descargar. | Créditos: Colaborador A",
-          "firmware": "4.xx+",
-          "credits": "Colaborador A",
-          "notes": "Marcador A"
-        },
-        {
-          "name": "PKG - example.com (v2.00, Colaborador B)",
-          "url": "https://example.com/?pegasus-size-test=h2-b",
-          "format": "PKG",
-          "version": "2.00",
-          "sizeBytes": 51539607552,
-          "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B, prueba ficticia; no descargar. | Créditos: Colaborador B",
-          "firmware": "6.xx+",
-          "credits": "Colaborador B",
-          "notes": "Marcador B"
-        },
-        {
-          "name": "PKG - example.com (v2.00, Colaborador C)",
-          "url": "https://example.com/?pegasus-size-test=h2-c",
-          "format": "PKG",
-          "version": "2.00",
-          "sizeBytes": 103079215104,
-          "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C, prueba ficticia; no descargar. | Créditos: Colaborador C",
-          "firmware": "7.xx+",
-          "credits": "Colaborador C",
-          "notes": "Marcador C"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99142",
-      "title": "PRUEBA H2 - Un paquete por formato",
-      "category": "game",
-      "posterUrl": "",
-      "format": "ZSTD",
-      "version": "0.01",
-      "sizeBytes": 94489280512,
-      "description": "[ZSTD] | METADATOS GENERALES DE CONTROL | 88 GiB | No descargar",
-      "downloadLinks": [
-        {
-          "name": "ZSTD - example.com (v3.00, Colaborador D)",
-          "url": "https://example.com/?pegasus-size-test=h2-d",
-          "format": "ZSTD",
-          "version": "3.00",
-          "sizeBytes": 25769803776,
-          "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D, prueba ficticia; no descargar. | Créditos: Colaborador D",
-          "firmware": "8.xx+",
-          "credits": "Colaborador D",
-          "notes": "Marcador D"
-        },
-        {
-          "name": "ZSTD - example.com (v4.00, Colaborador E)",
-          "url": "https://example.com/?pegasus-size-test=h2-e",
-          "format": "ZSTD",
-          "version": "4.00",
-          "sizeBytes": 64424509440,
-          "description": "[ZSTD] | Version: 4.00 | FW: 9.xx+ | Notas: Marcador E, prueba ficticia; no descargar. | Créditos: Colaborador E",
-          "firmware": "9.xx+",
-          "credits": "Colaborador E",
-          "notes": "Marcador E"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99143",
-      "title": "PRUEBA H3 - Aportes independientes",
-      "category": "game",
-      "posterUrl": "",
-      "format": "PKG",
+      "titleId": "PPSA99161",
+      "title": "PRUEBA J - H3 mejorada",
       "version": "1.00",
-      "sizeBytes": 12884901888,
-      "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A, prueba ficticia; no descargar. | Créditos: Colaborador A",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com (v1.00, Colaborador A)",
-          "url": "https://example.com/?pegasus-size-test=h3-a"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99143",
-      "title": "PRUEBA H3 - Aportes independientes",
+      "format": "PKG",
       "category": "game",
       "posterUrl": "",
-      "format": "PKG",
-      "version": "2.00",
-      "sizeBytes": 51539607552,
-      "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B, prueba ficticia; no descargar. | Créditos: Colaborador B",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com (v2.00, Colaborador B)",
-          "url": "https://example.com/?pegasus-size-test=h3-b"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99143",
-      "title": "PRUEBA H3 - Aportes independientes",
-      "category": "game",
-      "posterUrl": "",
-      "format": "PKG",
-      "version": "2.00",
+      "description": "[PKG] | FW: 4.xx+ | Notas: Marcador A: audio en español latino. Prueba ficticia, no descargar. | Créditos: Colaborador A",
       "sizeBytes": 103079215104,
-      "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C, prueba ficticia; no descargar. | Créditos: Colaborador C",
       "downloadLinks": [
         {
-          "name": "PKG - example.com (v2.00, Colaborador C)",
-          "url": "https://example.com/?pegasus-size-test=h3-c"
+          "name": "PKG - example.com (v1.00, Colaborador A, 96 GiB)",
+          "url": "https://example.com/?pegasus-test=j1-1"
+        },
+        {
+          "name": "PKG - example.org (v1.00, Colaborador A, 96 GiB)",
+          "url": "https://example.org/?pegasus-test=j1-2"
         }
       ]
     },
     {
-      "titleId": "PPSA99143",
-      "title": "PRUEBA H3 - Aportes independientes",
+      "titleId": "PPSA99161",
+      "title": "PRUEBA J - H3 mejorada",
+      "version": "2.00",
+      "format": "PKG",
       "category": "game",
       "posterUrl": "",
-      "format": "ZSTD",
-      "version": "3.00",
-      "sizeBytes": 25769803776,
-      "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D, prueba ficticia; no descargar. | Créditos: Colaborador D",
+      "description": "[PKG] | FW: 6.xx+ | Notas: Marcador B: versión actualizada. Prueba ficticia, no descargar. | Créditos: Colaborador B",
+      "sizeBytes": 90194313216,
       "downloadLinks": [
         {
-          "name": "ZSTD - example.com (v3.00, Colaborador D)",
-          "url": "https://example.com/?pegasus-size-test=h3-d"
+          "name": "PKG - example.com (v2.00, Colaborador B, 84 GiB)",
+          "url": "https://example.com/?pegasus-test=j2-1"
         }
       ]
     },
     {
-      "titleId": "PPSA99143",
-      "title": "PRUEBA H3 - Aportes independientes",
+      "titleId": "PPSA99161",
+      "title": "PRUEBA J - H3 mejorada",
+      "version": "1.00",
+      "format": "ZSTD",
       "category": "game",
       "posterUrl": "",
-      "format": "ZSTD",
-      "version": "4.00",
-      "sizeBytes": 64424509440,
-      "description": "[ZSTD] | Version: 4.00 | FW: 9.xx+ | Notas: Marcador E, prueba ficticia; no descargar. | Créditos: Colaborador E",
+      "description": "[ZSTD] | FW: 4.xx+ | Notas: Marcador C: formato comprimido. Prueba ficticia, no descargar. | Créditos: Colaborador C",
+      "sizeBytes": 51539607552,
       "downloadLinks": [
         {
-          "name": "ZSTD - example.com (v4.00, Colaborador E)",
-          "url": "https://example.com/?pegasus-size-test=h3-e"
+          "name": "ZSTD - example.com (v1.00, Colaborador C, 48 GiB)",
+          "url": "https://example.com/?pegasus-test=j3-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99161",
+      "title": "PRUEBA J - H3 mejorada",
+      "version": "2.00",
+      "format": "ZSTD",
+      "category": "game",
+      "posterUrl": "",
+      "description": "[ZSTD] | FW: 6.xx+ | Notas: Marcador D: versión actualizada. Prueba ficticia, no descargar. | Créditos: Colaborador D",
+      "sizeBytes": 55834574848,
+      "downloadLinks": [
+        {
+          "name": "ZSTD - example.com (v2.00, Colaborador D, 52 GiB)",
+          "url": "https://example.com/?pegasus-test=j4-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99161",
+      "title": "PRUEBA J - H3 mejorada",
+      "version": "1.00",
+      "format": "DUMP",
+      "category": "game",
+      "posterUrl": "",
+      "description": "[DUMP] | FW: 4.xx+ | Notas: Marcador E: formato carpeta. Prueba ficticia, no descargar. | Créditos: Colaborador E",
+      "sizeBytes": 120259084288,
+      "downloadLinks": [
+        {
+          "name": "Dump - example.org (v1.00, Colaborador E, 112 GiB)",
+          "url": "https://example.org/?pegasus-test=j5-1"
         }
       ]
     }
