@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99998",
+      "title": "Juego de prueba LAB",
+      "version": "1.00",
+      "format": "ZSTD",
+      "posterUrl": "",
+      "description": "[ZSTD] FW: 4.03 | Aporte registrado desde la página | Créditos: Laboratorio Web",
+      "sizeBytes": 21474836480,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "ZSTD - example.com (v1.00, Laboratorio Web)",
+          "url": "https://example.com/prueba-web-1"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA20560",
       "title": "DOOM The Dark Ages",
       "version": "v01.016",
