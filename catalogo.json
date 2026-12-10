@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA02873",
+      "title": "Saints Row The Third Remastered",
+      "version": "v01.005",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202007/1706/peqFd9wCosqD5tOPrM5IDrFS.jpg",
+      "description": "[PKG] FW: 3.++ | Créditos: Jota Aravena",
+      "sizeBytes": 47244640256,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/pgMXMe6H6f"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA12771",
       "title": "Horizon Chase 2",
       "version": "v01.007",
