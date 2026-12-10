@@ -5,21 +5,22 @@
       "titleId": "CUSA05904",
       "title": "Far Cry 5",
       "version": "v1.19",
+      "format": "FPKG",
       "posterUrl": "https://vulcan.dl.playstation.net/ap/rnd/202608/0521/15618b4627bb9e14016484379865574b6caf9041544946c8.png",
       "description": "[FPKG] FW: 1.xx+ | Esta Version viene con el parche original aplicado por Sony para 60fps 4K en Ps5 viene el juego, en el segundo link la actualizacion con el parche, en el tercer link los DLCs (estan buenos) | Créditos: Luiferr",
       "sizeBytes": 42949672960,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Fpkg - VikingFile (Enlace 1, v1.19, Luiferr)",
           "url": "https://vikingfile.com/f/ptX8bIuALZ"
         },
         {
-          "name": "VikingFile",
+          "name": "Fpkg - VikingFile (Enlace 2, v1.19, Luiferr)",
           "url": "https://vikingfile.com/f/SO7vwAx9ID"
         },
         {
-          "name": "VikingFile",
+          "name": "Fpkg - VikingFile (Enlace 3, v1.19, Luiferr)",
           "url": "https://vikingfile.com/f/TGpiaoad9t"
         }
       ]
@@ -28,13 +29,14 @@
       "titleId": "PPSA15035",
       "title": "Beat Saber",
       "version": "v01.039.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA14143_00/1/i_1867cbfbe18338d0089137e8e84ec6b550a97e1f62a41df7c66e1cba550b1484/i/icon0.png",
       "description": "[PKG] FW: 6.xx and higher | PPSA15035 – EUR Languages : English, French, German, Japanese, Korean, Spanish | Créditos: gstxvo",
       "sizeBytes": 4939212390,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "swisstransfer.com",
+          "name": "PKG - swisstransfer.com (v01.039.000, gstxvo)",
           "url": "https://www.swisstransfer.com/dl/01a25d93-bfa4-7449-8c13-955e9605cfdd"
         }
       ]
@@ -43,17 +45,18 @@
       "titleId": "PPSA88999",
       "title": "The Legend of Zelda Ocarina of Time Remake 60 fps",
       "version": "3.1.0",
+      "format": "PORTS",
       "posterUrl": "",
       "description": "[PORTS] FW: 13.60 | El primer link es solo el port por si ya tenías mi aporte anterior solo mete los archivos a tu carpeta y reemplazalos el segundo link es el port completo y rom listo para tu carpeta homebrew | Créditos: Francisco M Chavez",
       "sizeBytes": 25769803776,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (Enlace 1, v3.1.0, Francisco M Chavez)",
           "url": "https://vikingfile.com/f/2EsIEMY4zQ"
         },
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (Enlace 2, v3.1.0, Francisco M Chavez)",
           "url": "https://vikingfile.com/f/1Y1deHw7OY"
         }
       ]
@@ -62,13 +65,14 @@
       "titleId": "PPSA28068",
       "title": "Mortal Kombat Legacy Kollection",
       "version": "v01.007",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0417/0fc158a8c5f68e9119c7a8e1011ca86bd18a214536c8c7df.jpg",
       "description": "[PKG] FW: 4.++ | Créditos: Jota Aravena",
       "sizeBytes": 12884901888,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.007, Jota Aravena)",
           "url": "https://vikingfile.com/f/M22xK3hzWr"
         }
       ]
@@ -77,13 +81,14 @@
       "titleId": "PPSA05060",
       "title": "Robocop Rogue City",
       "version": "v01.006.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/6UAdMRqRpbS6J6f6VIBI2kMD.jpg",
       "description": "[PKG] FW: 4.++ | Créditos: Jota Aravena",
       "sizeBytes": 40802189312,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.006.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/haSmA5b5fZ"
         }
       ]
@@ -92,13 +97,14 @@
       "titleId": "PPSA02873",
       "title": "Saints Row The Third Remastered",
       "version": "v01.005",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202007/1706/peqFd9wCosqD5tOPrM5IDrFS.jpg",
       "description": "[PKG] FW: 3.++ | Créditos: Jota Aravena",
       "sizeBytes": 47244640256,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/pgMXMe6H6f"
         }
       ]
@@ -107,17 +113,18 @@
       "titleId": "PPSA12771",
       "title": "Horizon Chase 2",
       "version": "v01.007",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/2118/58459928228a2f8ceb36f2cf6d75a733b959907fd76de1ba.jpg",
       "description": "[PKG] FW: 4.++ | Link 1 juego base Link 2 Backport 4.++ | Créditos: Jota Aravena",
       "sizeBytes": 4294967296,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.007, Jota Aravena)",
           "url": "https://vikingfile.com/f/8rnwjX8yio"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, Backport, v01.007, Jota Aravena)",
           "url": "https://vikingfile.com/f/fXi7eNVjms"
         }
       ]
@@ -126,21 +133,22 @@
       "titleId": "CUSA07408",
       "title": "God of War",
       "version": "v1.0",
+      "format": "PKG",
       "posterUrl": "https://vulcan.dl.playstation.net/img/rnd/202011/1021/X3WIAh63yKhRRiMohLoJMeQu.png",
       "description": "[PKG] FW: 7.50 | Link 1 juego base Link 2 Update Link 3 DLC Sin backport 4.++ | Créditos: Jota Aravena",
       "sizeBytes": 39728447488,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v1.0, Jota Aravena)",
           "url": "https://vikingfile.com/f/8ezvgqmvNf"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, Update, v1.0, Jota Aravena)",
           "url": "https://vikingfile.com/f/QXYoU5BdWA"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 3, DLC, v1.0, Jota Aravena)",
           "url": "https://vikingfile.com/f/AcZshUQahb"
         }
       ]
@@ -149,17 +157,18 @@
       "titleId": "PPSA17525",
       "title": "Gears of War Reloaded",
       "version": "v01.008.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2818/65c55d8745cd383304d6d60619d3be97c3f56ded6f058291.png",
       "description": "[PKG] FW: 4.00 | Link 1 juego base Link 2 Backport 4++ | Créditos: Jota Aravena",
       "sizeBytes": 66571993088,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.008.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/pE8yL955HQ"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, Backport, v01.008.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/kamKYceAR0"
         }
       ]
@@ -168,13 +177,14 @@
       "titleId": "PPSA01341",
       "title": "Demon’s Souls",
       "version": "v01.007.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1717/qHFrrJINxIfsvIyudYAyjfDq.png",
       "description": "[ZSTD] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
       "sizeBytes": 55834574848,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.007.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/SlffaRza9o"
         }
       ]
@@ -183,21 +193,22 @@
       "titleId": "CUSA13795",
       "title": "Crash Team Racing Nitro Fueled",
       "version": "v1.21",
+      "format": "PKG",
       "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0002/CUSA13795_00/NArMrNBkoQP6JFiyxllNL4F3YzEj52qQ.png",
       "description": "[PKG] FW: 6.72 | Link 1 juego base Link 2 Update v1.21 Link 3 DLC | Créditos: Jota Aravena",
       "sizeBytes": 13958643712,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v1.21, Jota Aravena)",
           "url": "https://vikingfile.com/f/hu1848Mtg9"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, Update, v1.21, Jota Aravena)",
           "url": "https://vikingfile.com/f/gofq9FH0Hj"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 3, DLC, v1.21, Jota Aravena)",
           "url": "https://vikingfile.com/f/ZOk0h9sf57"
         }
       ]
@@ -206,13 +217,14 @@
       "titleId": "PPSA20747",
       "title": "Beneath the earth - Backrooms",
       "version": "v01.000.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/1101/c5875cda2ff6e8025b74686205d95d01eed81a0417ff4da0.png",
       "description": "[PKG] FW: 8++ | Créditos: Jota Aravena",
       "sizeBytes": 2147483648,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.000.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/c08oRx0C2x"
         }
       ]
@@ -221,13 +233,14 @@
       "titleId": "PPSA28183",
       "title": "Assassin’s Creed Black Flag Resynced",
       "version": "v01.006.038",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1215/6cb70c1a621d4e6d437b95ebe9eaed83cd78d358c13fe3af.jpg",
       "description": "[PKG] FW: 4++ | Créditos: Jota Aravena",
       "sizeBytes": 64424509440,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.006.038, Jota Aravena)",
           "url": "https://vikingfile.com/f/YARRL4uR5V"
         }
       ]
@@ -236,13 +249,14 @@
       "titleId": "PPSA18653",
       "title": "Age of Mythology Retold",
       "version": "v01.043",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2218/a4e6ac343b8a301764ee50891725333ab0a8bea1bfb9f50e.jpg",
       "description": "[PKG] FW: 4.++ | DLC y Backport 4++ aplicados | Créditos: Jota Aravena",
       "sizeBytes": 18253611008,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.043, Jota Aravena)",
           "url": "https://vikingfile.com/f/wrPAUNhwKz"
         }
       ]
@@ -251,13 +265,14 @@
       "titleId": "PPSA28336",
       "title": "S.T.A.L.K.E.R. 2 Heart of Chornobyl",
       "version": "v01.022",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/f985fcf5dc5ca4e7b5d88af6f3489df134acbb878a226713.jpg",
       "description": "[PKG] FW: 4.++ | Dlc y Backport 4++ acplicados | Créditos: Jota Aravena",
       "sizeBytes": 190052302848,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.022, Jota Aravena)",
           "url": "https://vikingfile.com/f/ukxn8GcV8b"
         }
       ]
@@ -266,17 +281,18 @@
       "titleId": "PPSA20560",
       "title": "DOOM The Dark Ages",
       "version": "v01.016",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/1405/1893e77387eec1591406d71c98f8d4074b7c32664c3bf5af.jpg",
       "description": "[ZSTD] FW: 4++ | Link 1 Juego base Link 2 Backport 4++ + DLC | Créditos: Jota Aravena",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, Juego base, v01.016, Jota Aravena)",
           "url": "https://vikingfile.com/f/S6FMYmkqPV"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, Backport + DLC, v01.016, Jota Aravena)",
           "url": "https://vikingfile.com/f/OiuBE2md48"
         }
       ]
@@ -285,13 +301,14 @@
       "titleId": "PPSA00000",
       "title": "Call Of Duty 3",
       "version": "1.0",
+      "format": "PORTS",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BMjg3YjJlNWMtOTE2Ni00MDJkLTg0MGEtZTgxM2QxYjk5MTI2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PORTS] FW: 4++ | Version de Xbox 360 Copiar carpeta a Homebrew | Créditos: Jota Aravena",
       "sizeBytes": 4724464026,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v1.0, Jota Aravena)",
           "url": "https://vikingfile.com/f/OolqxIWinN"
         }
       ]
@@ -300,17 +317,18 @@
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold",
       "version": "v01.000.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/a1848584c4116a3c173d2f03bf7abfc8bb34bfc47cbda507.jpg",
       "description": "[PKG] FW: 12 | Link 1 juego base Link 2 Backport 4.++ | Créditos: Jota Aravena",
       "sizeBytes": 24696061952,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.000.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/N7ExkjMbFs"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, Backport, v01.000.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/U3avORv0EP"
         }
       ]
@@ -319,13 +337,14 @@
       "titleId": "PPSA08587",
       "title": "Dragon ball XenoVerse 2",
       "version": "v1.005.00",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2208/08fcbcbef5550d33d84dfd9c672a931bb66aa534ba633a50.png",
       "description": "[PKG] FW: 4.xx | Dragon ball XenoVerse 2 + dlc | Créditos: Santiago A.",
       "sizeBytes": 38192996680,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v1.005.00, Santiago A.)",
           "url": "https://vikingfile.com/f/WsamZHpchE"
         }
       ]
@@ -334,13 +353,14 @@
       "titleId": "PPSA03974",
       "title": "Cyberpunk 2077 Ultimate Edition",
       "version": "v02.310.100",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/6bAF2VVEamgKclalI0oBnoAe.jpg",
       "description": "[PKG] FW: 4.xx+ | Probado en 13.60. DLC Incluidos, versión USA, audios en español latino. | Créditos: eishox",
       "sizeBytes": 136365211648,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v02.310.100, eishox)",
           "url": "https://vikingfile.com/f/dko2MECMao"
         }
       ]
@@ -349,13 +369,14 @@
       "titleId": "PPSA24701",
       "title": "Digimon Story Time Stranger",
       "version": "v01.000.012",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1318/4b7994e18a27cf87e3ca8c79ed3fc5f5fa32bece7032c8c0.png",
       "description": "[PKG] FW: 10.xx+ | Incluye DLC | Créditos: kXmpX",
       "sizeBytes": 21066814587,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.000.012, kXmpX)",
           "url": "https://vikingfile.com/f/EnPcEwSU7l"
         }
       ]
@@ -364,13 +385,14 @@
       "titleId": "PPSA28180",
       "title": "Days Gone Remastered",
       "version": "v01.036.178",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0921/SypC9OYevRfIB2A4VfFi8qC5.jpg",
       "description": "[PKG] FW: 10.xx+ | Español Latino DLC preorder | Créditos: kXmpX",
       "sizeBytes": 36485747180,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.036.178, kXmpX)",
           "url": "https://vikingfile.com/f/UnmVx0HFPI"
         }
       ]
@@ -379,13 +401,14 @@
       "titleId": "PPSA99426",
       "title": "Xenoblade Chronicles: Definitive Edition",
       "version": "2.0.0",
+      "format": "PORTS",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2ZhOTk4MzEtNTc0Ny00MmE1LTk5YzktOTNmMjcyNjVjYTk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PORTS] FW: 4.xx+ (probado en 13.60) | Créditos: Nemurenai",
       "sizeBytes": 14796162335,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v2.0.0, Nemurenai)",
           "url": "https://vikingfile.com/f/XGV4wEBsCu"
         }
       ]
@@ -394,17 +417,18 @@
       "titleId": "PPSA09790",
       "title": "Dragon Ball FighterZ",
       "version": "v01.010",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08992_00/2/i_f13f6b1fd57e69ddecc9fe236a32c2ebcbf9464e896d66ad62ed3dfadc6f5054/i/icon0.png",
       "description": "[PKG] FW: 4.xx | Dragon Ball FighterZ + dlc incluído daima formato pkg | Créditos: Santiago Acosta",
       "sizeBytes": 8181912699,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v01.010, Santiago Acosta)",
           "url": "https://vikingfile.com/f/0URkrAdKi4"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, v01.010, Santiago Acosta)",
           "url": "https://vikingfile.com/f/o8NNG2xcK8"
         }
       ]
@@ -413,17 +437,18 @@
       "titleId": "PPSA15210-2",
       "title": "Dragon ball Sparkin Zero NEO",
       "version": "v3.000.005",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
       "description": "[PKG] FW: 4.xx | Dragon ball Sparkin Zero NEO + dlc formato pkg | Créditos: Santiago Acosta",
       "sizeBytes": 35970351104,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v3.000.005, Santiago Acosta)",
           "url": "https://vikingfile.com/f/pxcsSpL0n7"
         },
         {
-          "name": "akirabox.to",
+          "name": "PKG - akirabox.to (Enlace 2, v3.000.005, Santiago Acosta)",
           "url": "https://akirabox.to/dZxG5RVBYmVj/file"
         }
       ]
@@ -432,13 +457,14 @@
       "titleId": "PPSA07862",
       "title": "Monster Hunter Wilds",
       "version": "v01.041.040",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0506/ad5fa6b96324ad533229a4efa620e84b5c9935a35e8ee3f0.png",
       "description": "[ZSTD] FW: 4.xx+ | ZSTD dentro de un solo archivo exfat | Créditos: kXmpX",
       "sizeBytes": 67817533604,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.041.040, kXmpX)",
           "url": "https://vikingfile.com/f/z090AwkqWp"
         }
       ]
@@ -447,13 +473,14 @@
       "titleId": "PPSA15210",
       "title": "Dragon ball Sparkin Zero NEO",
       "version": "v3.000.005",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
       "description": "[PKG] FW: 4.xx | Dragon ball Sparkin Zero NEO+ dlc pkg | Créditos: Santiago Acosta",
       "sizeBytes": 35970351104,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v3.000.005, Santiago Acosta)",
           "url": "https://vikingfile.com/f/pxcsSpL0n7"
         }
       ]
@@ -462,13 +489,14 @@
       "titleId": "PPSA94011",
       "title": "Pokemon: Pokopia",
       "version": "1.2.1",
+      "format": "PKG",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGFhMjU2YmItMTYwNy00MGZhLThkMTUtNWZjYTQ1NzU5NjQ3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PKG] FW: 4.xx+ (Probado en 13.60) | Créditos: Nemurenai",
       "sizeBytes": 8375186227,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v1.2.1, Nemurenai)",
           "url": "https://vikingfile.com/f/tiepM5NHnG"
         }
       ]
@@ -477,13 +505,14 @@
       "titleId": "PPSA99199",
       "title": "The legend of zelda TOTK port ps5",
       "version": "v01.0",
+      "format": "PORTS",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZDQ0ZDkzZjctNGMzMy00NzBiLWFlOTQtZmM3NDU5ZjQxNWQ1XkEyXkFqcGc@._V1_.jpg",
       "description": "[PORTS] FW: probado en 10.xx | Las instrucciones vienen dentro del zip | Créditos: marco",
       "sizeBytes": 17072495002,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v01.0, marco)",
           "url": "https://vikingfile.com/f/8m3ibuLrFt"
         }
       ]
@@ -492,17 +521,18 @@
       "titleId": "PPSA08560",
       "title": "Split Fiction",
       "version": "V01.500.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2918/2f22fe90e5d24b586128d129bd40fe6a336a6803b4cf36aa.png",
       "description": "[PKG] FW: 4.xx+ | El juego necesita el Dic para funcionar ofline se instala normal como pkg viene incluido en el segundo link. De preferencia no abrir hasta instalar el DLC. | Créditos: Luiferr",
       "sizeBytes": 83000242995,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v01.500.000, Luiferr)",
           "url": "https://vikingfile.com/f/kcasyR3Q0M"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, v01.500.000, Luiferr)",
           "url": "https://vikingfile.com/f/hzPDrleQ31"
         }
       ]
@@ -511,17 +541,18 @@
       "titleId": "PPSA05389",
       "title": "Uncharted Legacy of Thieves Collection",
       "version": "v01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/wZ31G6ToIH9otXTVHbg3I2Wl.png",
       "description": "[ZSTD] FW: 4.++ | Link 1 juego Link 2 backport 4.++ El juego es formato carpeta pero no en zstd ni LZ4, es DUMP | Créditos: Jota Aravena",
       "sizeBytes": 80530636800,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, Juego base, v01.002.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/TJVbieO2L6"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, Backport, v01.002.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/wk0UyWacGg"
         }
       ]
@@ -530,13 +561,14 @@
       "titleId": "PPSA94004-2",
       "title": "Grand Theft Auto IV (Con DLCS)",
       "version": "v01.015",
+      "format": "PKG",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTI1ZmUzNTktYTQ1Mi00ODIwLWI4YzAtZWU1YjY5MjA5ZDk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PKG] FW: 4.xx+ | Tomé la carpeta subida por Jota Muñoz y la compilé en pkg con dump forge para que simplemente tenga que instalarse en la consola, sin procesos adicionales. Funciona a la perfección con los DLCs. Instalé con web file manager. FW 13.60. | Créditos: C4RDO",
       "sizeBytes": 17179869184,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.015, C4RDO)",
           "url": "https://vikingfile.com/f/vUAHfRl0eP"
         }
       ]
@@ -545,13 +577,14 @@
       "titleId": "PPSA14453",
       "title": "TIEBREAK Official game of the ATP and WTA",
       "version": "v01.000.046",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1913/3bb8d8607279dd24e903bb218d68deafea6dee5cf2b3f5e4.jpg",
       "description": "[PKG] FW: 4.xx+ | Créditos: Jota Aravena",
       "sizeBytes": 45097156608,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.000.046, Jota Aravena)",
           "url": "https://vikingfile.com/f/UrAIOk3Lry"
         }
       ]
@@ -560,17 +593,18 @@
       "titleId": "CUSA02429",
       "title": "Battlefield 1",
       "version": "1.27",
+      "format": "PKG",
       "posterUrl": "https://apollo2.dl.playstation.net/cdn/UP0006/CUSA02429_00/j3LhPOWeXJ2s16TmQ8kBoRRMPRtrbofn.png",
       "description": "[PKG] FW: 5,05 | Link 1 juego base Link 2 Update 1.27 | Créditos: Jota Aravena",
       "sizeBytes": 42949672960,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v1.27, Jota Aravena)",
           "url": "https://vikingfile.com/f/3MUkPng4vB"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, Update, v1.27, Jota Aravena)",
           "url": "https://vikingfile.com/f/3PFhAnQoqB"
         }
       ]
@@ -579,13 +613,14 @@
       "titleId": "PPSA05732",
       "title": "Way of the Hunter",
       "version": "1.000.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/1316/Ojt8ZgZet9fLH7nFXY6f6bZx.jpg",
       "description": "[PKG] FW: 4.xx+ | https://vik1ngf1le.online/f/90nBaeny44 | Créditos: eishox",
       "sizeBytes": 8375186227,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v1.000.000, eishox)",
           "url": "https://vikingfile.com/f/90nBaeny44"
         }
       ]
@@ -594,13 +629,14 @@
       "titleId": "PPSA18605",
       "title": "Ready or Not",
       "version": "1.001.008",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0914/da9f50007c771345aba1636b0e3aa47e3210fa36991b36f7.jpg",
       "description": "[PKG] FW: 4.xx+ | Créditos: eishox",
       "sizeBytes": 31009663877,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v1.001.008, eishox)",
           "url": "https://vikingfile.com/f/Ch6vOcNSDc"
         }
       ]
@@ -609,17 +645,18 @@
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold Edición Deluxe",
       "version": "(v01.000.000)",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/a1848584c4116a3c173d2f03bf7abfc8bb34bfc47cbda507.jpg",
       "description": "[ZSTD] FW: 12.xx+ | Descomprimir y copiar lo de la carpeta en data/homebrew de tu almacenamiento interno, DLCs instalar como PKG normal, montar con shadowmount plus y a jugar! | Créditos: Edy Contreras",
       "sizeBytes": 27090506220,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.000.000, Edy Contreras)",
           "url": "https://vikingfile.com/f/JiZlIBRVME"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.000.000, Edy Contreras)",
           "url": "https://vikingfile.com/f/8hoe0c2Kw2"
         }
       ]
@@ -628,13 +665,14 @@
       "titleId": "PPSA32193",
       "title": "The Adventures of Elliot The Millennium Tales",
       "version": "v01.100.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/b5a499582e76829925ef74ec1b9b11b7068c93267dfb429b.jpg",
       "description": "[ZSTD] FW: 11xx | Créditos: Raymond",
       "sizeBytes": 15354508083,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.100.000, Raymond)",
           "url": "https://vikingfile.com/f/Tmbyhpg8QA"
         }
       ]
@@ -643,13 +681,14 @@
       "titleId": "PPSA05925",
       "title": "Anno Mutationem",
       "version": "1.200.100",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202112/2803/bHb9XyzZTghVpitXJznJINjN.jpg",
       "description": "[PKG] FW: 12.xx+ | Sin DLC | Créditos: Lui Re",
       "sizeBytes": 10146860237,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v1.200.100, Lui Re)",
           "url": "https://vikingfile.com/f/Wgpioah9Vr"
         }
       ]
@@ -658,13 +697,14 @@
       "titleId": "PPSA94004",
       "title": "Grand Theft Auto IV Complete Edition",
       "version": "v01.015",
+      "format": "PKG",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTI1ZmUzNTktYTQ1Mi00ODIwLWI4YzAtZWU1YjY5MjA5ZDk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PKG] FW: 4.xx+ | DLC integrado | Créditos: Jota Aravena",
       "sizeBytes": 16106127360,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.015, Jota Aravena)",
           "url": "https://vikingfile.com/f/xEPpQfNqbt"
         }
       ]
@@ -673,13 +713,14 @@
       "titleId": "PPSA06899",
       "title": "TopSpin 2K25",
       "version": "v01.015",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0618/f71bebb32d052cd04f6a092a16e682094634eb7d89f1c3bd.png",
       "description": "[PKG] FW: 4.00+ | DLC integrado | Créditos: Jota Aravena",
       "sizeBytes": 32212254720,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.015, Jota Aravena)",
           "url": "https://vikingfile.com/f/A9Gdp454lC"
         }
       ]
@@ -688,13 +729,14 @@
       "titleId": "PPSA15508",
       "title": "The Last of Us Part II Remastered Deluxe Edition",
       "version": "v02.001.010",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
       "description": "[PKG] FW: 4.xx+ | Sin DLC | Créditos: Jota Aravena",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v02.001.010, Jota Aravena)",
           "url": "https://vikingfile.com/f/wy17K9JKD3"
         }
       ]
@@ -703,17 +745,18 @@
       "titleId": "PPSA06732",
       "title": "Teenage Mutant Ninja Turtles Shredder's Revenge",
       "version": "v01.010",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/1710/vdngz6PlPHhX1JM06aTnuny6.png",
       "description": "[PKG] FW: 4.00+ | 2 links, juego base y DLC | Créditos: Jota Aravena",
       "sizeBytes": 1073741824,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v01.010, Jota Aravena)",
           "url": "https://vikingfile.com/f/2rzYaYvQu2"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, v01.010, Jota Aravena)",
           "url": "https://vikingfile.com/f/aXsXVQCWSl"
         }
       ]
@@ -722,13 +765,14 @@
       "titleId": "PPSA21567",
       "title": "ASTRO BOT",
       "version": "01.018.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png",
       "description": "[PKG] FW: 4.00 BACKPORT | Notas para el juego (opcionales) | Créditos: THEBALDEAGLE",
       "sizeBytes": 44023414784,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.018.000, THEBALDEAGLE)",
           "url": "https://vikingfile.com/f/dSA48gJ3vG#PPSA21567.pkg"
         }
       ]
@@ -737,17 +781,18 @@
       "titleId": "PPSA26344",
       "title": "Ghost of Yotei Complete Edition",
       "version": "02.002",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2116/395b45219557497b6580e4ce372f8dea604ee5dd16f45da5.png",
       "description": "[PKG] FW: 4.xx+ | 2 links en orden: juego base y DLC. Audio y textos en español latino. | Créditos: Jota Aravena",
       "sizeBytes": 130996502528,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v02.002, Jota Aravena)",
           "url": "https://vikingfile.com/f/KeVP2w4yg1"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, DLC, v02.002, Jota Aravena)",
           "url": "https://vikingfile.com/f/dsHAPsi75a"
         }
       ]
@@ -756,13 +801,14 @@
       "titleId": "PPSA01411",
       "title": "Marvel's Spider-Man: Miles Morales",
       "version": "v01.015.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
       "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Aravena",
       "sizeBytes": 56349970924,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.015.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/7otn26jUrP"
         }
       ]
@@ -771,13 +817,14 @@
       "titleId": "PPSA01467",
       "title": "Marvel's Spider-Man Remastered",
       "version": "v01.008.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
       "description": "[PKG] FW: 13.42 | Audio en español latino y textos en español. Sin backport aplicado. | Créditos: Jota Aravena",
       "sizeBytes": 71618579661,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.008.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/mPMeeqNzhw"
         }
       ]
@@ -786,13 +833,14 @@
       "titleId": "PPSA28416",
       "title": "STAR WARS: Galactic Racer",
       "version": "v01.003",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
       "description": "[PKG] FW: 13.42 | Audio en español latino y textos en español. Backport no especificado. | Créditos: Jota Aravena",
       "sizeBytes": 35497904701,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.003, Jota Aravena)",
           "url": "https://vikingfile.com/f/W8eiC9CjHV"
         }
       ]
@@ -801,13 +849,14 @@
       "titleId": "PPSA14299",
       "title": "Mafia: The Old Country",
       "version": "v01.011.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3a17cd4420cb18ae2dd25416fb25653afb8cbffc0ad5808b.png",
       "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Aravena",
       "sizeBytes": 43830141256,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.011.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/UeX3aekX4D"
         }
       ]
@@ -816,13 +865,14 @@
       "titleId": "PPSA25991",
       "title": "Senua's Saga: Hellblade II",
       "version": "v01.002",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/06bcdfa98de134bbf3e467cb5adc6409227cf037e156a79b.png",
       "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Aravena",
       "sizeBytes": 45709189448,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.002, Jota Aravena)",
           "url": "https://vikingfile.com/f/ouYD0BybcH"
         }
       ]
@@ -831,13 +881,14 @@
       "titleId": "PPSA03016",
       "title": "Marvel's Spider-Man 2",
       "version": "v01.004.003",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
       "description": "[PKG] FW: 13.42 | Audio en español latino y textos en español. Sin backport aplicado. | Créditos: Jota Aravena",
       "sizeBytes": 114246130074,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.004.003, Jota Aravena)",
           "url": "https://vikingfile.com/f/vaWi5NsmSc"
         }
       ]
@@ -846,13 +897,14 @@
       "titleId": "PPSA07783",
       "title": "STAR WARS Jedi: Survivor",
       "version": "v01.000.013",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2222/P9bgtvy2nFHcam3CDXAjAgh9.png",
       "description": "[PKG] FW: 4.xx+ | Audio en español latino y textos en español. | Créditos: Jota Aravena",
       "sizeBytes": 150560078561,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.000.013, Jota Aravena)",
           "url": "https://vikingfile.com/f/rl7eeIgqN2"
         }
       ]
@@ -861,21 +913,22 @@
       "titleId": "PPSA15210-3",
       "title": "DRAGON BALL Sparking! ZERO",
       "version": "3.000.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
       "description": "[ZSTD] FW: 4.xx+ | 3 links en orden: juego base, DLC y backport. Tamaño comprimido de 32 GB aproximadamente. Compatible con almacenamiento interno y externo. | Créditos: Jota Aravena",
       "sizeBytes": 61203283968,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, Juego base, v3.000.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/flq5aWb3rO"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, DLC, v3.000.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/JvBtakr9CW"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 3, Backport, v3.000.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/9vEWJlOuiB"
         }
       ]
@@ -884,21 +937,22 @@
       "titleId": "PPSA15210-2",
       "title": "DRAGON BALL Sparking! ZERO",
       "version": "3.000.005",
+      "format": "LZ4",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
       "description": "[LZ4] FW: 4.xx+ | Formato LZ4. 3 links en orden: juego base, DLC y backport. Tamaño comprimido de 32 GB aproximadamente. Compatible con almacenamiento interno y externo. | Créditos: Jota Aravena",
       "sizeBytes": 61203283968,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "LZ4 - VikingFile (Enlace 1, Juego base, v3.000.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/ZPK6D9dH0q"
         },
         {
-          "name": "VikingFile",
+          "name": "LZ4 - VikingFile (Enlace 2, DLC, v3.000.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/JvBtakr9CW"
         },
         {
-          "name": "VikingFile",
+          "name": "LZ4 - VikingFile (Enlace 3, Backport, v3.000.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/9vEWJlOuiB"
         }
       ]
@@ -907,17 +961,18 @@
       "titleId": "PPSA34547",
       "title": "CONTROL Resonant",
       "version": "01.300.300",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
       "description": "[PKG] FW: 4.xx+ | 2 links en orden: juego base y DLC. Audio y textos en español latino. | Créditos: Jota Aravena",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.300.300, Jota Aravena)",
           "url": "https://vikingfile.com/f/eAr86sm2jG"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, DLC, v01.300.300, Jota Aravena)",
           "url": "https://vikingfile.com/f/qdecR1a2fO"
         }
       ]
@@ -926,13 +981,14 @@
       "titleId": "PPSA04609",
       "title": "ELDEN RING Deluxe Edition",
       "version": "01.018.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/0902/8ew9QqHI1eLFFq5XdIOhN2Q2.jpg",
       "description": "[PKG] FW: 3.xx+ | DLC incluido. Audio en inglés y textos en español. Para que los textos aparezcan en español, la consola debe estar configurada en Español (España). | Créditos: Jota Aravena",
       "sizeBytes": 77309411328,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.018.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/Q8MCTjA1wo"
         }
       ]
@@ -941,13 +997,14 @@
       "titleId": "PPSA10665",
       "title": "Final Fantasy XVI Complete Edition",
       "version": "v01.003.004",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0108/yPQHi9pITw5RwQnuQcY0262O.jpg",
       "description": "[PKG] FW: 4.xx+ | 2 links en orden: juego base y backport. Audio en inglés, francés, alemán, italiano, japonés y español latino. Textos en árabe, inglés, francés, alemán, italiano, japonés, polaco, portugués de Brasil, ruso, español y español latino. | Créditos: Jota Aravena",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.003.004, Jota Aravena)",
           "url": "https://vikingfile.com/f/5XsLC8H042"
         }
       ]
@@ -956,13 +1013,14 @@
       "titleId": "PPSA08668",
       "title": "Final Fantasy VII Rebirth Deluxe Edition",
       "version": "v01.080.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/3005/6de6b1c4b0c475b5c28fd2011655ab8206ed846926fa1671.png",
       "description": "[PKG] FW: 4.xx+ | Audio en alemán, francés, inglés y japonés. Textos en alemán, español, español latino, francés, inglés, italiano, japonés y portugués de Brasil. | Créditos: Jota Aravena",
       "sizeBytes": 147102629888,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.080.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/JY8Y7Zl6bk"
         }
       ]
@@ -971,13 +1029,14 @@
       "titleId": "PPSA13428",
       "title": "Horizon Zero Dawn Remastered",
       "version": "01.008.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0221/fyJ8d0eAliPhYzpjHioDPzLg.png",
       "description": "[PKG] FW: 4.xx+ | DLC incluido. Audio y textos en español latino | Créditos: Jota Aravena",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.008.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/v0SYUmsFft"
         }
       ]
@@ -986,13 +1045,14 @@
       "titleId": "PPSA17905",
       "title": "Horizon Forbidden West – Complete Edition",
       "version": "01.030",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/f2jH2HOP0yYYQtDPd8LjqErv.jpg",
       "description": "[PKG] FW: 4.xx+ | DLC incluido. Audio y textos en español latino. Región USA. | Créditos: Jota Aravena",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.030, Jota Aravena)",
           "url": "https://vikingfile.com/f/MXHFa6Te9q"
         }
       ]
@@ -1001,13 +1061,14 @@
       "titleId": "PPSA04540",
       "title": "Rise of the Ronin",
       "version": "01.009",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/2201/HVGaSUgC1tFjZxeXER055twO.jpg",
       "description": "[PKG] FW: 4.xx+ | Audio y textos en español latino. Región EUR. DLC por separado: https://vikingfile.com/f/rgSSoUGfFh | Créditos: Jota Aravena",
       "sizeBytes": 107374182400,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.009, Jota Aravena)",
           "url": "https://vikingfile.com/f/L4dL7wzyLN"
         }
       ]
@@ -1016,13 +1077,14 @@
       "titleId": "PPSA01969",
       "title": "Death Stranding Director's Cut",
       "version": "01.005",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/rS7dirQTbNRco8GdBQdeLV2d.png",
       "description": "[PKG] FW: 3.xx+ | DLC integrado. Audio y textos en español. Región USA. | Créditos: Jota Aravena",
       "sizeBytes": 68719476736,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/VrHsbuigl0"
         }
       ]
@@ -1031,13 +1093,14 @@
       "titleId": "PPSA01982",
       "title": "DOOM Eternal",
       "version": "01.011",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0114/b4Q1XWYaTdJLUvRuALuqr0wP.png",
       "description": "[PKG] FW: 3.xx+ | Audio y textos en español. Región USA. DLC por separado: https://vikingfile.com/f/tgU0KHoYht | Créditos: Jota Aravena",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.011, Jota Aravena)",
           "url": "https://vikingfile.com/f/uqfjxT2qNQ"
         }
       ]
@@ -1046,13 +1109,14 @@
       "titleId": "PPSA34299",
       "title": "WWE 2K26 Monday Night War Edition",
       "version": "01.018",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
       "description": "[PKG] FW: 4.xx+ | DLC integrado. Audio en inglés y textos en español. Región USA. | Créditos: Jota Aravena",
       "sizeBytes": 140660178944,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.018, Jota Aravena)",
           "url": "https://vikingfile.com/f/o1POfZmjYq"
         }
       ]
@@ -1061,13 +1125,14 @@
       "titleId": "PPSA25642",
       "title": "Clive Barker's Hellraiser: Revival",
       "version": "01.005.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
       "description": "[PKG] FW: 4.03 BACKPORT | Créditos: THEBALDEAGLE",
       "sizeBytes": 56908316672,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.005.000, THEBALDEAGLE)",
           "url": "https://vikingfile.com/f/9YAHjYBcpj#"
         }
       ]
@@ -1076,13 +1141,14 @@
       "titleId": "PPSA99200",
       "title": "Donkey Kong Bananza",
       "version": "1.00",
+      "format": "PORTS",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BZTQxZmYwMjctYzA2Ni00YWZlLWJjODUtYzFkNTdmYTk1NTJmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PORTS] FW: 11.60+ | Recopilación lista para jugar, 60FPS | Créditos: Marco",
       "sizeBytes": 12562779341,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v1.00, Marco)",
           "url": "https://vikingfile.com/f/HHzs42UL40"
         }
       ]
@@ -1091,13 +1157,14 @@
       "titleId": "PPSA07411",
       "title": "Resident Evil 4",
       "version": "01.590.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2509/85p2Dwh5iDhUzRKe40QeNYh3.png",
       "description": "[PKG] FW: 7.00+ | Incluye dlcs, en caso de ser necesario, activar shadow mount plus para activarlos. | Créditos: Kaz Marín",
       "sizeBytes": 82141249536,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.590.000, Kaz Marín)",
           "url": "https://vikingfile.com/f/OTmuycipxT"
         }
       ]
@@ -1106,13 +1173,14 @@
       "titleId": "PPSA28488",
       "title": "The Legend of Zelda Ocarina of Time Remake",
       "version": "2.0",
+      "format": "PORTS",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmY3MjJmMDMtNGE4Yi00N2QwLTg1N2ItMWE1NzgxNmE5ZTNlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PORTS] FW: 13.60 | Descarguen el archivo, coloquen el contenido en la carpeta homebrew y móntenlo con ShadowMount Plus. ⚠️ La primera ejecución tarda aproximadamente 1 hora y media compilando shaders. ¡No cierren el juego! Las siguientes veces iniciará normalmente. | Créditos: Francisco M Chavez",
       "sizeBytes": 25769803776,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v2.0, Francisco M Chavez)",
           "url": "https://vikingfile.com/f/XOLwo4zWyi"
         }
       ]
@@ -1121,13 +1189,14 @@
       "titleId": "PPSA28465",
       "title": "Trails in the sky 1st chapter",
       "version": "1.006.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2002/e99b45be8bb20858c45f4af61d156d86aa48493774bcb4d0.png",
       "description": "[PKG] FW: 13.42 Y 13.60 | Ninguna | Créditos: Jota Aravena",
       "sizeBytes": 22967337615,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v1.006.000, Jota Aravena)",
           "url": "https://vikingfile.com/f/BhGTe1USKb"
         }
       ]
@@ -1136,13 +1205,14 @@
       "titleId": "PPSA01556",
       "title": "Resident Evil Village",
       "version": "01.210.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/FkzwjnJknkrFlozkTdeQBMub.png",
       "description": "[PKG] FW: 4.XX+ | En caso de que no se activen los dlcs o pantalla negra, activar shadow mount plus. | Créditos: Kaz Marín",
       "sizeBytes": 44023414784,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.210.000, Kaz Marín)",
           "url": "https://vikingfile.com/f/kCPhhhQI9s"
         }
       ]
@@ -1151,13 +1221,14 @@
       "titleId": "PPSA01285",
       "title": "Returnal",
       "version": "v03.000.005",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0415/FlDoLAOQRrIR6On9aIwBu3it.jpg",
       "description": "[PKG] FW: 9.xx+ | Audio y subtitulos en español latino desbloqueado siendo la versión EUR, probado en versión 11.20 ps5 slim | Créditos: H1kar2",
       "sizeBytes": 69256347648,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v03.000.005, H1kar2)",
           "url": "https://vikingfile.com/f/82f3Kskjhk"
         }
       ]
@@ -1166,13 +1237,14 @@
       "titleId": "PPSA07632",
       "title": "SAROS",
       "version": "v01.005.002",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/89c3538003fb34870e745493412408eeeed5f02b32c55d23.png",
       "description": "[PKG] FW: 11.xx+ | Audio y subtitulos en español latino, fue una conversión de la versión ZSTD de @Jalvarez132. Probado en fw 11.20 ps5 slim | Créditos: H1kar2",
       "sizeBytes": 87756919276,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.005.002, H1kar2)",
           "url": "https://vikingfile.com/f/sQMoKHz3G8"
         }
       ]
@@ -1181,13 +1253,14 @@
       "titleId": "PPSA01412",
       "title": "No Mans Sky",
       "version": "v07.004.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1015/42a45af70491d338ae409a4c86febf56bd7155db970e7e4a.jpg",
       "description": "[ZSTD] FW: 10.xx Backport | Se realizó backport version 10.xx desde 13.xx y se convirtio de carpeta a ZSTD desde dlpsgame | Créditos: Luis Gómez",
       "sizeBytes": 31138512896,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v07.004.000, Luis Gómez)",
           "url": "https://vikingfile.com/f/QZUaGBjraR"
         }
       ]
@@ -1196,17 +1269,18 @@
       "titleId": "PPSA38500-2",
       "title": "GTA VI Ultimate Edition",
       "version": "v01.002",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
       "description": "[PKG] FW: 4.xx+ | Dump de Pippo, incluye backport hasta 4.xx y solución al error al cerrar el juego. DLC incluido en el segundo link. No olvides seguir a Pippo en X y unirte a su grupo de Telegram: https://telegram.me/+fkqbayWD0K1iYmE0 | Créditos: @itz_pippo\nDLC: PSXJowie",
       "sizeBytes": 211527139328,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v01.002, @itz_pippo DLC: PSXJowie)",
           "url": "https://vikingfile.com/f/ukskoQ2XGF"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, DLC, v01.002, @itz_pippo DLC: PSXJowie)",
           "url": "https://vikingfile.com/f/TGXCJrpQAL"
         }
       ]
@@ -1215,21 +1289,22 @@
       "titleId": "PPSA08329",
       "title": "God Of War Ragnarok",
       "version": "06.600",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1e48e3b7d11fc2da3de62ad8a2a2d3c2882e1bb4ce6caadb.jpg",
       "description": "[PKG] FW: 7.00+ | Una vez instalado se debe activar shadow Mount Plus 1.7 beta 12 para evitar pantalla negra al iniciar y para que se active el dlc Valhala. El enlace de 102gb ya tiene el dlc incluido solo se debe hacer lo mencionado anteriormente, | Créditos: Kaz Marín",
       "sizeBytes": 110509508526,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v06.600, Kaz Marín)",
           "url": "https://vikingfile.com/f/wqRasHFldE"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, v06.600, Kaz Marín)",
           "url": "https://vikingfile.com/f/ZRR9Vw8hBt"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 3, v06.600, Kaz Marín)",
           "url": "https://vikingfile.com/f/usJJDcaSjR"
         }
       ]
@@ -1238,13 +1313,14 @@
       "titleId": "PPSA17985",
       "title": "Starfox Remake",
       "version": "1.0",
+      "format": "PORTS",
       "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2EwOTI2MzYtM2FkNS00OTIwLTg0NTEtYzliOTJmODdmMjkxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
       "description": "[PORTS] FW: 13.60 | Descomprimir y copiar lo de la carpeta data a tu carpeta data de tu memoria interna,montar con Shadowmount plus y a jugar! | Créditos: Francisco M Chavez",
       "sizeBytes": 25769803776,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v1.0, Francisco M Chavez)",
           "url": "https://vikingfile.com/f/MRIGbvjA1T"
         }
       ]
@@ -1253,13 +1329,14 @@
       "titleId": "PPSA99193",
       "title": "Mario Kart World: Pit Stop",
       "version": "1.0.0",
+      "format": "PORTS",
       "posterUrl": "https://assets.nintendo.com/image/upload/ar_16%3A9%2Cb_auto%3Aborder%2Cc_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000095431/0485f410193ca12f92a2f615ea608bb437540f321bd05e464593c33fefa09bf2",
       "description": "[PORTS] FW: 13.60 | probado con kstuff 1.15 + shadowmount , m2 interna, en algunas ocasiones crashea. | Créditos: Jaime7au",
       "sizeBytes": 24696061952,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "Ports - VikingFile (v1.0.0, Jaime7au)",
           "url": "https://vikingfile.com/f/fElDmOJuJN#PPSA99193.rar"
         }
       ]
@@ -1268,13 +1345,14 @@
       "titleId": "PPSA38500",
       "title": "Grand theft Auto VI",
       "version": "01.002",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
       "description": "[ZSTD] FW: 12.00 | probado con kstuff 1.11 + shadowmount , m2 interna, (fallos minimos de texturas 2 o 3 segundos) | Créditos: Waton Pablo",
       "sizeBytes": 255550554112,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002, Waton Pablo)",
           "url": "https://vikingfile.com/f/aBMpIDf23Z"
         }
       ]
@@ -1283,17 +1361,18 @@
       "titleId": "PPSA38500",
       "title": "Grand Theft Auto VI",
       "version": "v01.002",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
       "description": "[PKG] FW: 11.60+ | Incluye en el segundo link el parche 60FPS y solución al error al cerrar el juego | Créditos: @yared_cf",
       "sizeBytes": 220976067379,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 1, v01.002, @yared_cf)",
           "url": "https://vikingfile.com/f/0vbDG3eK1C"
         },
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (Enlace 2, v01.002, @yared_cf)",
           "url": "https://vikingfile.com/f/ShlDREbOUQ"
         }
       ]
@@ -1302,13 +1381,14 @@
       "titleId": "PPSA11307",
       "title": "The Legend of Heroes: Trails into Reverie",
       "version": "01.005.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/0322/646ca1278333e4cb86302d37494df5b93de0b6187ce1093b.png",
       "description": "[ZSTD] FW: 7.00+ | Sigueme aca https://www.facebook.com/groups/1360606341513689/ o https://francovoid9.github.io/zstd-catalog/. Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 18844169011,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.005.000, PSXJowie)",
           "url": "https://vikingfile.com/f/ciSni3ozKT#"
         }
       ]
@@ -1317,13 +1397,14 @@
       "titleId": "PPSA03396",
       "title": "The Last Of Us",
       "version": "v02.000.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/aZKLRcjaZ8HL03ODxYMZDfaH.png",
       "description": "[PKG] FW: 4.xx (Backport) | Tiene Audio (Español Latino) | Créditos: @Romina-Pol",
       "sizeBytes": 79370995630,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v02.000.000, @Romina-Pol)",
           "url": "https://vikingfile.com/f/2euOu3M6BQ"
         }
       ]
@@ -1332,13 +1413,14 @@
       "titleId": "PPSA01467-2",
       "title": "Spiderman Remaster",
       "version": "v01.008.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
       "description": "[PKG] FW: 4.xx+ | Probado en 13.60 con la 3era version del Kstuff | Créditos: Sugus",
       "sizeBytes": 69793218560,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.008.001, Sugus)",
           "url": "https://vikingfile.com/f/SzrRK2spNw"
         }
       ]
@@ -1347,13 +1429,14 @@
       "titleId": "PPSA31246",
       "title": "Resident Evil Requiem",
       "version": "01.310.000",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
       "description": "[PKG] FW: 4.00+ | FPKG con dlcs y Leo Must Die añadidos, solo debes activar kstuff y shadow Mount Plus para validar las licencias de los dlc´s. | Créditos: Kaz Marín",
       "sizeBytes": 77846282240,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.310.000, Kaz Marín)",
           "url": "https://vikingfile.com/f/vBnhH0pe4o"
         }
       ]
@@ -1362,13 +1445,14 @@
       "titleId": "PPSA01411-2",
       "title": "Marvel Spiderman - Miles Morales",
       "version": "v01.015.001",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
       "description": "[PKG] FW: 5.xx+ | FPKG español latino | Créditos: Luifer",
       "sizeBytes": 52409338429,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.015.001, Luifer)",
           "url": "https://vikingfile.com/f/uwVLTizBxR"
         }
       ]
@@ -1377,13 +1461,14 @@
       "titleId": "PPSA01473",
       "title": "Ratchet & Clank: Drift Apart",
       "version": "v01.005.003",
+      "format": "PKG",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2921/CrGbGyUFNdkZKbg9DM2qPTE1.jpg",
       "description": "[PKG] FW: 4.xx+ | FPKG con audio latino | Créditos: Luifer",
       "sizeBytes": 43057047142,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "PKG - VikingFile (v01.005.003, Luifer)",
           "url": "https://vikingfile.com/f/5KWtRoxild"
         }
       ]
@@ -1392,13 +1477,14 @@
       "titleId": "PPSA07148",
       "title": "The Outer Worlds : Spacer's Choice Edition",
       "version": "01.006.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3117/NbBvyk7CxUV89uKoJpL0Bm0c.jpg",
       "description": "[ZSTD] FW: 6.00 + | se probó en almacenamiento interno, incluye los dlc, probado en FW 13.60 | Créditos: chiefskor",
       "sizeBytes": 58518929408,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.006.000, chiefskor)",
           "url": "https://vikingfile.com/f/SVeVUJtCQy"
         }
       ]
@@ -1407,13 +1493,14 @@
       "titleId": "PPSA10595",
       "title": "Tekken 8",
       "version": "3.0.1",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/1621/GQslJe7nHdWS0VOadEbt0IPM.png",
       "description": "[ZSTD] FW: 4.xx | Se probo en M2 interno version 13.60 | Créditos: Robert Hard-Bass",
       "sizeBytes": 112742891520,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v3.0.1, Robert Hard-Bass)",
           "url": "https://vikingfile.com/f/GOWdtDi7pQ"
         }
       ]
@@ -1422,17 +1509,18 @@
       "titleId": "PPSA15595",
       "title": "MARVEL Tokon Fighting Sov01.003.000)uls",
       "version": "v01.003.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0505/b3e89f4a358258f2bd02fa32760b1fdb2bb78f5b4ad136ac.jpg",
       "description": "[ZSTD] FW: 13.60 | 2 links del juego y DLC - probado en 13.60 usar configuración de solo emuladores en shadowmount | Créditos: Nix_p377",
       "sizeBytes": 25769803776,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.003.000, Nix_p377)",
           "url": "https://vikingfile.com/f/5H1WyjV6sO"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.003.000, Nix_p377)",
           "url": "https://vikingfile.com/f/YvGJUAfbzU"
         }
       ]
@@ -1441,13 +1529,14 @@
       "titleId": "PPSA07809",
       "title": "CRISIS CORE -FINAL FANTASY VII- REUNION",
       "version": "01.004.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/2505/7GhpNUWSPdoNFdMLroXaPXm8.png",
       "description": "[ZSTD] FW: 5.00+ | Sigueme aca https://www.facebook.com/groups/1360606341513689/ o https://francovoid9.github.io/zstd-catalog/. El juego incluye backport para 5.00+, fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 23300197581,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004.000, PSXJowie)",
           "url": "https://vikingfile.com/f/luhzIJvpy4#"
         }
       ]
@@ -1456,13 +1545,14 @@
       "titleId": "PPSA07783",
       "title": "STAR WARS Jedi Survivor™",
       "version": "v01.000.013",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2222/P9bgtvy2nFHcam3CDXAjAgh9.png",
       "description": "[ZSTD] FW: 4.xx | Formato ZSTD carpeta | Créditos: Gabriel/Kaz Marin",
       "sizeBytes": 175019917312,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.013, Gabriel/Kaz Marin)",
           "url": "https://vikingfile.com/f/a2pfqXnXJ6"
         }
       ]
@@ -1471,13 +1561,14 @@
       "titleId": "PPSA28336",
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "version": "01.022.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/f985fcf5dc5ca4e7b5d88af6f3489df134acbb878a226713.jpg",
       "description": "[ZSTD] FW: 10.00+ejecutables | Probado en FW 12.20 sin backport... El archivo inclue varios bacports... Voices en ingles, subtitulos en espanol | Créditos: Rumenrsd",
       "sizeBytes": 188742337823,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.022.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/B5veytbFCE"
         }
       ]
@@ -1486,13 +1577,14 @@
       "titleId": "PPSA35245",
       "title": "Godzilla Destroy All Monsters Melee Remastered",
       "version": "v01.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2615/37f5e38b8dc51e226b9b0f8ffb3d57e77553871f7f0bcd89.jpg",
       "description": "[ZSTD] FW: 12.xx | probado en 13.60 memoria interna | Créditos: Nix_p777",
       "sizeBytes": 3758096384,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.000, Nix_p777)",
           "url": "https://vikingfile.com/f/xJQ9fuTqiz"
         }
       ]
@@ -1501,13 +1593,14 @@
       "titleId": "PPSA02457",
       "title": "Subnautica Below Zero",
       "version": "v01.022.125",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202103/1023/Pmo5D1BYd874F36NO6NNzbwO.jpg",
       "description": "[ZSTD] FW: 4.xx | probado en 13.60 memoria interna y externa. usar configuración solo emuladores en shadowmount | Créditos: Nix_p777",
       "sizeBytes": 4241280205,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.022.125, Nix_p777)",
           "url": "https://vikingfile.com/f/ytZgbWuyxt"
         }
       ]
@@ -1516,17 +1609,18 @@
       "titleId": "PPSA32457",
       "title": "Ys X: Proud Nordics",
       "version": "01.003.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2421/0ee88c9c45ba6db531f14254156ac12b669d82c92a106817.jpg",
       "description": "[ZSTD] FW: 4.00+ | El juego incluye backport para 4.00+, DLC incluido y debe instalarse aparte fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 7290706985,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.003.000, PSXJowie)",
           "url": "https://vikingfile.com/f/pbiEvPHiOO#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.003.000, PSXJowie)",
           "url": "https://vikingfile.com/f/jqaZQlxUMu#PPSA32457"
         }
       ]
@@ -1535,13 +1629,14 @@
       "titleId": "PPSA06812",
       "title": "Ys VIII: Lacrimosa of Dana",
       "version": "01.001.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2518/5YQYTgPBJcDSBIrwhH2eTHFA.png",
       "description": "[ZSTD] FW: 5.0+ | El juego fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 18607945810,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.001.000, PSXJowie)",
           "url": "https://vikingfile.com/f/mv1skhfrm6#"
         }
       ]
@@ -1550,17 +1645,18 @@
       "titleId": "PPSA07528",
       "title": "Ys IX: Monstrum Nox",
       "version": "01.001.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/2500/BOiSBTImcDOIuafDIZLrcwU9.jpg",
       "description": "[ZSTD] FW: 4.0+ | El juego incluye backport para 4.00+, DLC incluido y debe instalarse aparte fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 7419556004,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.001.000, PSXJowie)",
           "url": "https://vikingfile.com/f/HY4GpYX5Gk#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.001.000, PSXJowie)",
           "url": "https://vikingfile.com/f/kcLjCQfhiI#PPSA07528"
         }
       ]
@@ -1569,13 +1665,14 @@
       "titleId": "PPSA04264",
       "title": "Grand theft Auto V",
       "version": "normal",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/K6mmm89oNII1iI1aqaClO0wh.png",
       "description": "[ZSTD] FW: 13.00 | Disfruta del juego | Créditos: @G_O_J_19",
       "sizeBytes": 93415538688,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (normal, @G_O_J_19)",
           "url": "https://vikingfile.com/f/a0aTleRE90"
         }
       ]
@@ -1584,13 +1681,14 @@
       "titleId": "PPSA02453",
       "title": "SUBNAUTICA",
       "version": "v01.022.394",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3006/aJJxsiebmzSzHAVXztSZE9gI.jpg",
       "description": "[ZSTD] FW: 4.xx | usar configuración de solo emuladores en shadow mount plus | Créditos: Nix_p777",
       "sizeBytes": 3865470566,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.022.394, Nix_p777)",
           "url": "https://vikingfile.com/f/GtZsKpGd0v"
         }
       ]
@@ -1599,13 +1697,14 @@
       "titleId": "PPSA31977",
       "title": "Darksiders Warmastered Edition",
       "version": "01.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/3112/c9ab5a7e8f779034b9cc73bbc00cf9c6df95fed7bfb52ff5.jpg",
       "description": "[ZSTD] FW: Backport 4.00+ | Probado en memoria interna, comprimido en max | Créditos: LuisC",
       "sizeBytes": 28454158336,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.000, LuisC)",
           "url": "https://vikingfile.com/f/IBmA735nHY"
         }
       ]
@@ -1614,13 +1713,14 @@
       "titleId": "PPSA02572",
       "title": "Alan Wake 2",
       "version": "v01.200.007",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/fbd0dcc88b31805fc7d49f59b8e0e5d0276403cde7fb8cc8.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Se probo en M2 interno y ssd externo. Español. 2DLC incorporados. | Créditos: Waton Pablo",
       "sizeBytes": 104152956928,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.200.007, Waton Pablo)",
           "url": "https://vikingfile.com/f/3KRpsMgJrp"
         }
       ]
@@ -1629,13 +1729,14 @@
       "titleId": "PPSA02343",
       "title": "It Takes Two",
       "version": "01.200.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/IjqyQi0J2PL7GdEo3K8jKWMh.png",
       "description": "[ZSTD] FW: 12.60 | Probado a FW-12.60 en disco duro externo 3.0 | Créditos: Edward",
       "sizeBytes": 43024834888,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.200.000, Edward)",
           "url": "https://vikingfile.com/f/1xIJcRD77G"
         }
       ]
@@ -1644,13 +1745,14 @@
       "titleId": "PPSA05110",
       "title": "PERSONA 5 ROYAL",
       "version": "v01.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0202/ksms0QDJcLMm1cGE01cLVccq.png",
       "description": "[ZSTD] FW: 4.xx | usar la configuración de solo emuladores en shadowmount | Créditos: Nix_p777",
       "sizeBytes": 38654705664,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000, Nix_p777)",
           "url": "https://vikingfile.com/f/noVuYJscgK"
         }
       ]
@@ -1659,13 +1761,14 @@
       "titleId": "PPSA31246-2",
       "title": "Resident Evil Requiem Deluxe Edition",
       "version": "01.310",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
       "description": "[ZSTD] FW: 4.xx+ | Se le han añadido los dlc's, formato carpeta zstd. | Créditos: Kaz Marín",
       "sizeBytes": 85899345920,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.310, Kaz Marín)",
           "url": "https://vikingfile.com/f/hJz5H7Vcfa"
         }
       ]
@@ -1674,13 +1777,14 @@
       "titleId": "PPSA06981",
       "title": "NARUTO X BORUTO Ultimate Ninja Storm Connections",
       "version": "01.006.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2407/06ae9175e65c0965e44b12b4f34f7fe5aa491bbf7e5ce5c6.png",
       "description": "[ZSTD] FW: Backport | Probado en FW 13.6 en almacenamiento externo ( Disco Duro 3.1 ) | Créditos: Chiefskor",
       "sizeBytes": 44989782426,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.006.000, Chiefskor)",
           "url": "https://vikingfile.com/f/lHthrksrsL"
         }
       ]
@@ -1689,17 +1793,18 @@
       "titleId": "PPSA10872",
       "title": "PERSONA 3 RELOAD",
       "version": "v01.008",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2605/6baaae2db9ae0bfa2c1ac692e2f866fd9b1b75cb7969fee1.png",
       "description": "[ZSTD] FW: 6.xx | probado en 13.60 memoria interna(usar configuración de solo emuladores en shadow mount) son 2 links 1 del juego y otro del dlc | Créditos: Nix_p777",
       "sizeBytes": 32212254720,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.008, Nix_p777)",
           "url": "https://vikingfile.com/f/Gm1Us9XE0Z"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.008, Nix_p777)",
           "url": "https://vikingfile.com/f/YSAY07SD0z"
         }
       ]
@@ -1708,13 +1813,14 @@
       "titleId": "PPSA25991",
       "title": "Senua's Saga: Hellblade II",
       "version": "v01.002",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2009/06bcdfa98de134bbf3e467cb5adc6409227cf037e156a79b.png",
       "description": "[ZSTD] FW: 10.xx | Créditos: Jota Aravena",
       "sizeBytes": 48318382080,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002, Jota Aravena)",
           "url": "https://vikingfile.com/f/Meb5Y8xKRc"
         }
       ]
@@ -1723,13 +1829,14 @@
       "titleId": "PPSA34299",
       "title": "WWE 2K26",
       "version": "v01.018",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1209/f0440827160fa1f2f757f957b32b09d8ca7bd02311f43146.png",
       "description": "[ZSTD] FW: 4.xx | Créditos: Jota Aravena",
       "sizeBytes": 148176371712,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.018, Jota Aravena)",
           "url": "https://vikingfile.com/f/iolMERe33Z"
         }
       ]
@@ -1738,13 +1845,14 @@
       "titleId": "PPSA28416",
       "title": "Star Wars: Galactic Racer",
       "version": "v01.003.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1713/680412378bc32623d397c6ec51f7b48548879a86adca7fa7.png",
       "description": "[ZSTD] FW: 13.xx | No incluye backport. Descargar de DLPS o SuperPSX | Créditos: Jota Aravena",
       "sizeBytes": 37580963840,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.003.001, Jota Aravena)",
           "url": "https://vikingfile.com/f/Ys86NOIlm9"
         }
       ]
@@ -1753,13 +1861,14 @@
       "titleId": "PPSA03098",
       "title": "Dead Island 2",
       "version": "01.000.011",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/SyX3pwXDmPfzSY6KsdCU6dfk.jpg",
       "description": "[ZSTD] FW: 4.00+ backport | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 71972914463,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.011, Rumenrsd)",
           "url": "https://vikingfile.com/f/AJspIhN6kt"
         }
       ]
@@ -1768,13 +1877,14 @@
       "titleId": "PPSA26528",
       "title": "Code Violet",
       "version": "01.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2720/a2d0480d83404e993a64590952a10161dab990aa2fdd9c24.png",
       "description": "[ZSTD] FW: Backport 5.xx+ | probado en FW 13.2 en memoria interna | Créditos: Yeshua OZ",
       "sizeBytes": 41650445353,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000, Yeshua OZ)",
           "url": "https://vikingfile.com/f/PBUABTjkXz#Code"
         }
       ]
@@ -1783,13 +1893,14 @@
       "titleId": "PPSA08804",
       "title": "Sonic Racing Cross Worlds",
       "version": "v01.012",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1222/dfe7c3bfa439e256815690260ffed8b04fa3347371ea6f0b.jpg",
       "description": "[ZSTD] FW: 11.xx + | probado tanto en Memoria Interna y disco duro externo 3.1 ( tiempo de cargas notorios en DD externo 3.1 ) NO INCLUYE DLC / SEASSON PASS | Créditos: Chiefskor",
       "sizeBytes": 13840532111,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.012, Chiefskor)",
           "url": "https://vikingfile.com/f/a5m92vVoVn"
         }
       ]
@@ -1798,13 +1909,14 @@
       "titleId": "PPSA34547",
       "title": "Control Resonant",
       "version": "01.300.300",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
       "description": "[ZSTD] FW: Backport | probado en FW 13.60 en memoria interna | Créditos: Chiefskor",
       "sizeBytes": 92878667776,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.300.300, Chiefskor)",
           "url": "https://vikingfile.com/f/G6gUn1YEqF"
         }
       ]
@@ -1813,13 +1925,14 @@
       "titleId": "PPSA15493",
       "title": "Atomfall",
       "version": "01.023.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/597db9162b01628f87c28c080e81a23ca6e06725429dc7da.jpg",
       "description": "[ZSTD] FW: 4.xx + | se probó tanto en memoria interna y memoria externa ( disco duro 3.1 ) los tiempos de carga en disco duro externo son demasiado rápidos , recomiendo jugarlo en memoria externa, INCLUYE SU EXPANSIÓN ,Probando en FW 13.60 | Créditos: Chiefskor",
       "sizeBytes": 32534377267,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.023.000, Chiefskor)",
           "url": "https://vikingfile.com/f/7aPaJaeYoH"
         }
       ]
@@ -1828,13 +1941,14 @@
       "titleId": "PPSA34502",
       "title": "Call of Duty®: Black Ops II",
       "version": "01.010.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2619/445e02eb707a2b30cc01e3aeec09d2c8eeabeada817c6828.png",
       "description": "[ZSTD] FW: 12.00+ ejecutables | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 32201517302,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.010.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/GrWfVIACZW"
         }
       ]
@@ -1843,13 +1957,14 @@
       "titleId": "PPSA01317",
       "title": "Gran Turismo® 7",
       "version": "01.710.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/3mjMyRiJaq8lw1EFWiTCUJRV.png",
       "description": "[ZSTD] FW: 4.00+ backport aplicado | Probado en FW 12.20 , comprecion media | Créditos: Rumenrsd",
       "sizeBytes": 155671089644,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.710.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/aydsZw6e41"
         }
       ]
@@ -1858,13 +1973,14 @@
       "titleId": "PPSA21006",
       "title": "Forward To The Sky",
       "version": "01.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2405/a4a2847f06163d82fc8d99d407d05b9a4a817b1e106ffec3.jpg",
       "description": "[ZSTD] FW: 11.00+ | Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 814743552,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.000, PSXJowie)",
           "url": "https://vikingfile.com/f/yzPUitxUBh#"
         }
       ]
@@ -1873,13 +1989,14 @@
       "titleId": "PPSA01949-2",
       "title": "Control Ultimate Edition",
       "version": "01.000.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/0111/feFiOE59b8t3dKE25z85OJLV.png",
       "description": "[ZSTD] FW: 1.xx+ | Un unico archivo .ztds | Créditos: Gabriel/Kaz Marín",
       "sizeBytes": 29753385943,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.004, Gabriel/Kaz Marín)",
           "url": "https://vikingfile.com/f/MOqTsRFvdJ"
         }
       ]
@@ -1888,13 +2005,14 @@
       "titleId": "PPSA15319",
       "title": "The Plucky Squire",
       "version": "02.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0523/8d9d4d34bcb6bc003ae3bd63f1e5cd990779c67a1295a20a.png",
       "description": "[ZSTD] FW: 7.xx+ | Créditos: ego.D",
       "sizeBytes": 19402514760,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.002.000, ego.D)",
           "url": "https://vikingfile.com/f/aOxDNmMuNH"
         }
       ]
@@ -1903,13 +2021,14 @@
       "titleId": "PPSA29264",
       "title": "Duskfade",
       "version": "v1.006",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0314/3574cdca93638a0ccd10f5f30c4f5b81b96391a07e216d81.jpg",
       "description": "[ZSTD] FW: 11.xx+ | Créditos: thargys",
       "sizeBytes": 14066017894,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.006, thargys)",
           "url": "https://vikingfile.com/f/OHyDylaV1z"
         }
       ]
@@ -1918,13 +2037,14 @@
       "titleId": "PPSA01949",
       "title": "Control Ultimate Edition",
       "version": "01.000.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202102/0111/feFiOE59b8t3dKE25z85OJLV.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: ego.D",
       "sizeBytes": 29742648525,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.004, ego.D)",
           "url": "https://vikingfile.com/f/bdNLFA4eNA"
         }
       ]
@@ -1933,13 +2053,14 @@
       "titleId": "PPSA18152",
       "title": "Legacy of Kain Soul Reaver 1&2 Remastered",
       "version": "01.000.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1715/6af0f93de5411c2f99527f6d538809ad09e8bc67783b0ffe.jpg",
       "description": "[ZSTD] FW: 9.xx+ | Probado en FW 13.60 | Créditos: @MS14GAMEZ",
       "sizeBytes": 8396661064,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.004, @MS14GAMEZ)",
           "url": "https://vikingfile.com/f/D1Q8x4Znjv"
         }
       ]
@@ -1948,13 +2069,14 @@
       "titleId": "PPSA01969",
       "title": "Death Stranding Director's Cut",
       "version": "v01.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202009/2921/rS7dirQTbNRco8GdBQdeLV2d.png",
       "description": "[ZSTD] FW: 11.xx+ | Créditos: Jota Aravena",
       "sizeBytes": 69793218560,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.005, Jota Aravena)",
           "url": "https://vikingfile.com/f/57HkQsT7um"
         }
       ]
@@ -1963,13 +2085,14 @@
       "titleId": "PPSA03639",
       "title": "Bleach: Rebirth of Souls",
       "version": "01.040.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2200/cb85ce0a5b6637ba2fc54f3a11489441d46b54d19d624f3c.png",
       "description": "[ZSTD] FW: 9.xx+ | Probado en FW 12.60 | Créditos: @yared_cf",
       "sizeBytes": 34252364186,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.040.003, @yared_cf)",
           "url": "https://vikingfile.com/f/CzYn07kTsh"
         }
       ]
@@ -1978,13 +2101,14 @@
       "titleId": "PPSA13428",
       "title": "Horizon Zero Dawn™ Remastered",
       "version": "01.008.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0221/fyJ8d0eAliPhYzpjHioDPzLg.png",
       "description": "[ZSTD] FW: 4.xx+ | Un unico archivo ztds | Créditos: Gabriel Kaz Marin",
       "sizeBytes": 92384746537,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.008.001, Gabriel Kaz Marin)",
           "url": "https://vikingfile.com/f/kb8SITewu0"
         }
       ]
@@ -1993,13 +2117,14 @@
       "titleId": "PPSA23000",
       "title": "Double Dragon Revive",
       "version": "01.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0111/4059ded40574752f889987a10e0a7a31b950469e23db4a80.jpg",
       "description": "[ZSTD] FW: 10.00+ | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 10511932457,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/YYE2tfxGUh"
         }
       ]
@@ -2008,13 +2133,14 @@
       "titleId": "PPSA21607",
       "title": "Los Pitufos - Dreams",
       "version": "01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/2509/edabde33467979b8991baf24e0396d56a6d656b746765a78.jpg",
       "description": "[ZSTD] FW: 9.00+ ejecutables | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 3457448673,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/aMaszkAnAK"
         }
       ]
@@ -2023,13 +2149,14 @@
       "titleId": "PPSA32557",
       "title": "MotoGP™26",
       "version": "01.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/f7d7f07d359ba0613bef8b43e1af74becad0e00357c1ccb3.jpg",
       "description": "[ZSTD] FW: 5.00+ backport | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 21324512625,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/t56YyhUrIQ"
         }
       ]
@@ -2038,17 +2165,18 @@
       "titleId": "PPSA31246",
       "title": "Resident Evil Requiem",
       "version": "v1.310",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
       "description": "[ZSTD] FW: 4.xx+ | 2 links uno del juego base y el otro del backport en formato zstd, fue probado en SSD en la entrada tipo c de la parte frontal de la consola. | Créditos: Bloxander",
       "sizeBytes": 80530636800,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v1.310, Bloxander)",
           "url": "https://vikingfile.com/f/dpMzeeogcR"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v1.310, Bloxander)",
           "url": "https://vikingfile.com/f/njZrJILobV"
         }
       ]
@@ -2057,13 +2185,14 @@
       "titleId": "PPSA18697",
       "title": "The Bearer & The Last Flame",
       "version": "01.000.026",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2416/527ee8cd1bb55a927c6607d860b857b3aeede8b0c8ad837f.jpg",
       "description": "[ZSTD] FW: 9.00+ ejecutables | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 23643794964,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.026, Rumenrsd)",
           "url": "https://vikingfile.com/f/Xcps9ncpmo"
         }
       ]
@@ -2072,13 +2201,14 @@
       "titleId": "PPSA07632",
       "title": "SAROS",
       "version": "01.005.002",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/2318/89c3538003fb34870e745493412408eeeed5f02b32c55d23.png",
       "description": "[ZSTD] FW: 11.00+ | Español Latino Probado ps5 pro 12.00 | Créditos: @Jalvarez132",
       "sizeBytes": 91182155694,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.005.002, @Jalvarez132)",
           "url": "https://vikingfile.com/f/nutivELr3O"
         }
       ]
@@ -2087,13 +2217,14 @@
       "titleId": "PPSA13446",
       "title": "Aphelion",
       "version": "01.003.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2416/d055a1918df5d7fc3f2218878840e4d45c6c6c474daa21b5.jpg",
       "description": "[ZSTD] FW: 4.00+backport | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 25973814723,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.003.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/t07yi1M8bX"
         }
       ]
@@ -2102,13 +2233,14 @@
       "titleId": "PPSA16626",
       "title": "Achilles: Legends Untold",
       "version": "01.014.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/0712/d040d4064d9526de8e035bf4ef485a6369cd3981b5dd0e23.png",
       "description": "[ZSTD] FW: 4.00+backport | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 18618683228,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.014.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/vC2kkJgHzE"
         }
       ]
@@ -2117,13 +2249,14 @@
       "titleId": "PPSA30601",
       "title": "Resonance: A Plague Tale Legacy",
       "version": "01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1510/edbe267fc70626ec1f21fd9c7540ac1645e218ff9e4c3019.jpg",
       "description": "[ZSTD] FW: 12.00+ | Probado en FW 12.20 , formato carpeta compresión MAX | Créditos: Rumenrsd",
       "sizeBytes": 68289980006,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/JZh1n17Q99"
         }
       ]
@@ -2132,17 +2265,18 @@
       "titleId": "PPSA08709-2",
       "title": "Silent Hill 2",
       "version": "01.006",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/WJd8SY87zp3xUnCctOrulr5F.png",
       "description": "[ZSTD] FW: 9.00+ | Mod latino utilizar el audio en Ingles para Español Latino. Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. Incluyo en un segundo link el backport a 4.00+ y un backup al 9.0+ solo seria copiar y pegar en la ruta del juego. | Créditos: PSXJowie",
       "sizeBytes": 54975581389,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.006, PSXJowie)",
           "url": "https://vikingfile.com/f/FQ2rETXUQ9#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.006, PSXJowie)",
           "url": "https://vikingfile.com/f/LMvBnbzCnB#Backport"
         }
       ]
@@ -2151,13 +2285,14 @@
       "titleId": "PPSA28180",
       "title": "Days Gone Remastered",
       "version": "v1.036.180",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0921/SypC9OYevRfIB2A4VfFi8qC5.jpg",
       "description": "[ZSTD] FW: 10.xx+ | Créditos: Jota Aravena",
       "sizeBytes": 48318382080,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.036.180, Jota Aravena)",
           "url": "https://vikingfile.com/f/Y62Sj5rag7"
         }
       ]
@@ -2166,13 +2301,14 @@
       "titleId": "PPSA14299",
       "title": "Mafia: The Old Country",
       "version": "v1.011",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2416/3a17cd4420cb18ae2dd25416fb25653afb8cbffc0ad5808b.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Jota Aravena",
       "sizeBytes": 44023414784,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.011, Jota Aravena)",
           "url": "https://vikingfile.com/f/tiWai0vfke"
         }
       ]
@@ -2181,13 +2317,14 @@
       "titleId": "PPSA09663",
       "title": "Dragon's Dogma 2",
       "version": "04.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/3007/2fff756fa904befe46b838dd6f27fa49f6b53d9f3dbbb776.png",
       "description": "[ZSTD] FW: 12.00+ | Probado en FW: 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 88583700480,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v04.000.000, Rumenrsd)",
           "url": "https://vikingfile.com/f/JlL4FuLZE1"
         }
       ]
@@ -2196,13 +2333,14 @@
       "titleId": "PPSA30391",
       "title": "Alien: Rogue Incursion Evolved Edition",
       "version": "01.000.009",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0600/bbfa7883bab4670175da783f706ecc34e61f945863ab1f52.jpg",
       "description": "[ZSTD] FW: 4.00+ | Probado en FW:12.20 | Créditos: Rumenrsd",
       "sizeBytes": 19971597926,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.009, Rumenrsd)",
           "url": "https://vikingfile.com/f/pibPAqVNHZ"
         }
       ]
@@ -2211,13 +2349,14 @@
       "titleId": "PPSA03026",
       "title": "The Forgotten City",
       "version": "01.000.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/3010/d9mDtIQcdjeqaTcKbk35SY0a.jpg",
       "description": "[ZSTD] FW: 2.00+ | Probado en FW 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 12884901888,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.005, Rumenrsd)",
           "url": "https://vikingfile.com/f/Ww3NO8Tzit"
         }
       ]
@@ -2226,13 +2365,14 @@
       "titleId": "PPSA04479",
       "title": "Quantum Error",
       "version": "01.000.009",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0918/866ba9b18fe9098f5afe1710577be76dd190f154516dad42.jpg",
       "description": "[ZSTD] FW: 7.00+t | Probado en FW: 12.20 ... ZSTD compresion MAX formato carpeta | Créditos: Rumenrsd",
       "sizeBytes": 98784247808,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.009, Rumenrsd)",
           "url": "https://vikingfile.com/f/52jSg02QFv"
         }
       ]
@@ -2241,13 +2381,14 @@
       "titleId": "PPSA19534",
       "title": "Battlefield™ 6",
       "version": "01.000.016",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/61569015edf6c81b2e9772271e357b3c69ff0c2a4a5a2d07.png",
       "description": "[ZSTD] FW: 10.00+ | Probado en 12.20 | Créditos: Rumenrsd",
       "sizeBytes": 126701535232,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.016, Rumenrsd)",
           "url": "https://vikingfile.com/f/nS2eZzkVyz"
         }
       ]
@@ -2256,13 +2397,14 @@
       "titleId": "PPSA30803-2",
       "title": "RESIDENT EVIL requiem",
       "version": "01.200.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
       "description": "[ZSTD] FW: 8.00+ | El juego incluye backport es modo folder+zstd, fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 78490527334,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.200.000, PSXJowie)",
           "url": "https://vikingfile.com/f/bbqjQduHxm#"
         }
       ]
@@ -2271,13 +2413,14 @@
       "titleId": "PPSA18986",
       "title": "The Legend of Heroes: Trails through Daybreak",
       "version": "01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1121/fb5ed299042a77fed5d95b006b3de83e80f5cb2e5e3a03c0.png",
       "description": "[ZSTD] FW: 4.00+ | Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 13636521165,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002.000, PSXJowie)",
           "url": "https://vikingfile.com/f/oksvf7pnG6#"
         }
       ]
@@ -2286,13 +2429,14 @@
       "titleId": "PPSA24326",
       "title": "The Legend of Heroes: Trails through Daybreak II",
       "version": "01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2500/91941944c2b6e59bf80434d498646306c5482f7817a06910.jpg",
       "description": "[ZSTD] FW: 5.00+ | Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 20401094656,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002.000, PSXJowie)",
           "url": "https://vikingfile.com/f/uts9d8baf0#"
         }
       ]
@@ -2301,13 +2445,14 @@
       "titleId": "PPSA17675",
       "title": "The Legend of Heroes: Trails of Cold Steel IV",
       "version": "01.001.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1900/1rlfGz7pHsEEKkzsHbNlw0V7.jpg",
       "description": "[ZSTD] FW: 7.00+ | Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 16965120819,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.001.000, PSXJowie)",
           "url": "https://vikingfile.com/f/049SmzE3QY#"
         }
       ]
@@ -2316,13 +2461,14 @@
       "titleId": "PPSA17672",
       "title": "The Legend of Heroes: Trails of Cold Steel III",
       "version": "01.001.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA15123_00/2/i_7f25c937a7b7b116e05cbd6aa5af73dab421b365af16f5556bc33b16dc7fb369/i/icon0.png",
       "description": "[ZSTD] FW: 7.00+ | Fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 17072495002,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.001.000, PSXJowie)",
           "url": "https://vikingfile.com/f/R5rpjaEnsc#"
         }
       ]
@@ -2331,13 +2477,14 @@
       "titleId": "PPSA26344",
       "title": "Ghost Of Yotei- [Complete Edition]",
       "version": "v02.002",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2116/395b45219557497b6580e4ce372f8dea604ee5dd16f45da5.png",
       "description": "[ZSTD] FW: 4.xx (Backport) | al empezar te saldrá. Ocurrió un problema (CE-108111-2) Solo acéptalo y empezará el juego bien | Créditos: @Romina-Pol",
       "sizeBytes": 134733124076,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.002, @Romina-Pol)",
           "url": "https://vikingfile.com/f/if3Vkfvyxm"
         }
       ]
@@ -2346,13 +2493,14 @@
       "titleId": "PPSA12544-2",
       "title": "Hollow Knight: Silksong",
       "version": "01.000.010",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/d975a2a2d80276d9891d8d3430fb8ec7ed2e4ad807707e76.png",
       "description": "[ZSTD] FW: 4.xx+ | Formato .exfat ZSTD | Créditos: David Alcala",
       "sizeBytes": 2630667469,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.010, David Alcala)",
           "url": "https://vikingfile.com/f/Np1wHTRIew"
         }
       ]
@@ -2361,13 +2509,14 @@
       "titleId": "PPSA12544",
       "title": "Hollow Knight: Silksong",
       "version": "01.000.010",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/d975a2a2d80276d9891d8d3430fb8ec7ed2e4ad807707e76.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @yared_cf",
       "sizeBytes": 2534030705,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.010, @yared_cf)",
           "url": "https://vikingfile.com/f/yTRGpwfjWZ"
         }
       ]
@@ -2376,29 +2525,30 @@
       "titleId": "PPSA07570",
       "title": "Mortal Kombat 1",
       "version": "v1.010.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/93797636f47b37b74e9d3740e17ae1306aaf539c7952a703.jpg",
       "description": "[ZSTD] FW: 4.xx+ | 5 partes. Descargar todas y extraer en una misma carpeta. | Créditos: @AlanVilte",
       "sizeBytes": 155692564480,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v1.010.001, @AlanVilte)",
           "url": "https://vikingfile.com/f/poGy6BaaqD#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v1.010.001, @AlanVilte)",
           "url": "https://vikingfile.com/f/isimHDGahJ#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 3, v1.010.001, @AlanVilte)",
           "url": "https://vikingfile.com/f/fp3EngvVsj#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 4, v1.010.001, @AlanVilte)",
           "url": "https://vikingfile.com/f/nfjoiAKwSR#"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 5, v1.010.001, @AlanVilte)",
           "url": "https://vikingfile.com/f/igVLL7obRt#"
         }
       ]
@@ -2407,13 +2557,14 @@
       "titleId": "PPSA34501",
       "title": "Call of duty Black OPS 1",
       "version": "01.008.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2618/ccc9235d6b6780e91233b72b0bf27fa77578c1f858805d28.png",
       "description": "[ZSTD] FW: 12.00 + | Probado en FW 13.60 y en un disco duro 3.1 ,los tiempos de carga son muy rápidos | Créditos: chiefskor",
       "sizeBytes": 24481313587,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.008.000, chiefskor)",
           "url": "https://vikingfile.com/f/CtJmk5Jt4Z"
         }
       ]
@@ -2422,13 +2573,14 @@
       "titleId": "PPSA02015",
       "title": "Death Stranding 2: On the Beach",
       "version": "v01.013",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/0316/dc497191f919cd416fca2d188ad6036a6068a82fff59b3f6.png",
       "description": "[ZSTD] FW: 4.xx+ | Se recomienda actualizar el AMPR a la ultima version | Créditos: @Jalvarez132",
       "sizeBytes": 96636764160,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.013, @Jalvarez132)",
           "url": "https://vikingfile.com/f/NTtWHFNndu"
         }
       ]
@@ -2437,13 +2589,14 @@
       "titleId": "PPSA15368",
       "title": "Contra - Operation Galuga",
       "version": "01.000.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1601/51e30e9d63d91a523e1c1f3f38997c2af226f1f5543d588a.png",
       "description": "[ZSTD] FW: 7.00+ | Probado en 13.60 sin errores | Créditos: Valefor",
       "sizeBytes": 9148280340,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.003, Valefor)",
           "url": "https://vikingfile.com/f/uSgpWwwUve"
         }
       ]
@@ -2452,13 +2605,14 @@
       "titleId": "PPSA25872",
       "title": "Terminator 2D NO FATE",
       "version": "01.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/0317/a894773a662030a45b8e2a88b1bf02135c5509e706c7a444.png",
       "description": "[ZSTD] FW: 10.00+ | Probado en 13.60 sin errores | Créditos: Valefor",
       "sizeBytes": 565968896,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.000, Valefor)",
           "url": "https://vikingfile.com/f/AC0x2aTC84"
         }
       ]
@@ -2467,13 +2621,14 @@
       "titleId": "PPSA24381",
       "title": "The Thing Remastered",
       "version": "02.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1912/a405db37eb8368949f190b54eb9577264a80138c1e85c131.png",
       "description": "[ZSTD] FW: 7.00+ | Probado en 13.60 sin errores | Créditos: Valefor",
       "sizeBytes": 2437393940,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.000.000, Valefor)",
           "url": "https://vikingfile.com/f/K3yHOlk6oo"
         }
       ]
@@ -2482,13 +2637,14 @@
       "titleId": "PPSA28002",
       "title": "Ninja Gaiden Ragebound",
       "version": "01.006.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1616/df0470aacb867c83667e0cdc75cdd9c3eea5b32eea1d6586.png",
       "description": "[ZSTD] FW: 10.00+ | Probado en 13.60 sin errores | Créditos: Valefor",
       "sizeBytes": 719354593,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.006.000, Valefor)",
           "url": "https://vikingfile.com/f/fWCsGE2A0F"
         }
       ]
@@ -2497,13 +2653,14 @@
       "titleId": "PPSA18194",
       "title": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection",
       "version": "01.004.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2903/492bf059e5c7ed0ffacd99a444a093d2a785b0cff7fe901e.jpg",
       "description": "[ZSTD] FW: 10.00+ | Probado a FW-12.20 | Créditos: Rumenrsd",
       "sizeBytes": 21066814587,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004.003, Rumenrsd)",
           "url": "https://vikingfile.com/f/JXZI9Uz02C"
         }
       ]
@@ -2512,13 +2669,14 @@
       "titleId": "PPSA30528",
       "title": "Red Dead Redemption 1",
       "version": "01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0215/5d3791f0977136cb12752c21058ac27f6d78ac63c9ec55c5.jpg",
       "description": "[ZSTD] FW: Backports | probado en disco duro externo de 3.1 y memoria interna,los tiempos de carga son muy rápidos en un disco rápido, recomiendo jugar en un disco duro externo | Créditos: Chiefskor",
       "sizeBytes": 10737418240,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002.000, Chiefskor)",
           "url": "https://vikingfile.com/f/KoxoUWp9D8"
         }
       ]
@@ -2527,13 +2685,14 @@
       "titleId": "PPSA25258",
       "title": "Ninja gaiden 4",
       "version": "01.004.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202501/2115/53c57d0a7d2aaf31e31f523dd2adc4151cdbc7bcf0c1160c.jpg",
       "description": "[ZSTD] FW: 13.60 | Probado en Memoria Interna ( Pantalla negra en memoria externa / disco duro ) | Créditos: Chiefskor",
       "sizeBytes": 32212254720,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004.000, Chiefskor)",
           "url": "https://vikingfile.com/f/pct0r62Dvn"
         }
       ]
@@ -2542,13 +2701,14 @@
       "titleId": "PPSA03016-2",
       "title": "Marvel's Spider - Man 2",
       "version": "01.004.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Incluye voces en latino | Créditos: Kaz Marín",
       "sizeBytes": 123480309760,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004.003, Kaz Marín)",
           "url": "https://vikingfile.com/f/K4nIXsVYaD"
         }
       ]
@@ -2557,17 +2717,18 @@
       "titleId": "PPSA08709",
       "title": "Silent Hill 2",
       "version": "01.006",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/WJd8SY87zp3xUnCctOrulr5F.png",
       "description": "[ZSTD] FW: 9.xx+ | Incluye link separado de archivos para backport a 4.xx y respaldo original de archivos 9.xx+. Juego sin mod de voces latinas. | Créditos: Kaz Marín",
       "sizeBytes": 56908316672,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.006, Kaz Marín)",
           "url": "https://vikingfile.com/f/07rAtnqBmG"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v01.006, Kaz Marín)",
           "url": "https://vikingfile.com/f/FjINxCAv4I"
         }
       ]
@@ -2576,13 +2737,14 @@
       "titleId": "PPSA06693",
       "title": "Remnant II",
       "version": "01.000.039",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1420/bcc5e31622016354beab02ff7993fe1034bec9ec3995b3cf.jpg",
       "description": "[ZSTD] FW: 4.00+ | El juego incluye backport para 4.00+, DLC fue comprimido a ZSTD en medium. Fue probado en externo SSD e interno EXT1. Recomiendo usar EXT1. | Créditos: PSXJowie",
       "sizeBytes": 87080461926,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.039, PSXJowie)",
           "url": "https://vikingfile.com/f/Dlm2V8Y8Sz#"
         }
       ]
@@ -2591,13 +2753,14 @@
       "titleId": "PPSA28997",
       "title": "God of War: Sons of Sparta",
       "version": "v01.008.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0618/213fb06ade46c1d0d6d3ba2c54c4020b451512e0c7a0e3b5.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @yared_cf",
       "sizeBytes": 8589934592,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "GoFile",
+          "name": "ZSTD - GoFile (v01.008.001, @yared_cf)",
           "url": "https://gofile.io/d/moHevfwy"
         }
       ]
@@ -2606,13 +2769,14 @@
       "titleId": "PPSA01467",
       "title": "Marvel's Spider-Man: Remastered",
       "version": "v01.008.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/AcjaXqwZzggGiKLFdEfHMp0H.png",
       "description": "[ZSTD] FW: 1.00+ | Créditos: @yared_cf",
       "sizeBytes": 71511205478,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.008.001, @yared_cf)",
           "url": "https://vikingfile.com/f/Ms9VvjacNM"
         }
       ]
@@ -2621,13 +2785,14 @@
       "titleId": "PPSA03016",
       "title": "Marvel's Spider-Man 2",
       "version": "v01.004.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
       "description": "[ZSTD] FW: 4.00+ | Créditos: @yared_cf",
       "sizeBytes": 114224655237,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004.003, @yared_cf)",
           "url": "https://vikingfile.com/f/k1OqDK1mom"
         }
       ]
@@ -2636,13 +2801,14 @@
       "titleId": "PPSA08329",
       "title": "God of War Ragnarök",
       "version": "v06.006.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2016/1e48e3b7d11fc2da3de62ad8a2a2d3c2882e1bb4ce6caadb.jpg",
       "description": "[ZSTD] FW: 4.00+ | Créditos: Gabriel Marin",
       "sizeBytes": 116382876303,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v06.006.000, Gabriel Marin)",
           "url": "https://vikingfile.com/f/QSi653U6XF#PPSA08329"
         }
       ]
@@ -2651,13 +2817,14 @@
       "titleId": "PPSA26786",
       "title": "Indiana Jones and the Great Circle",
       "version": "v01.001.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1520/823fb7b3a6a2efb0cc848af4f4980f2bd71c68c16da85d47.jpg",
       "description": "[ZSTD] FW: 4.00+ | Créditos: Rumpell",
       "sizeBytes": 164164387471,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.001.005, Rumpell)",
           "url": "https://vikingfile.com/f/bAa5SOsICA#[Indiana%20Jones%20and%20The%20Great%20Circle]%20-%20[PPSA26786].rar"
         }
       ]
@@ -2666,13 +2833,14 @@
       "titleId": "PPSA01494",
       "title": "Borderlands 4",
       "version": "v01.003.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2900/529bf68c85665e9306b0b3a94c06edde4c0ce39a4007cfff.jpg",
       "description": "[ZSTD] FW: 10.xx+ | 26 links. Descargar todos los archivos y meterlos en una sola carpeta | Créditos: Eber Collí Canul",
       "sizeBytes": 45741401702,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "welinkly.com",
+          "name": "ZSTD - welinkly.com (v01.003.001, Eber Collí Canul)",
           "url": "https://welinkly.com/yaredcf/borderlands4"
         }
       ]
@@ -2681,13 +2849,14 @@
       "titleId": "PPSA07370",
       "title": "MADiSON",
       "version": "v01.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/0516/Jo2Ml8Zp2063EwPKoJ54fTYt.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @G_O_J_19",
       "sizeBytes": 4048006676,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000, @G_O_J_19)",
           "url": "https://vikingfile.com/f/7aTpsCY7JC#[MADiSON]"
         }
       ]
@@ -2696,13 +2865,14 @@
       "titleId": "PPSA18189",
       "title": "Pac-Man World 2 Re-Pac",
       "version": "v01.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/2217/2f1535a6c4f783a08b9848e0e5ff8df501cbb46a32103ec7.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Sebastian",
       "sizeBytes": 5293547192,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004, Sebastian)",
           "url": "https://vikingfile.com/f/s8Tpv61fPr"
         }
       ]
@@ -2711,13 +2881,14 @@
       "titleId": "PPSA34015",
       "title": "EA SPORTS FC 27",
       "version": "v1.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2322/1afbfc7ac6475a94d0e6aa302302b7e4fdefbf0a28ee1fa6.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @RafaelJFonseca",
       "sizeBytes": 91128468603,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.004, @RafaelJFonseca)",
           "url": "https://vikingfile.com/f/pZ2hVK7gzU"
         }
       ]
@@ -2726,13 +2897,14 @@
       "titleId": "PPSA21783",
       "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
       "version": "v1.40",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0808/5ca25b1294a95b0a88fb2357d7cc5d362e80bdf47da177b4.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @RafaelJFonseca",
       "sizeBytes": 7301444403,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.40, @RafaelJFonseca)",
           "url": "https://vikingfile.com/f/dBa1Myzt2B#FINAL"
         }
       ]
@@ -2741,13 +2913,14 @@
       "titleId": "PPSA35399",
       "title": "Castlevania: Belmont's Curse",
       "version": "v01.00",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2108/98ee5fe75d227f36fe22574f2fab9404d4b69e4318378f39.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @RafaelJFonseca",
       "sizeBytes": 3919157658,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.00, @RafaelJFonseca)",
           "url": "https://vikingfile.com/f/1ATYYaXvRU#Castlevania"
         }
       ]
@@ -2756,13 +2929,14 @@
       "titleId": "PPSA24096",
       "title": "Cronos: The New Dawn",
       "version": "v01.010",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1511/b60b574c32546f9b5d263b1b38a541abe35e250797f18bde.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @RafaelJFonseca",
       "sizeBytes": 21936545464,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.010, @RafaelJFonseca)",
           "url": "https://vikingfile.com/f/NyLfVpHcqO#Cronos"
         }
       ]
@@ -2771,13 +2945,14 @@
       "titleId": "PPSA11386",
       "title": "007 First Light",
       "version": "v1.018",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/debbad276447e7d6accd27a3445c8dd9d8635ed78ca6d4bd.jpg",
       "description": "[ZSTD] FW: 12.xx+ | Créditos: @RafaelJFonseca",
       "sizeBytes": 53934051820,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.018, @RafaelJFonseca)",
           "url": "https://vikingfile.com/f/7exAyPg3rN#[007"
         }
       ]
@@ -2786,13 +2961,14 @@
       "titleId": "PPSA21159",
       "title": "Silent Hill f",
       "version": "v01.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/0704/ac8ee550a288cb7d095374a35c14ff0fdbf185b56ce7478a.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @G_O_J_19",
       "sizeBytes": 38332583117,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.001, @G_O_J_19)",
           "url": "https://vikingfile.com/f/siFH78WHoN#[SILENT"
         }
       ]
@@ -2801,13 +2977,14 @@
       "titleId": "PPSA03671",
       "title": "Marvel's Wolverine",
       "version": "01.001.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0721/ab0526f97f49e5e810c13b4f7367970f95346b2440baf18b.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Gabriel Marin",
       "sizeBytes": 107674830111,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.001.005, Gabriel Marin)",
           "url": "https://vikingfile.com/f/dLeYxL5iD5"
         }
       ]
@@ -2816,37 +2993,38 @@
       "titleId": "PPSA23566",
       "title": "EA Sports UFC 6",
       "version": "v1.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2216/7cc2882c6efb6815884ef18f06e113a7871a513ccda89b32.png",
       "description": "[ZSTD] FW: 12.xx+ | Descargar las 7 partes y descomprimir | Créditos: Senku",
       "sizeBytes": 74217034875,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v1.005, Senku)",
           "url": "https://vikingfile.com/f/4AWSpm4w12"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v1.005, Senku)",
           "url": "https://vikingfile.com/f/3Nnj6cmzPa"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 3, v1.005, Senku)",
           "url": "https://vikingfile.com/f/9nckmH6C0X"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 4, v1.005, Senku)",
           "url": "https://vikingfile.com/f/Z3HitoMfcT"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 5, v1.005, Senku)",
           "url": "https://vikingfile.com/f/mFEhwq0Zkj"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 6, v1.005, Senku)",
           "url": "https://vikingfile.com/f/4blieJ0cqV"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 7, v1.005, Senku)",
           "url": "https://vikingfile.com/f/Wg1lpBTUVB"
         }
       ]
@@ -2855,13 +3033,14 @@
       "titleId": "PPSA02530",
       "title": "Pragmata",
       "version": "v01.300.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/b7ec5836e23affe26c8ad00124a1eddddab5e1bad456c03e.jpg",
       "description": "[ZSTD] FW: 12.xx+ | Créditos: @G_O_J_19",
       "sizeBytes": 35390530519,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.300.000, @G_O_J_19)",
           "url": "https://vikingfile.com/f/JfKVrhbMNs#[PRAGMATA]"
         }
       ]
@@ -2870,13 +3049,14 @@
       "titleId": "PPSA28155",
       "title": "The Rogue Prince of Persia",
       "version": "v01.006.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1020/3d68b98074a5b926bdce945e386dd754bc3088198fb7892c.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @DaxCyc",
       "sizeBytes": 826739261,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.006.000, @DaxCyc)",
           "url": "https://vikingfile.com/f/dcKIhXHfr1"
         }
       ]
@@ -2885,13 +3065,14 @@
       "titleId": "PPSA36082",
       "title": "Hades II",
       "version": "v01.006.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/2506/4eaaffc1d4e5a8851ae3f1d21e2e108a50450cfae9d1c948.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @DaxCyc",
       "sizeBytes": 8428873318,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.006.000, @DaxCyc)",
           "url": "https://vikingfile.com/f/TK494bpKBv"
         }
       ]
@@ -2900,13 +3081,14 @@
       "titleId": "PPSA23372",
       "title": "REANIMAL",
       "version": "v01.000.012",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2010/3d02d3ec10d248f4dc6c1cc5bd9327008d1a4071270bda62.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Oslo",
       "sizeBytes": 13529146982,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.012, Oslo)",
           "url": "https://vikingfile.com/f/iEqKyBZg6U"
         }
       ]
@@ -2915,13 +3097,14 @@
       "titleId": "PPSA03396",
       "title": "The Last of Us™ Part I",
       "version": "v02.000.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/aZKLRcjaZ8HL03ODxYMZDfaH.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Gabriel Marin",
       "sizeBytes": 81722490225,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.000.000, Gabriel Marin)",
           "url": "https://vikingfile.com/f/XgJmTFWeiR"
         }
       ]
@@ -2930,13 +3113,14 @@
       "titleId": "PPSA07230",
       "title": "Assassin's Creed Mirage",
       "version": "v01.012.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1718/NFf86jgU4AeVYgJBEoEKBpxW.jpg",
       "description": "[ZSTD] FW: 9.xx+ | Créditos: @modehone",
       "sizeBytes": 65390877082,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.012.000, @modehone)",
           "url": "https://vikingfile.com/f/CjhsT3EEwI"
         }
       ]
@@ -2945,13 +3129,14 @@
       "titleId": "PPSA34884",
       "title": "Ratatan",
       "version": "v01.000.006",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2704/cfa1b4a184b24b3ba057e5c3fe2663a56efcd33e8522c056.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: AxlFuy",
       "sizeBytes": 1900523028,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.006, AxlFuy)",
           "url": "https://vikingfile.com/f/VeDCiL9iAK"
         }
       ]
@@ -2960,13 +3145,14 @@
       "titleId": "PPSA02019",
       "title": "Tennis World Tour 2",
       "version": "v01.000.007",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202007/1709/vFtJG3B7TZFSkpktD2huly8B.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Pablo Contreras T",
       "sizeBytes": 15064597791,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.007, Pablo Contreras T)",
           "url": "https://vikingfile.com/f/wDvJA4kHQ5#ZSTD-[Tennis"
         }
       ]
@@ -2975,17 +3161,18 @@
       "titleId": "PPSA10662",
       "title": "The Last of Us™ Part II Remastered",
       "version": "v01.002.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
       "description": "[ZSTD] FW: 4.xx+ | Viking es el servidor principal, GoFile es el servidor de repaldo | Créditos: Javier Herrera",
       "sizeBytes": 100072737997,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.002.000, Javier Herrera)",
           "url": "https://vikingfile.com/f/lffMCjoyp9"
         },
         {
-          "name": "GoFile",
+          "name": "ZSTD - GoFile (Enlace 2, v01.002.000, Javier Herrera)",
           "url": "https://gofile.io/d/DctoR96v"
         }
       ]
@@ -2994,13 +3181,14 @@
       "titleId": "PPSA01411",
       "title": "Marvel's Spider-Man Miles Morales",
       "version": "v01.015.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202008/1020/PRfYtTZQsuj3ALrBXGL8MjAH.jpg",
       "description": "[ZSTD] FW: 5.xx+ | Créditos: Gabriel Marin",
       "sizeBytes": 55716463247,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.015.001, Gabriel Marin)",
           "url": "https://vikingfile.com/f/iXaAzHFGdV"
         }
       ]
@@ -3009,13 +3197,14 @@
       "titleId": "PPSA28000",
       "title": "The Blood of Dawnwalker",
       "version": "v01.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1814/ddbb64a482de46164e8749051b74419cbd25da80dc2b3cc4.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: AxlFuy",
       "sizeBytes": 49639084524,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.005, AxlFuy)",
           "url": "https://vikingfile.com/f/crOQ7bGAAW"
         }
       ]
@@ -3024,13 +3213,14 @@
       "titleId": "PPSA36136",
       "title": "The Legend of Heroes Trails from Zero",
       "version": "v01.005.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1119/mf0k9jlnC3mMwggEjz3sfkGp.jpg",
       "description": "[ZSTD] FW: 12.xx+ | Créditos: PSXJowie",
       "sizeBytes": 4230542787,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.005.005, PSXJowie)",
           "url": "https://vikingfile.com/f/A0HJ0cqmEd#[The"
         }
       ]
@@ -3039,13 +3229,14 @@
       "titleId": "PPSA36140",
       "title": "The Legend of Heroes Trails to Azure",
       "version": "v01.002.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/0401/nz0LF6wasKsf9T7pGqIjlrAS.jpg",
       "description": "[ZSTD] FW: 12.xx+ | Créditos: PSXJowie",
       "sizeBytes": 7129645711,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002.005, PSXJowie)",
           "url": "https://vikingfile.com/f/4YkYKxPiIA#[The"
         }
       ]
@@ -3054,13 +3245,14 @@
       "titleId": "PPSA02801",
       "title": "New Joe & Mac: Caveman Ninja",
       "version": "v01.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0416/bqnlWFLdA3U5UVf5jc54S7XG.jpg",
       "description": "[ZSTD] FW: 5.xx+ | Créditos: @Bixin79",
       "sizeBytes": 737725645,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.003, @Bixin79)",
           "url": "https://vikingfile.com/f/TIiKgd0HRd"
         }
       ]
@@ -3069,17 +3261,18 @@
       "titleId": "PPSA21567",
       "title": "ASTRO BOT",
       "version": "01.018.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png",
       "description": "[ZSTD] FW: 4.xx+ | Descargar juego y DLC | Créditos: @rbustosm",
       "sizeBytes": 42498701394,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v01.018.000, @rbustosm)",
           "url": "https://vikingfile.com/f/fo3PsXqAlv"
         },
         {
-          "name": "rootz.so",
+          "name": "ZSTD - rootz.so (Enlace 2, v01.018.000, @rbustosm)",
           "url": "https://rootz.so/d/IvOYC"
         }
       ]
@@ -3088,13 +3281,14 @@
       "titleId": "PPSA20800",
       "title": "Metaphor: ReFantazio",
       "version": "v01.013",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2406/e148dc7fa4658360199188e1ed14f9d79d3adeec84c82162.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Poncho",
       "sizeBytes": 45601815265,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.013, Poncho)",
           "url": "https://vikingfile.com/f/749Ebyrtlr"
         }
       ]
@@ -3103,13 +3297,14 @@
       "titleId": "PPSA29802",
       "title": "Plants vs. Zombies Replanted",
       "version": "v01.510",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1618/202926aa5a93edd5eb3ebe7ab137babfeee79ec7e3336a17.png",
       "description": "[ZSTD] | Créditos: @DaxCyc",
       "sizeBytes": 1535450808,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.510, @DaxCyc)",
           "url": "https://vikingfile.com/f/MRrIsTn9SN"
         }
       ]
@@ -3118,13 +3313,14 @@
       "titleId": "PPSA35399-2",
       "title": "Castlevania Belmont's Curse",
       "version": "v01.00",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2108/98ee5fe75d227f36fe22574f2fab9404d4b69e4318378f39.png",
       "description": "[ZSTD] FW: 11.xx+ | Créditos: Vladimir Morfa",
       "sizeBytes": 3919157658,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.00, Vladimir Morfa)",
           "url": "https://vikingfile.com/f/0rjuYv0M39#[Castlevania"
         }
       ]
@@ -3133,13 +3329,14 @@
       "titleId": "PPSA31162",
       "title": "Super Meat Boy 3D",
       "version": "v02.000.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0614/7d3aea7efe4c74dd6b5660893fbd8f47ddebc96809cc9630.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @DaxCyc",
       "sizeBytes": 2727304233,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.000.001, @DaxCyc)",
           "url": "https://vikingfile.com/f/fyjjyFV8Db"
         }
       ]
@@ -3148,13 +3345,14 @@
       "titleId": "PPSA09518",
       "title": "Wuchang: Fallen Feathers",
       "version": "v01.013",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0311/9ae422106574a80dc231d257d458c2a967fe7f0bac58c9e7.png",
       "description": "[ZSTD] FW: 10.xx+ | Créditos: @MS14GAMEZ",
       "sizeBytes": 17018807910,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.013, @MS14GAMEZ)",
           "url": "https://vikingfile.com/f/AhVkOuuEF5#[WUCHANG"
         }
       ]
@@ -3163,13 +3361,14 @@
       "titleId": "PPSA25427",
       "title": "Demon Slayer: The Hinokami Chronicles",
       "version": "v02.000.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1707/0e5cfd44d28684cc12f2abc131f309a93a2165fd9f76e403.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @Khabhu",
       "sizeBytes": 23429046600,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.000.001, @Khabhu)",
           "url": "https://vikingfile.com/f/ft0aidh0rj#[Demon"
         }
       ]
@@ -3178,13 +3377,14 @@
       "titleId": "PPSA07411",
       "title": "Resident Evil 4",
       "version": "v01.590",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2509/85p2Dwh5iDhUzRKe40QeNYh3.png",
       "description": "[ZSTD] FW: 7.xx+ | Créditos: Javier Herrera",
       "sizeBytes": 86361054904,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.590, Javier Herrera)",
           "url": "https://vikingfile.com/f/RMn54Nerfw"
         }
       ]
@@ -3193,13 +3393,14 @@
       "titleId": "PPSA28038",
       "title": "Halo: Campaign Evolved ",
       "version": "v17.661",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1321/c524e8b2ef71631a6d084eb9dcc7fcf36518693d47a87931.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Javier Herrera",
       "sizeBytes": 69116761211,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v17.661, Javier Herrera)",
           "url": "https://vikingfile.com/f/77hTL6paPx"
         }
       ]
@@ -3208,13 +3409,14 @@
       "titleId": "PPSA02594",
       "title": "The Dark Pictures Anthology: House of Ashes",
       "version": "v01.007",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/0713/R4K1zB3n0v3rNl4oZlslkJV2.jpg",
       "description": "[ZSTD] FW: 3.xx+ | Créditos: @iAmaya2002",
       "sizeBytes": 29656749179,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.007, @iAmaya2002)",
           "url": "https://vikingfile.com/f/Q8IrRcIR7F#[The"
         }
       ]
@@ -3223,13 +3425,14 @@
       "titleId": "PPSA30803",
       "title": "Resident Evil Requiem",
       "version": "v01.200",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1205/e0364b3089bbbad7e0a04f87cab6c273172515a134efdf88.png",
       "description": "[ZSTD] FW: 4.xx+ | Formato .zstd Usar shadow_mount_plus_zstd de ModGames44 | Créditos: Kaz Marin",
       "sizeBytes": 83805549363,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.200, Kaz Marin)",
           "url": "https://vikingfile.com/f/WlPZjn2vv1"
         }
       ]
@@ -3238,13 +3441,14 @@
       "titleId": "PPSA04288",
       "title": "Resident Evil 2",
       "version": "v01.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
       "description": "[ZSTD] FW: 3.xx+ | Formato .zstd Usar shadow_mount_plus_zstd de ModGames44 | Créditos: Kaz Marin",
       "sizeBytes": 24760486461,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.003, Kaz Marin)",
           "url": "https://vikingfile.com/f/wQ0zBZjInu"
         }
       ]
@@ -3253,13 +3457,14 @@
       "titleId": "PPSA03952",
       "title": "Resident Evil 3",
       "version": "v1.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
       "description": "[ZSTD] FW: 3.xx+ | Formato .zstd Usar shadow_mount_plus_zstd de ModGames44 | Créditos: Kaz Marin",
       "sizeBytes": 23182085980,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.004, Kaz Marin)",
           "url": "https://vikingfile.com/f/trRpFKn1VR"
         }
       ]
@@ -3268,13 +3473,14 @@
       "titleId": "PPSA01556",
       "title": "Resident Evil Village",
       "version": "v01.210",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/FkzwjnJknkrFlozkTdeQBMub.png",
       "description": "[ZSTD] FW: 4.xx+ | Formato .zstd Usar shadow_mount_plus_zstd de ModGames44 | Créditos: Kaz Marin",
       "sizeBytes": 44721346970,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.210, Kaz Marin)",
           "url": "https://vikingfile.com/f/5j5Ds4wtE2"
         }
       ]
@@ -3283,13 +3489,14 @@
       "titleId": "PPSA01649",
       "title": "Call Of Duty Modern Warefare III",
       "version": "v01.055",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2815/29a54cb76a7aec11b30ba337399ac966beebf5bfccbaebc5.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Mauricio",
       "sizeBytes": 161361921311,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.055, Mauricio)",
           "url": "https://vikingfile.com/f/2ZVlZkI4BQ#[Call"
         }
       ]
@@ -3298,13 +3505,14 @@
       "titleId": "PPSA31544",
       "title": "FINAL FANTASY RESONANCE",
       "version": "v1.000.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2403/3a5b644daaf4b0885cacc7a56fc91765ee7635dc55c8962e.png",
       "description": "[ZSTD] FW: 11.xx+ | Créditos: Vladimir Morfa",
       "sizeBytes": 13110387671,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.000.001, Vladimir Morfa)",
           "url": "https://vikingfile.com/f/8gimYYJrux#[FINAL"
         }
       ]
@@ -3313,13 +3521,14 @@
       "titleId": "PPSA04288-2",
       "title": "RESIDENT EVIL 2",
       "version": "v01.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
       "description": "[ZSTD] FW: 3.xx+ | Créditos: PSXJowie",
       "sizeBytes": 23611582710,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.003, PSXJowie)",
           "url": "https://vikingfile.com/f/MAXjCYrhxf#[RESIDENT"
         }
       ]
@@ -3328,13 +3537,14 @@
       "titleId": "PPSA03952-2",
       "title": "RESIDENT EVIL 3",
       "version": "v01.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
       "description": "[ZSTD] FW: 3.xx+ | Créditos: PSXJowie",
       "sizeBytes": 22022444810,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.004, PSXJowie)",
           "url": "https://vikingfile.com/f/0WnymBPN2I#[RESIDENT"
         }
       ]
@@ -3343,17 +3553,18 @@
       "titleId": "PPSA15210",
       "title": "DRAGON BALL: Sparking! ZERO",
       "version": "v3.000.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2306/4cd58335849eb1b3a2f1da02b6cbb21bfc11f973aefd5cc5.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Descargar juego y DLC | Créditos: reckmoon",
       "sizeBytes": 30494267802,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 1, v3.000.005, reckmoon)",
           "url": "https://vikingfile.com/f/XNVvHPwdop"
         },
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (Enlace 2, v3.000.005, reckmoon)",
           "url": "https://vikingfile.com/f/xeizgS5XBt"
         }
       ]
@@ -3362,13 +3573,14 @@
       "titleId": "PPSA33286",
       "title": "Silent Hill: Townfall",
       "version": "v2.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1407/879aa64e43d91a8931fd278671494ec993f0c5f93f50f2ad.jpg",
       "description": "[ZSTD] FW: 5.xx+ | Créditos: Waton Pablo",
       "sizeBytes": 60870424003,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v2.003, Waton Pablo)",
           "url": "https://vikingfile.com/f/hY1FWIZ6oX"
         }
       ]
@@ -3377,13 +3589,14 @@
       "titleId": "PPSA23226",
       "title": "Black Myth: Wukong",
       "version": "v1.000.021",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2117/59be402814be4dbf2ba860689f76895fc81510e615c925bd.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: @orochiblood666",
       "sizeBytes": 109704202158,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.000.021, @orochiblood666)",
           "url": "https://vikingfile.com/f/JpPE3zQ8as"
         }
       ]
@@ -3392,13 +3605,14 @@
       "titleId": "PPSA01474",
       "title": "Ratchet & Clank: Rift Apart",
       "version": "v1.005.003",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2921/CrGbGyUFNdkZKbg9DM2qPTE1.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: StarYeen",
       "sizeBytes": 45000519844,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.005.003, StarYeen)",
           "url": "https://vikingfile.com/f/tWhQzM3hnz"
         }
       ]
@@ -3407,13 +3621,14 @@
       "titleId": "PPSA26578",
       "title": "MOUSE P.I. For Hire",
       "version": "v1.000",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0206/beac66e3cf1ad2fe9f597e930c1ced4a208e6934bae075a0.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Gil",
       "sizeBytes": 9470402888,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.000, Gil)",
           "url": "https://vikingfile.com/f/fGzkzd1ypm"
         }
       ]
@@ -3422,13 +3637,14 @@
       "titleId": "PPSA05510",
       "title": "Minecraft Legends",
       "version": "v01.013",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/1516/vKJUC8jvShq5YUHt83QDSwis.jpg",
       "description": "[ZSTD] FW: 5.xx+ | Créditos: @Jaime7au",
       "sizeBytes": 7194070221,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.013, @Jaime7au)",
           "url": "https://vikingfile.com/f/5vjTWCJGWX"
         }
       ]
@@ -3437,13 +3653,14 @@
       "titleId": "PPSA02633",
       "title": "Street Fighter 6",
       "version": "v1.028",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1407/XFU0aPBvtm3W2od1ZvhByAOv.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Waton Pablo",
       "sizeBytes": 109263968010,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.028, Waton Pablo)",
           "url": "https://vikingfile.com/f/gMsb1o1Nt2"
         }
       ]
@@ -3452,13 +3669,14 @@
       "titleId": "PPSA13524",
       "title": "Morbid: The Lords of Ire",
       "version": "v01.400.100",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1411/a15103ae81cf5327365c2965283ebf2ccf4bb5d56736dd54.jpg",
       "description": "[ZSTD] FW: 8.xx+ | Créditos: Feby",
       "sizeBytes": 11220602061,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.400.100, Feby)",
           "url": "https://vikingfile.com/f/xRPZhqtKD5"
         }
       ]
@@ -3467,13 +3685,14 @@
       "titleId": "PPSA26873",
       "title": "Monster Hunter Stories 3: Twisted Reflection",
       "version": "v01.002",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1005/a09a71be0ef59273817c8f816a71cbdd1a417e169ec87719.png",
       "description": "[ZSTD] FW: 11.xx+ | Créditos: @Jalvarez132",
       "sizeBytes": 37570226422,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.002, @Jalvarez132)",
           "url": "https://vikingfile.com/f/eybAIcfGZf"
         }
       ]
@@ -3482,13 +3701,14 @@
       "titleId": "PPSA01603",
       "title": "Hogwarts Legacy",
       "version": "v01.013",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/Ah7Ar9MU0r1BBlzAUflmhyQP.png",
       "description": "[ZSTD] FW: 10.xx+ | Créditos: Waton Pablo",
       "sizeBytes": 122632053719,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.013, Waton Pablo)",
           "url": "https://vikingfile.com/f/UJjvXVa9Bf"
         }
       ]
@@ -3497,13 +3717,14 @@
       "titleId": "PPSA33802",
       "title": "My Little Puppy",
       "version": "v02.010",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/3012/b8b5f621e3d4bb64b744805cbe2e7fcf8135f1d2e70a642b.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Waton Pablo",
       "sizeBytes": 7451768259,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v02.010, Waton Pablo)",
           "url": "https://vikingfile.com/f/yek4kb7jp1"
         }
       ]
@@ -3512,13 +3733,14 @@
       "titleId": "PPSA25642",
       "title": "Clive Barker's Hellraiser: Revival",
       "version": "v01.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1809/519956b48e154b9614439f012e7a7bb05130ddbdabf600e7.png",
       "description": "[ZSTD] FW: 12.xx+ | Créditos: Waton Pablo",
       "sizeBytes": 54750095606,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.005, Waton Pablo)",
           "url": "https://vikingfile.com/f/e29Ci5uqeF"
         }
       ]
@@ -3527,13 +3749,14 @@
       "titleId": "PPSA17905",
       "title": "Horizon Forbidden West",
       "version": "v01.030",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2915/f2jH2HOP0yYYQtDPd8LjqErv.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Kaz Marín",
       "sizeBytes": 129278515610,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.030, Kaz Marín)",
           "url": "https://vikingfile.com/f/zlA0iUZ3mq"
         }
       ]
@@ -3542,13 +3765,14 @@
       "titleId": "PPSA04404",
       "title": "Resident Evil 7: Biohazardt",
       "version": "v01.000.004",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Kaz Marín",
       "sizeBytes": 33167884943,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.004, Kaz Marín)",
           "url": "https://vikingfile.com/f/hBpAg5C3uq#"
         }
       ]
@@ -3557,13 +3781,14 @@
       "titleId": "PPSA32309",
       "title": "The Adventures of Elliot: The Millennium Tales",
       "version": "v01.100",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1912/b5a499582e76829925ef74ec1b9b11b7068c93267dfb429b.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Gil",
       "sizeBytes": 16116864778,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.100, Gil)",
           "url": "https://vikingfile.com/f/Xis5gBSd78"
         }
       ]
@@ -3572,13 +3797,14 @@
       "titleId": "PPSA16833",
       "title": "Lego Batman: Legacy of the Dark Knight",
       "version": "v01.010",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1316/63c063c243da18279bee5c1bd3e9deabb0a0b535e5af650d.png",
       "description": "[ZSTD] FW: 12.xx+ | Créditos: Oslo",
       "sizeBytes": 35927401431,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.010, Oslo)",
           "url": "https://vikingfile.com/f/KaOeAPtkzY#[LEGO"
         }
       ]
@@ -3587,13 +3813,14 @@
       "titleId": "PPSA21837",
       "title": "LOLLIPOP CHAINSAW RePOP",
       "version": "v01.017.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0911/b3eb15d615ea151dd5c39998bf1b67dc4c447f129dbed615.jpg",
       "description": "[ZSTD] FW: 8.xx+ | Créditos: @Jalvarez132",
       "sizeBytes": 13625783747,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.017.001, @Jalvarez132)",
           "url": "https://vikingfile.com/f/yY1lMsCCvk#"
         }
       ]
@@ -3602,13 +3829,14 @@
       "titleId": "PPSA22728",
       "title": "Captain Tsubasa 2: World Fighters",
       "version": "v01.000.005",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2117/90ead9cca16c395734af285d8859d1eb5f7a653f08907eca.png",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Anonimo XD",
       "sizeBytes": 16213501542,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v01.000.005, Anonimo XD)",
           "url": "https://vikingfile.com/f/dfjexmJUI5"
         }
       ]
@@ -3617,13 +3845,14 @@
       "titleId": "PPSA13197",
       "title": "Stellar Blade Complete Edition",
       "version": "v1.014.001",
+      "format": "ZSTD",
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2211/a66e399e454256181c758f156c1bdeeb7dae40e21fb92504.jpg",
       "description": "[ZSTD] FW: 4.xx+ | Créditos: Alejandro",
       "sizeBytes": 40157944218,
       "category": "game",
       "downloadLinks": [
         {
-          "name": "VikingFile",
+          "name": "ZSTD - VikingFile (v1.014.001, Alejandro)",
           "url": "https://vikingfile.com/f/BNgeKDXD1Q"
         }
       ]
