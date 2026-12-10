@@ -1,156 +1,51 @@
 {
-  "name": "PRUEBA K - Componentes integrados e independientes",
+  "name": "Pegasus - Prueba L: orden de etiquetas",
   "packages": [
     {
-      "titleId": "PPSA99171",
-      "title": "PRUEBA K - Componentes integrados e independientes",
-      "version": "1.00",
+      "titleId": "PPSA99181",
+      "title": "PRUEBA L1 - Numero primero",
+      "version": "v01.007",
       "format": "PKG",
-      "category": "game",
       "posterUrl": "",
-      "description": "[PKG] | FW: 4.xx+ | Notas: Catalog size = tamaño del juego base (80 GiB). Componentes del mismo aporte: juego base v1.00 (80 GiB); DLC (5 GiB, requiere v2.00); Update v2.00 (12 GiB); Backport v2.00 (1 GiB). Total si se descargan los cuatro archivos: 98 GiB. No son espejos ni enlaces alternativos del mismo archivo. | Créditos: Colaborador A | PRUEBA FICTICIA: no descargar.",
+      "description": "[PKG] | FW: 4.xx+ | Enlace 1: juego base; enlace 2: DLC; enlace 3: backport. Prueba ficticia, no descargar. | Créditos: Colaborador A",
       "sizeBytes": 85899345920,
+      "category": "game",
       "downloadLinks": [
         {
-          "name": "PKG - example.com (Juego base, v1.00, Colaborador A, 80 GiB)",
-          "url": "https://example.com/?pegasus-test=k-a-base",
-          "contentType": "Juego base",
-          "version": "1.00",
-          "sizeBytes": 85899345920,
-          "credits": "Colaborador A",
-          "compatibility": "Base v1.00"
+          "name": "PKG - Enlace 1 (Juego base, v01.007, Colaborador A, example.com)",
+          "url": "https://example.com/?pegasus-test=99181-1"
         },
         {
-          "name": "PKG - example.org (DLC, v2.00, Colaborador A, 5 GiB)",
-          "url": "https://example.org/?pegasus-test=k-a-dlc",
-          "contentType": "DLC",
-          "version": "2.00",
-          "sizeBytes": 5368709120,
-          "credits": "Colaborador A",
-          "compatibility": "Requiere v2.00 de este aporte"
+          "name": "PKG - Enlace 2 (DLC, v01.007, Colaborador A, example.com)",
+          "url": "https://example.com/?pegasus-test=99181-2"
         },
         {
-          "name": "PKG - example.com (Update, v2.00, Colaborador A, 12 GiB)",
-          "url": "https://example.com/?pegasus-test=k-a-update",
-          "contentType": "Update",
-          "version": "2.00",
-          "sizeBytes": 12884901888,
-          "credits": "Colaborador A",
-          "compatibility": "Actualiza la base v1.00 a v2.00"
+          "name": "PKG - Enlace 3 (Backport, v01.007, Colaborador A, example.com)",
+          "url": "https://example.com/?pegasus-test=99181-3"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99182",
+      "title": "PRUEBA L2 - Control servidor primero",
+      "version": "v01.007",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | FW: 4.xx+ | Enlace 1: juego base; enlace 2: DLC; enlace 3: backport. Prueba ficticia, no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 85899345920,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com (Enlace 1, Juego base, v01.007, Colaborador A)",
+          "url": "https://example.com/?pegasus-test=99182-1"
         },
         {
-          "name": "PKG - example.org (Backport, v2.00, Colaborador A, 1 GiB)",
-          "url": "https://example.org/?pegasus-test=k-a-backport",
-          "contentType": "Backport",
-          "version": "2.00",
-          "sizeBytes": 1073741824,
-          "credits": "Colaborador A",
-          "compatibility": "Para v2.00 de este aporte"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99171",
-      "title": "PRUEBA K - Componentes integrados e independientes",
-      "version": "1.00",
-      "format": "ZSTD",
-      "category": "game",
-      "posterUrl": "",
-      "description": "[ZSTD] | FW: 4.xx+ | Notas: Juego base independiente. No se ha comprobado compatibilidad con extras de otros aportes. | Créditos: Colaborador B | PRUEBA FICTICIA: no descargar.",
-      "sizeBytes": 51539607552,
-      "downloadLinks": [
+          "name": "PKG - example.com (Enlace 2, DLC, v01.007, Colaborador A)",
+          "url": "https://example.com/?pegasus-test=99182-2"
+        },
         {
-          "name": "ZSTD - example.com (Juego base, v1.00, Colaborador B, 48 GiB)",
-          "url": "https://example.com/?pegasus-test=k-b-base",
-          "contentType": "Juego base",
-          "version": "1.00",
-          "sizeBytes": 51539607552,
-          "credits": "Colaborador B",
-          "compatibility": "Sin compatibilidad externa confirmada"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99171",
-      "title": "PRUEBA K - Componentes integrados e independientes",
-      "version": "2.00",
-      "format": "DLC",
-      "category": "game",
-      "posterUrl": "",
-      "description": "[DLC] | FW: 6.xx+ | Notas: DLC independiente. Requiere juego compatible v2.00. No incluye juego base. | Créditos: Colaborador C | PRUEBA FICTICIA: no descargar.",
-      "sizeBytes": 8589934592,
-      "downloadLinks": [
-        {
-          "name": "DLC - example.com (DLC, v2.00, Colaborador C, 8 GiB)",
-          "url": "https://example.com/?pegasus-test=k-c-dlc",
-          "contentType": "DLC",
-          "version": "2.00",
-          "sizeBytes": 8589934592,
-          "credits": "Colaborador C",
-          "compatibility": "Requiere juego compatible v2.00"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99171",
-      "title": "PRUEBA K - Componentes integrados e independientes",
-      "version": "3.00",
-      "format": "UPDATE",
-      "category": "game",
-      "posterUrl": "",
-      "description": "[UPDATE] | FW: 7.xx+ | Notas: Update independiente v3.00. No incluye juego base. | Créditos: Colaborador D | PRUEBA FICTICIA: no descargar.",
-      "sizeBytes": 17179869184,
-      "downloadLinks": [
-        {
-          "name": "Update - example.org (Update, v3.00, Colaborador D, 16 GiB)",
-          "url": "https://example.org/?pegasus-test=k-d-update",
-          "contentType": "Update",
-          "version": "3.00",
-          "sizeBytes": 17179869184,
-          "credits": "Colaborador D",
-          "compatibility": "Requiere juego base compatible"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99171",
-      "title": "PRUEBA K - Componentes integrados e independientes",
-      "version": "2.00",
-      "format": "BACKPORT",
-      "category": "game",
-      "posterUrl": "",
-      "description": "[BACKPORT] | FW: 4.xx+ | Notas: Backport independiente para v2.00. No incluye juego base. | Créditos: Colaborador E | PRUEBA FICTICIA: no descargar.",
-      "sizeBytes": 2147483648,
-      "downloadLinks": [
-        {
-          "name": "Backport - example.com (Backport, v2.00, Colaborador E, 2 GiB)",
-          "url": "https://example.com/?pegasus-test=k-e-backport",
-          "contentType": "Backport",
-          "version": "2.00",
-          "sizeBytes": 2147483648,
-          "credits": "Colaborador E",
-          "compatibility": "Requiere v2.00 compatible"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99171",
-      "title": "PRUEBA K - Componentes integrados e independientes",
-      "version": "1.00",
-      "format": "FPKG",
-      "category": "game",
-      "posterUrl": "",
-      "description": "[FPKG] | FW: 6.xx+ | Notas: Juego base FPKG independiente. No se ha comprobado compatibilidad con los otros aportes. | Créditos: Colaborador F | PRUEBA FICTICIA: no descargar.",
-      "sizeBytes": 68719476736,
-      "downloadLinks": [
-        {
-          "name": "Fpkg - example.org (Juego base, v1.00, Colaborador F, 64 GiB)",
-          "url": "https://example.org/?pegasus-test=k-f-base",
-          "contentType": "Juego base",
-          "version": "1.00",
-          "sizeBytes": 68719476736,
-          "credits": "Colaborador F",
-          "compatibility": "Sin compatibilidad externa confirmada"
+          "name": "PKG - example.com (Enlace 3, Backport, v01.007, Colaborador A)",
+          "url": "https://example.com/?pegasus-test=99182-3"
         }
       ]
     }
