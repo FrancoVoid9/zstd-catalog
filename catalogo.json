@@ -2,6 +2,25 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA88999",
+      "title": "The Legend of Zelda Ocarina of Time Remake 60 fps",
+      "version": "3.1.0",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 13.60 | El primer link es solo el port por si ya tenías mi aporte anterior solo mete los archivos a tu carpeta y reemplazalos el segundo link es el port completo y rom listo para tu carpeta homebrew | Créditos: Francisco M Chavez",
+      "sizeBytes": 25769803776,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/2EsIEMY4zQ"
+        },
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/1Y1deHw7OY"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28068",
       "title": "Mortal Kombat Legacy Kollection",
       "version": "v01.007",
