@@ -1,294 +1,167 @@
 {
-  "name": "PS5 Catalog - PRUEBA FINAL etiquetas (no descargar)",
+  "name": "PS5 Catalog - PRUEBA F detalles de enlaces (no descargar)",
   "packages": [
     {
-      "titleId": "PPSA99111",
-      "title": "PRUEBA E1 - Un paquete etiquetas simples",
+      "titleId": "PPSA99121",
+      "title": "PRUEBA F1 - Control",
       "version": "1.00",
+      "format": "PKG",
       "posterUrl": "",
-      "description": "[MULTIFORMATO - CONTROL] | FW: 4.xx+ | Notas: Prueba ficticia E1; no descargar. | Créditos: Colaborador E1",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F1-1; no descargar. | Créditos: Colaborador A",
       "sizeBytes": 1073741824,
       "category": "game",
       "downloadLinks": [
         {
           "name": "PKG - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-1"
-        },
-        {
-          "name": "ZSTD - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-2"
-        },
-        {
-          "name": "Fpkg - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-3"
-        },
-        {
-          "name": "Dump - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-4"
-        },
-        {
-          "name": "LZ4 - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-5"
-        },
-        {
-          "name": "Ports - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-6"
-        },
-        {
-          "name": "DLC - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-7"
-        },
-        {
-          "name": "Backport - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-8"
-        },
-        {
-          "name": "Update - example.com",
-          "url": "https://example.com/?pegasus-final=e1-1-9"
+          "url": "https://example.com/?pegasus-detalle=f1-1-1"
         }
       ]
     },
     {
-      "titleId": "PPSA99112",
-      "title": "PRUEBA E2 - Un paquete con version",
+      "titleId": "PPSA99122",
+      "title": "PRUEBA F2 - Version entre parentesis",
       "version": "1.00",
-      "posterUrl": "",
-      "description": "[MULTIFORMATO - CONTROL] | FW: 4.xx+ | Notas: Prueba ficticia E2; no descargar. | Créditos: Colaborador E2",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-1"
-        },
-        {
-          "name": "ZSTD - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-2"
-        },
-        {
-          "name": "Fpkg - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-3"
-        },
-        {
-          "name": "Dump - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-4"
-        },
-        {
-          "name": "LZ4 - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-5"
-        },
-        {
-          "name": "Ports - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-6"
-        },
-        {
-          "name": "DLC - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-7"
-        },
-        {
-          "name": "Backport - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-8"
-        },
-        {
-          "name": "Update - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e2-2-9"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99113",
-      "title": "PRUEBA E3 - Aportes etiquetas simples",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[PKG] | FW: 4.xx+ | Notas: Prueba ficticia E3-1; no descargar. | Créditos: Colaborador E3-1",
-      "sizeBytes": 1073741824,
-      "category": "game",
       "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F2-1; no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 1073741824,
+      "category": "game",
       "downloadLinks": [
         {
-          "name": "PKG - example.com",
-          "url": "https://example.com/?pegasus-final=e3-3-1"
+          "name": "PKG - example.com (v1.00)",
+          "url": "https://example.com/?pegasus-detalle=f2-1-1"
         }
       ]
     },
     {
-      "titleId": "PPSA99113",
-      "title": "PRUEBA E3 - Aportes etiquetas simples",
+      "titleId": "PPSA99123",
+      "title": "PRUEBA F3 - Solo colaborador",
       "version": "1.00",
+      "format": "PKG",
       "posterUrl": "",
-      "description": "[ZSTD] | FW: 4.xx+ | Notas: Prueba ficticia E3-2; no descargar. | Créditos: Colaborador E3-2",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F3-1; no descargar. | Créditos: Colaborador A",
       "sizeBytes": 1073741824,
       "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - Colaborador A",
+          "url": "https://example.com/?pegasus-detalle=f3-1-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99124",
+      "title": "PRUEBA F4 - Dominio version colaborador",
+      "version": "1.00",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F4-1; no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 1073741824,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com (v1.00, Colaborador A)",
+          "url": "https://example.com/?pegasus-detalle=f4-1-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99125",
+      "title": "PRUEBA F5 - Separador barra vertical",
+      "version": "1.00",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F5-1; no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 1073741824,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com | v1.00 | Colaborador A",
+          "url": "https://example.com/?pegasus-detalle=f5-1-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99126",
+      "title": "PRUEBA F6 - Cuatro datos visibles",
+      "version": "1.00",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F6-1; no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 1073741824,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - PKG | v1.00 | Colaborador A | example.com",
+          "url": "https://example.com/?pegasus-detalle=f6-1-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99127",
+      "title": "PRUEBA F7 - Colaborador y version antes del dominio",
+      "version": "1.00",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F7-1; no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 1073741824,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - Colaborador A (v1.00, example.com)",
+          "url": "https://example.com/?pegasus-detalle=f7-1-1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99128",
+      "title": "PRUEBA F8 - Aportes independientes",
+      "version": "1.00",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F8-1; no descargar. | Créditos: Colaborador A",
+      "sizeBytes": 1073741824,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com (v1.00, Colaborador A)",
+          "url": "https://example.com/?pegasus-detalle=f8-1-1"
+        },
+        {
+          "name": "PKG - example.org (v1.00, Colaborador A)",
+          "url": "https://example.org/?pegasus-detalle=f8-1-2"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99128",
+      "title": "PRUEBA F8 - Aportes independientes",
+      "version": "1.00",
       "format": "ZSTD",
-      "downloadLinks": [
-        {
-          "name": "ZSTD - example.com",
-          "url": "https://example.com/?pegasus-final=e3-4-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99113",
-      "title": "PRUEBA E3 - Aportes etiquetas simples",
-      "version": "1.00",
       "posterUrl": "",
-      "description": "[Fpkg] | FW: 4.xx+ | Notas: Prueba ficticia E3-3; no descargar. | Créditos: Colaborador E3-3",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "format": "FPKG",
-      "downloadLinks": [
-        {
-          "name": "Fpkg - example.com",
-          "url": "https://example.com/?pegasus-final=e3-5-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99114",
-      "title": "PRUEBA E4 - Aportes con version",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[PKG] | FW: 4.xx+ | Notas: Prueba ficticia E4-1; no descargar. | Créditos: Colaborador E4-1",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "format": "PKG",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e4-6-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99114",
-      "title": "PRUEBA E4 - Aportes con version",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[ZSTD] | FW: 4.xx+ | Notas: Prueba ficticia E4-2; no descargar. | Créditos: Colaborador E4-2",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "format": "ZSTD",
-      "downloadLinks": [
-        {
-          "name": "ZSTD - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e4-7-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99114",
-      "title": "PRUEBA E4 - Aportes con version",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[Fpkg] | FW: 4.xx+ | Notas: Prueba ficticia E4-3; no descargar. | Créditos: Colaborador E4-3",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "format": "FPKG",
-      "downloadLinks": [
-        {
-          "name": "Fpkg - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e4-8-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99115",
-      "title": "PRUEBA E5 - Aportes reales simulados",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[PKG] | FW: 4.xx+ | Notas: Prueba ficticia E5-1; no descargar. | Créditos: Colaborador E5-1",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "format": "PKG",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e5-1-1"
-        },
-        {
-          "name": "PKG - example.org - v1.00",
-          "url": "https://example.org/?pegasus-final=e5-1-2"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99115",
-      "title": "PRUEBA E5 - Aportes reales simulados",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[ZSTD] | FW: 4.xx+ | Notas: Prueba ficticia E5-2; no descargar. | Créditos: Colaborador E5-2",
+      "description": "[ZSTD] | Versión: 1.00 | FW: 4.xx+ | Notas: Prueba ficticia F8-2; no descargar. | Créditos: Colaborador B",
       "sizeBytes": 2147483648,
       "category": "game",
-      "format": "ZSTD",
       "downloadLinks": [
         {
-          "name": "ZSTD - example.com - v1.00",
-          "url": "https://example.com/?pegasus-final=e5-2-1"
+          "name": "ZSTD - example.com (v1.00, Colaborador B)",
+          "url": "https://example.com/?pegasus-detalle=f8-2-1"
         }
       ]
     },
     {
-      "titleId": "PPSA99115",
-      "title": "PRUEBA E5 - Aportes reales simulados",
+      "titleId": "PPSA99128",
+      "title": "PRUEBA F8 - Aportes independientes",
       "version": "2.00",
+      "format": "PKG",
       "posterUrl": "",
-      "description": "[PKG] | FW: 4.xx+ | Notas: Prueba ficticia E5-3; no descargar. | Créditos: Colaborador E5-3",
+      "description": "[PKG] | Versión: 2.00 | FW: 4.xx+ | Notas: Prueba ficticia F8-3; no descargar. | Créditos: Colaborador C",
       "sizeBytes": 3221225472,
       "category": "game",
-      "format": "PKG",
       "downloadLinks": [
         {
-          "name": "PKG - example.com - v2.00",
-          "url": "https://example.com/?pegasus-final=e5-3-1"
-        },
-        {
-          "name": "PKG - example.org - v2.00",
-          "url": "https://example.org/?pegasus-final=e5-3-2"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99116",
-      "title": "PRUEBA E6 - Aportes sin propiedad format",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[PKG] | FW: 4.xx+ | Notas: Prueba ficticia E6-1; no descargar. | Créditos: Colaborador E6-1",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com",
-          "url": "https://example.com/?pegasus-final=e6-12-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99116",
-      "title": "PRUEBA E6 - Aportes sin propiedad format",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[ZSTD] | FW: 4.xx+ | Notas: Prueba ficticia E6-2; no descargar. | Créditos: Colaborador E6-2",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "ZSTD - example.com",
-          "url": "https://example.com/?pegasus-final=e6-13-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99116",
-      "title": "PRUEBA E6 - Aportes sin propiedad format",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "[Fpkg] | FW: 4.xx+ | Notas: Prueba ficticia E6-3; no descargar. | Créditos: Colaborador E6-3",
-      "sizeBytes": 1073741824,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "Fpkg - example.com",
-          "url": "https://example.com/?pegasus-final=e6-14-1"
+          "name": "PKG - example.com (v2.00, Colaborador C)",
+          "url": "https://example.com/?pegasus-detalle=f8-3-1"
         }
       ]
     }
