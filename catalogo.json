@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA13795",
+      "title": "4545",
+      "version": "445",
+      "format": "FPKG",
+      "posterUrl": "https://image.api.playstation.com/cdn/UP0002/CUSA13795_00/NArMrNBkoQP6JFiyxllNL4F3YzEj52qQ.png",
+      "description": "[FPKG] FW: 4545 | 454 | Créditos: 4545",
+      "sizeBytes": 4880156590080,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Fpkg - VikingFile (v445, 4545)",
+          "url": "https://vikingfile.com/f/Ozy8oY6FXh"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA05904",
       "title": "Far Cry 5",
       "version": "v1.19",
