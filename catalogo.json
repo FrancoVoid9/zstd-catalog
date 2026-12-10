@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA05060",
+      "title": "Robocop Rogue City",
+      "version": "v01.006.000",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2712/6UAdMRqRpbS6J6f6VIBI2kMD.jpg",
+      "description": "[PKG] FW: 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 40802189312,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/haSmA5b5fZ"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA02873",
       "title": "Saints Row The Third Remastered",
       "version": "v01.005",
