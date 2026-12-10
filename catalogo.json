@@ -2,6 +2,30 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA03041",
+      "title": "RED DEAD REDEMPTION 2",
+      "version": "v1.29",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png",
+      "description": "[PKG] FW: 5.05 | Link 1 Juego base Link 2 Update v1.32 Link 3 DLC´s | Créditos: Jota Aravena",
+      "sizeBytes": 85899345920,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v1.29, Jota Aravena)",
+          "url": "https://vikingfile.com/f/VJg7Fe7USK"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, Update, v1.29, Jota Aravena)",
+          "url": "https://vikingfile.com/f/HeFLYZeHZ4"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 3, DLC, v1.29, Jota Aravena)",
+          "url": "https://vikingfile.com/f/sFrtsiSnAu"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA05904",
       "title": "Far Cry 5",
       "version": "v1.19",
