@@ -1,143 +1,69 @@
 {
-  "name": "PS5 Catalog - PRUEBA etiquetas e IDs (no descargar)",
+  "name": "PS5 Catalog - PRUEBA D aportes (no descargar)",
   "packages": [
     {
-      "titleId": "PPSA99101",
-      "title": "PRUEBA A - Control de etiquetas",
+      "titleId": "PPSA99104",
+      "title": "PRUEBA D - Identificacion de aportes",
       "version": "1.00",
       "posterUrl": "",
-      "description": "Registro ficticio de prueba. No descargar.",
+      "description": "[PKG] | Versión: 1.00 | Marcador: D1 | Créditos: Colaborador D1 | Prueba ficticia, no descargar.",
       "sizeBytes": 1048576,
       "category": "game",
+      "format": "PKG",
       "downloadLinks": [
         {
-          "name": "Dump - example.com",
-          "url": "https://example.com/?pegasus-label-test=a1"
-        },
-        {
-          "name": "Fpkg - example.com",
-          "url": "https://example.com/?pegasus-label-test=a2"
-        },
-        {
-          "name": "DLC - example.com",
-          "url": "https://example.com/?pegasus-label-test=a3"
+          "name": "PKG - example.com - D1 - v1.00",
+          "url": "https://example.com/?pegasus-aporte-test=d1"
         }
       ]
     },
     {
-      "titleId": "PPSA99102",
-      "title": "PRUEBA B - Clasificacion de etiquetas",
+      "titleId": "PPSA99104",
+      "title": "PRUEBA D - Identificacion de aportes",
       "version": "1.00",
       "posterUrl": "",
-      "description": "Registro ficticio de prueba. No descargar.",
+      "description": "[ZSTD] | Versión: 1.00 | Marcador: D2 | Créditos: Colaborador D2 | Prueba ficticia, no descargar.",
       "sizeBytes": 1048576,
       "category": "game",
+      "format": "ZSTD",
       "downloadLinks": [
         {
-          "name": "Dump - example.com",
-          "url": "https://example.com/?pegasus-label-test=b1"
-        },
-        {
-          "name": "Fpkg - example.com",
-          "url": "https://example.com/?pegasus-label-test=b2"
-        },
-        {
-          "name": "DLC - example.com",
-          "url": "https://example.com/?pegasus-label-test=b3"
-        },
-        {
-          "name": "PKG - example.com",
-          "url": "https://example.com/?pegasus-label-test=b4"
-        },
-        {
-          "name": "ZSTD - example.com",
-          "url": "https://example.com/?pegasus-label-test=b5"
-        },
-        {
-          "name": "LZ4 - example.com",
-          "url": "https://example.com/?pegasus-label-test=b6"
-        },
-        {
-          "name": "Ports - example.com",
-          "url": "https://example.com/?pegasus-label-test=b7"
-        },
-        {
-          "name": "Backport - example.com",
-          "url": "https://example.com/?pegasus-label-test=b8"
-        },
-        {
-          "name": "Update - example.com",
-          "url": "https://example.com/?pegasus-label-test=b9"
-        },
-        {
-          "name": "example.com",
-          "url": "https://example.com/?pegasus-label-test=b10"
+          "name": "ZSTD - example.com - D2 - v1.00",
+          "url": "https://example.com/?pegasus-aporte-test=d2"
         }
       ]
     },
     {
-      "titleId": "PPSA99103",
-      "title": "PRUEBA C - Aportes independientes",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "Registro ficticio de prueba. No descargar. | Marcador: C1 | Créditos: Colaborador C1",
-      "sizeBytes": 1048576,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "example.com - C1",
-          "url": "https://example.com/?pegasus-label-test=c1"
-        }
-      ],
-      "format": "PKG"
-    },
-    {
-      "titleId": "PPSA99103",
-      "title": "PRUEBA C - Aportes independientes",
-      "version": "1.00",
-      "posterUrl": "",
-      "description": "Registro ficticio de prueba. No descargar. | Marcador: C2 | Créditos: Colaborador C2",
-      "sizeBytes": 1048576,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "example.com - C2",
-          "url": "https://example.com/?pegasus-label-test=c2"
-        }
-      ],
-      "format": "ZSTD"
-    },
-    {
-      "titleId": "PPSA99103",
-      "title": "PRUEBA C - Aportes independientes",
+      "titleId": "PPSA99104",
+      "title": "PRUEBA D - Identificacion de aportes",
       "version": "2.00",
       "posterUrl": "",
-      "description": "Registro ficticio de prueba. No descargar. | Marcador: C3 | Créditos: Colaborador C3",
+      "description": "[PKG] | Versión: 2.00 | Marcador: D3 | Créditos: Colaborador D3 | Prueba ficticia, no descargar.",
       "sizeBytes": 1048576,
       "category": "game",
+      "format": "PKG",
       "downloadLinks": [
         {
-          "name": "example.com - C3",
-          "url": "https://example.com/?pegasus-label-test=c3"
+          "name": "PKG - example.com - D3 - v2.00",
+          "url": "https://example.com/?pegasus-aporte-test=d3"
         }
-      ],
-      "format": "PKG"
+      ]
     },
     {
-      "titleId": "PPSA99103-2",
-      "title": "PRUEBA C - Aportes independientes",
+      "titleId": "PPSA99104-2",
+      "title": "PRUEBA D - Identificacion de aportes",
       "version": "1.00",
       "posterUrl": "",
-      "description": "Registro ficticio de prueba. No descargar. | Marcador: C4 | Créditos: Colaborador C4",
+      "description": "[PKG] | Versión: 1.00 | Marcador: D4 | Créditos: Colaborador D4 | Prueba ficticia, no descargar.",
       "sizeBytes": 1048576,
       "category": "game",
+      "format": "PKG",
       "downloadLinks": [
         {
-          "name": "example.com - C4",
-          "url": "https://example.com/?pegasus-label-test=c4"
+          "name": "PKG - example.com - D4 - v1.00",
+          "url": "https://example.com/?pegasus-aporte-test=d4"
         }
-      ],
-      "format": "PKG"
+      ]
     }
   ]
 }
