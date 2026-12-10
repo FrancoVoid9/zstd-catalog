@@ -2,6 +2,21 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA28068",
+      "title": "Mortal Kombat Legacy Kollection",
+      "version": "v01.007",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0417/0fc158a8c5f68e9119c7a8e1011ca86bd18a214536c8c7df.jpg",
+      "description": "[PKG] FW: 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 12884901888,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/M22xK3hzWr"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA05060",
       "title": "Robocop Rogue City",
       "version": "v01.006.000",
