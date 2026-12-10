@@ -1,149 +1,225 @@
 {
-  "name": "PS5 Catalog - PRUEBA G metadatos por enlace (no descargar)",
+  "name": "PS5 Catalog - PRUEBA H tamaños (no descargar)",
   "packages": [
     {
-      "titleId": "PPSA99131",
-      "title": "PRUEBA G1 - Control de paquete unico",
-      "version": "0.01",
-      "posterUrl": "",
-      "description": "CONTROL G1: descripcion GENERAL del paquete. Version 0.01, 9 GiB. No corresponde a ningun aporte individual. Prueba ficticia; no descargar.",
-      "sizeBytes": 9663676416,
+      "titleId": "PPSA99141",
+      "title": "PRUEBA H1 - Sin tamaño general",
       "category": "game",
+      "posterUrl": "",
       "downloadLinks": [
         {
           "name": "PKG - example.com (v1.00, Colaborador A)",
-          "url": "https://example.com/?pegasus-test=g1-1"
-        },
-        {
-          "name": "PKG - example.com (v2.00, Colaborador B)",
-          "url": "https://example.com/?pegasus-test=g1-2"
-        },
-        {
-          "name": "PKG - example.com (v2.00, Colaborador C)",
-          "url": "https://example.com/?pegasus-test=g1-3"
-        },
-        {
-          "name": "ZSTD - example.com (v3.00, Colaborador D)",
-          "url": "https://example.com/?pegasus-test=g1-4"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99132",
-      "title": "PRUEBA G2 - Metadatos por enlace",
-      "version": "0.01",
-      "posterUrl": "",
-      "description": "CONTROL G2: descripcion GENERAL del paquete. Version 0.01, 9 GiB. No corresponde a ningun aporte individual. Prueba ficticia; no descargar.",
-      "sizeBytes": 9663676416,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "PKG - example.com (v1.00, Colaborador A)",
-          "url": "https://example.com/?pegasus-test=g2-1",
+          "url": "https://example.com/?pegasus-size-test=h1-a",
           "format": "PKG",
           "version": "1.00",
-          "sizeBytes": 1073741824,
-          "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A: notas exclusivas de A. Prueba ficticia; no descargar. | Creditos: Colaborador A",
+          "sizeBytes": 12884901888,
+          "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A, prueba ficticia; no descargar. | Créditos: Colaborador A",
           "firmware": "4.xx+",
           "credits": "Colaborador A",
-          "notes": "Marcador A: notas exclusivas de A"
+          "notes": "Marcador A"
         },
         {
           "name": "PKG - example.com (v2.00, Colaborador B)",
-          "url": "https://example.com/?pegasus-test=g2-2",
+          "url": "https://example.com/?pegasus-size-test=h1-b",
           "format": "PKG",
           "version": "2.00",
-          "sizeBytes": 2147483648,
-          "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B: notas exclusivas de B. Prueba ficticia; no descargar. | Creditos: Colaborador B",
+          "sizeBytes": 51539607552,
+          "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B, prueba ficticia; no descargar. | Créditos: Colaborador B",
           "firmware": "6.xx+",
           "credits": "Colaborador B",
-          "notes": "Marcador B: notas exclusivas de B"
+          "notes": "Marcador B"
         },
         {
           "name": "PKG - example.com (v2.00, Colaborador C)",
-          "url": "https://example.com/?pegasus-test=g2-3",
+          "url": "https://example.com/?pegasus-size-test=h1-c",
           "format": "PKG",
           "version": "2.00",
-          "sizeBytes": 3221225472,
-          "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C: notas exclusivas de C. Prueba ficticia; no descargar. | Creditos: Colaborador C",
+          "sizeBytes": 103079215104,
+          "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C, prueba ficticia; no descargar. | Créditos: Colaborador C",
           "firmware": "7.xx+",
           "credits": "Colaborador C",
-          "notes": "Marcador C: notas exclusivas de C"
+          "notes": "Marcador C"
         },
         {
           "name": "ZSTD - example.com (v3.00, Colaborador D)",
-          "url": "https://example.com/?pegasus-test=g2-4",
+          "url": "https://example.com/?pegasus-size-test=h1-d",
           "format": "ZSTD",
           "version": "3.00",
-          "sizeBytes": 4294967296,
-          "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D: notas exclusivas de D. Prueba ficticia; no descargar. | Creditos: Colaborador D",
+          "sizeBytes": 25769803776,
+          "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D, prueba ficticia; no descargar. | Créditos: Colaborador D",
           "firmware": "8.xx+",
           "credits": "Colaborador D",
-          "notes": "Marcador D: notas exclusivas de D"
+          "notes": "Marcador D"
+        },
+        {
+          "name": "ZSTD - example.com (v4.00, Colaborador E)",
+          "url": "https://example.com/?pegasus-size-test=h1-e",
+          "format": "ZSTD",
+          "version": "4.00",
+          "sizeBytes": 64424509440,
+          "description": "[ZSTD] | Version: 4.00 | FW: 9.xx+ | Notas: Marcador E, prueba ficticia; no descargar. | Créditos: Colaborador E",
+          "firmware": "9.xx+",
+          "credits": "Colaborador E",
+          "notes": "Marcador E"
         }
       ]
     },
     {
-      "titleId": "PPSA99133",
-      "title": "PRUEBA G3 - Control de aportes independientes",
-      "version": "1.00",
-      "format": "PKG",
-      "posterUrl": "",
-      "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A: notas exclusivas de A. Prueba ficticia; no descargar. | Creditos: Colaborador A",
-      "sizeBytes": 1073741824,
+      "titleId": "PPSA99142",
+      "title": "PRUEBA H2 - Un paquete por formato",
       "category": "game",
+      "posterUrl": "",
+      "format": "PKG",
+      "version": "0.01",
+      "sizeBytes": 82678120448,
+      "description": "[PKG] | METADATOS GENERALES DE CONTROL | 77 GiB | No descargar",
       "downloadLinks": [
         {
           "name": "PKG - example.com (v1.00, Colaborador A)",
-          "url": "https://example.com/?pegasus-test=g3-1"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99133",
-      "title": "PRUEBA G3 - Control de aportes independientes",
-      "version": "2.00",
-      "format": "PKG",
-      "posterUrl": "",
-      "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B: notas exclusivas de B. Prueba ficticia; no descargar. | Creditos: Colaborador B",
-      "sizeBytes": 2147483648,
-      "category": "game",
-      "downloadLinks": [
+          "url": "https://example.com/?pegasus-size-test=h2-a",
+          "format": "PKG",
+          "version": "1.00",
+          "sizeBytes": 12884901888,
+          "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A, prueba ficticia; no descargar. | Créditos: Colaborador A",
+          "firmware": "4.xx+",
+          "credits": "Colaborador A",
+          "notes": "Marcador A"
+        },
         {
           "name": "PKG - example.com (v2.00, Colaborador B)",
-          "url": "https://example.com/?pegasus-test=g3-2"
-        }
-      ]
-    },
-    {
-      "titleId": "PPSA99133",
-      "title": "PRUEBA G3 - Control de aportes independientes",
-      "version": "2.00",
-      "format": "PKG",
-      "posterUrl": "",
-      "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C: notas exclusivas de C. Prueba ficticia; no descargar. | Creditos: Colaborador C",
-      "sizeBytes": 3221225472,
-      "category": "game",
-      "downloadLinks": [
+          "url": "https://example.com/?pegasus-size-test=h2-b",
+          "format": "PKG",
+          "version": "2.00",
+          "sizeBytes": 51539607552,
+          "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B, prueba ficticia; no descargar. | Créditos: Colaborador B",
+          "firmware": "6.xx+",
+          "credits": "Colaborador B",
+          "notes": "Marcador B"
+        },
         {
           "name": "PKG - example.com (v2.00, Colaborador C)",
-          "url": "https://example.com/?pegasus-test=g3-3"
+          "url": "https://example.com/?pegasus-size-test=h2-c",
+          "format": "PKG",
+          "version": "2.00",
+          "sizeBytes": 103079215104,
+          "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C, prueba ficticia; no descargar. | Créditos: Colaborador C",
+          "firmware": "7.xx+",
+          "credits": "Colaborador C",
+          "notes": "Marcador C"
         }
       ]
     },
     {
-      "titleId": "PPSA99133",
-      "title": "PRUEBA G3 - Control de aportes independientes",
-      "version": "3.00",
-      "format": "ZSTD",
-      "posterUrl": "",
-      "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D: notas exclusivas de D. Prueba ficticia; no descargar. | Creditos: Colaborador D",
-      "sizeBytes": 4294967296,
+      "titleId": "PPSA99142",
+      "title": "PRUEBA H2 - Un paquete por formato",
       "category": "game",
+      "posterUrl": "",
+      "format": "ZSTD",
+      "version": "0.01",
+      "sizeBytes": 94489280512,
+      "description": "[ZSTD] | METADATOS GENERALES DE CONTROL | 88 GiB | No descargar",
       "downloadLinks": [
         {
           "name": "ZSTD - example.com (v3.00, Colaborador D)",
-          "url": "https://example.com/?pegasus-test=g3-4"
+          "url": "https://example.com/?pegasus-size-test=h2-d",
+          "format": "ZSTD",
+          "version": "3.00",
+          "sizeBytes": 25769803776,
+          "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D, prueba ficticia; no descargar. | Créditos: Colaborador D",
+          "firmware": "8.xx+",
+          "credits": "Colaborador D",
+          "notes": "Marcador D"
+        },
+        {
+          "name": "ZSTD - example.com (v4.00, Colaborador E)",
+          "url": "https://example.com/?pegasus-size-test=h2-e",
+          "format": "ZSTD",
+          "version": "4.00",
+          "sizeBytes": 64424509440,
+          "description": "[ZSTD] | Version: 4.00 | FW: 9.xx+ | Notas: Marcador E, prueba ficticia; no descargar. | Créditos: Colaborador E",
+          "firmware": "9.xx+",
+          "credits": "Colaborador E",
+          "notes": "Marcador E"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99143",
+      "title": "PRUEBA H3 - Aportes independientes",
+      "category": "game",
+      "posterUrl": "",
+      "format": "PKG",
+      "version": "1.00",
+      "sizeBytes": 12884901888,
+      "description": "[PKG] | Version: 1.00 | FW: 4.xx+ | Notas: Marcador A, prueba ficticia; no descargar. | Créditos: Colaborador A",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com (v1.00, Colaborador A)",
+          "url": "https://example.com/?pegasus-size-test=h3-a"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99143",
+      "title": "PRUEBA H3 - Aportes independientes",
+      "category": "game",
+      "posterUrl": "",
+      "format": "PKG",
+      "version": "2.00",
+      "sizeBytes": 51539607552,
+      "description": "[PKG] | Version: 2.00 | FW: 6.xx+ | Notas: Marcador B, prueba ficticia; no descargar. | Créditos: Colaborador B",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com (v2.00, Colaborador B)",
+          "url": "https://example.com/?pegasus-size-test=h3-b"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99143",
+      "title": "PRUEBA H3 - Aportes independientes",
+      "category": "game",
+      "posterUrl": "",
+      "format": "PKG",
+      "version": "2.00",
+      "sizeBytes": 103079215104,
+      "description": "[PKG] | Version: 2.00 | FW: 7.xx+ | Notas: Marcador C, prueba ficticia; no descargar. | Créditos: Colaborador C",
+      "downloadLinks": [
+        {
+          "name": "PKG - example.com (v2.00, Colaborador C)",
+          "url": "https://example.com/?pegasus-size-test=h3-c"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99143",
+      "title": "PRUEBA H3 - Aportes independientes",
+      "category": "game",
+      "posterUrl": "",
+      "format": "ZSTD",
+      "version": "3.00",
+      "sizeBytes": 25769803776,
+      "description": "[ZSTD] | Version: 3.00 | FW: 8.xx+ | Notas: Marcador D, prueba ficticia; no descargar. | Créditos: Colaborador D",
+      "downloadLinks": [
+        {
+          "name": "ZSTD - example.com (v3.00, Colaborador D)",
+          "url": "https://example.com/?pegasus-size-test=h3-d"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99143",
+      "title": "PRUEBA H3 - Aportes independientes",
+      "category": "game",
+      "posterUrl": "",
+      "format": "ZSTD",
+      "version": "4.00",
+      "sizeBytes": 64424509440,
+      "description": "[ZSTD] | Version: 4.00 | FW: 9.xx+ | Notas: Marcador E, prueba ficticia; no descargar. | Créditos: Colaborador E",
+      "downloadLinks": [
+        {
+          "name": "ZSTD - example.com (v4.00, Colaborador E)",
+          "url": "https://example.com/?pegasus-size-test=h3-e"
         }
       ]
     }
