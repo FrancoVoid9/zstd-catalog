@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03974-2",
+      "title": "Cyberpunk 2077 Ultimate Edition",
+      "version": "v02.310.100",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/3013/6bAF2VVEamgKclalI0oBnoAe.jpg",
+      "description": "[PKG] FW: 9++ | Link 1 juego base Link 2 Backport 4++ | Créditos: Jota Aravena",
+      "sizeBytes": 130996502528,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v02.310.100, Jota Aravena)",
+          "url": "https://vikingfile.com/f/fAc2pl0Rsi"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, Backport, v02.310.100, Jota Aravena)",
+          "url": "https://vikingfile.com/f/isTbELZE7i"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA04493",
       "title": "PREY",
       "version": "v1.00",
