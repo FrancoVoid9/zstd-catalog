@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA27038",
+      "title": "Monument Valley",
+      "version": "v01.100.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1711/168bfb1ffbf237b6e552defbf890a1a768394739a5573001.jpg",
+      "description": "[PKG] FW: 10 | Comprimido contiene carpeta Backport 4++ | Créditos: Jota Aravena",
+      "sizeBytes": 322122547,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.100.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/NaJE5o3XET"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA20560",
       "title": "DOOM The Dark Ages",
       "version": "v01.016",
