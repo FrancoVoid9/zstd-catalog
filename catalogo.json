@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA21725",
+      "title": "RIDE 6",
+      "version": "v01.018.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1010/95385c16e1c933a95d0c50c4b4527010381b4c50fe630d68.jpg",
+      "description": "[PKG] FW: 11 | Créditos: Jota Aravena",
+      "sizeBytes": 62277025792,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.018.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/8KCdw8gUqv"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA02198",
       "title": "STAR WARS Jedi Fallen Order",
       "version": "v01.003.000",
