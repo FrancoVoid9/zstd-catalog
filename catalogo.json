@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA17911",
+      "title": "Way of the Hunter 2",
+      "version": "v1.000.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2617/71f5efcf07e721f0a0f9deed7d1bfe427e753c34ae32dd41.jpg",
+      "description": "[PKG] FW: 4.xx+ | DLC's Incluidos | Créditos: eishox",
+      "sizeBytes": 32190779884,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.000.000, eishox)",
+          "url": "https://vikingfile.com/f/hSsNyO7i7T"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28915",
       "title": "Monument Valley 3",
       "version": "v01.100.000",
