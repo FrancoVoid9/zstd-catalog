@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA43658",
+      "title": "Star Wars Episode I Jedi Power Battles",
+      "version": "v1.02",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1017/5ba88b3171b1def9ecdd6b14290a811d925ff91cec3c0236.png",
+      "description": "[PKG] FW: 5++ | Comprimido contiene juego base + Update 1.2 | Créditos: Jota Aravena",
+      "sizeBytes": 3221225472,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.02, Jota Aravena)",
+          "url": "https://vikingfile.com/f/sbHjId9YSi"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03974-2",
       "title": "Cyberpunk 2077 Ultimate Edition",
       "version": "v02.310.100",
