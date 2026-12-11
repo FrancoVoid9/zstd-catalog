@@ -2,6 +2,38 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA28915",
+      "title": "Monument Valley 3",
+      "version": "v01.100.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/1009/134880472266e10cecb78100fa37278e4652c748c02590f2.jpg",
+      "description": "[PKG] FW: 10 | Créditos: Jota Aravena",
+      "sizeBytes": 429496730,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.100.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/0wjlPD2AAs"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA27039",
+      "title": "Monument Valley 2",
+      "version": "v01.100.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1711/2b8c0dc723e14c6eb48a3292ce7213ff3060c8a77c8d1eee.jpg",
+      "description": "[PKG] FW: 10 | Créditos: Jota Aravena",
+      "sizeBytes": 332859965,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.100.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/TdwCwVVy6z"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA27038",
       "title": "Monument Valley",
       "version": "v01.100.000",
