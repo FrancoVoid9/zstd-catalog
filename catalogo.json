@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA04493",
+      "title": "PREY",
+      "version": "v1.00",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/2902/qsnHdkCM1Zlnue33c5t5skP5.png",
+      "description": "[PKG] FW: 4++ | Comprimido contiene juego base, Update 1.12 y DLC | Créditos: Jota Aravena",
+      "sizeBytes": 65498251264,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.00, Jota Aravena)",
+          "url": "https://vikingfile.com/f/oV8DqMYPiP"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17911",
       "title": "Way of the Hunter 2",
       "version": "v1.000.000",
