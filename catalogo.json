@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA21840",
+      "title": "GreedFall The Dying World",
+      "version": "v1.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2111/41efdec446f98e5fa8a56682e25a87c3795bc5de2c888e92.jpg",
+      "description": "[PKG] FW: 12.xx and higher | juego y dlc | Créditos: FonSy Diaz",
+      "sizeBytes": 38869454029,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, v1.004, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/82kjxthI9c"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, v1.004, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/t9EAZzBkqO"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA30797",
       "title": "KAKU Ancient Seal",
       "version": "v01.005",
