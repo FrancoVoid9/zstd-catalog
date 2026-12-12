@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA30797",
+      "title": "KAKU Ancient Seal",
+      "version": "v01.005",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1013/d3aafc8e41ade870397342522c1acfc4a8f4bf319052e815.png",
+      "description": "[PKG] FW: 7.xx and beyond. (BackPort) | Créditos: FonSy Diaz",
+      "sizeBytes": 13743895347,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.005, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/hBxhoeGoqk"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA23396",
       "title": "Rugrats Adventures in Gameland",
       "version": "1.003",
