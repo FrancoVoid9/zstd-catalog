@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA95454",
+      "title": "Max Payne 3 Complete Edition RePrescribed",
+      "version": "v1.0",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] FW: 4++ | Es un port de Xbos 360 pero se cambiaron los controles por los de PS DLC Incluidos | Créditos: Jota Aravena",
+      "sizeBytes": 16106127360,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.0, Jota Aravena)",
+          "url": "https://vikingfile.com/f/jKDrkQBOe4"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17599",
       "title": "Clair Obscur Expedition 33",
       "version": "v01.400",
