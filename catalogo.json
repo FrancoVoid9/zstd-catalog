@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA93339",
+      "title": "Zelda ocarina of time remake",
+      "version": "3.2.0",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] FW: 13.60 | Longshot oberon 3.2.0, viene con mod ctualizacion de botones ps5 | Créditos: Tio Zeta",
+      "sizeBytes": 26371099197,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v3.2.0, Tio Zeta)",
+          "url": "https://vikingfile.com/f/erTRRn6pTw#UP9000"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA21725",
       "title": "RIDE 6",
       "version": "v01.018.000",
