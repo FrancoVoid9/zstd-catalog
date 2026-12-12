@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA23396",
+      "title": "Rugrats Adventures in Gameland",
+      "version": "1.003",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/0916/5cc3a0fc4e2b4e61ef9cce33e1b587279ac61d1f60bb3458.jpg",
+      "description": "[PKG] FW: 4.xx+ | Créditos: FonSy Diaz",
+      "sizeBytes": 858993459,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.003, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/wqwqdd9BcH"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA95454",
       "title": "Max Payne 3 Complete Edition RePrescribed",
       "version": "v1.0",
