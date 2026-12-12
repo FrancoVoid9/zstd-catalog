@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA06092",
+      "title": "EA Sports WRC",
+      "version": "v01.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/2017/166062532ad435b6c00c4936b247245df646d58893e0e50a.png",
+      "description": "[PKG] FW: Works on 7.xx and highe | Audio : Eng, Fre, Ita, Ger, Spa Subs : Eng, Fre, Ita, Ger, Spa | Créditos: Thank @DUPLEX and @José Carrión",
+      "sizeBytes": 83107617178,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000, Thank @DUPLEX and @José Carrión)",
+          "url": "https://vikingfile.com/f/kc10uKzZFo"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA21840",
       "title": "GreedFall The Dying World",
       "version": "v1.004",
