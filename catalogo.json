@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA24423",
+      "title": "Slay The Princess",
+      "version": "02.003.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1700/b9bdb5d82547f592783269530ea8cecb454ead51a777322a.jpg",
+      "description": "[PKG] FW: 4.xx+ | Goty chabales | Créditos: WhiteM76",
+      "sizeBytes": 6420976108,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v02.003.000, WhiteM76)",
+          "url": "https://vikingfile.com/f/Bi27SF5ixj"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA93339",
       "title": "Zelda ocarina of time remake",
       "version": "3.2.0",
