@@ -2,6 +2,30 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA03004",
+      "title": "Call Of Duty Black Ops 3",
+      "version": "v1.33",
+      "format": "FPKG",
+      "posterUrl": "https://image.api.playstation.com/cdn/UP0002/CUSA02290_00/z7QH7qMrZYm9aVFxlfXTqogsnvt86xiG.png",
+      "description": "[FPKG] FW: 1.xx+ | Español Latino link1 Juego base, Link 2 actualizacion v1.33, link 3 dlcs (es necesaria la actualizacion para jugar a la campaña de 2 jugadores pantalla dividida igual que el modo zombie co-op) | Créditos: Luiferr",
+      "sizeBytes": 42949672960,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Fpkg - VikingFile (Enlace 1, Juego base, v1.33, Luiferr)",
+          "url": "https://vikingfile.com/f/MyAhQ4qpME"
+        },
+        {
+          "name": "Fpkg - VikingFile (Enlace 2, Update, v1.33, Luiferr)",
+          "url": "https://vikingfile.com/f/CSqwN3Qgoe"
+        },
+        {
+          "name": "Fpkg - VikingFile (Enlace 3, DLC, v1.33, Luiferr)",
+          "url": "https://vikingfile.com/f/k88V7sxhL4"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA06092",
       "title": "EA Sports WRC",
       "version": "v01.000",
