@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99205",
+      "title": "Bayonetta 2 – PS5 Native Port",
+      "version": "v0.1.0",
+      "format": "PORT",
+      "posterUrl": "",
+      "description": "[PORT] FW: 4xx+ | Port nativo para PS5 con resolución 4K nativa (3840×2160), shaders mejorados y objetivo de 60 FPS. No requiere generación de frames. Incluye mod de botones Sony (DS4/PS4-PS5). Copiar el juego en la raíz del USB, montar mediante ShadowMount y ¡a jugar!. Testeado en firmware 11.60. | Créditos: Axel Lavín",
+      "sizeBytes": 16406775071,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PORT - VikingFile (v0.1.0, Axel Lavín)",
+          "url": "https://vikingfile.com/f/cVfl4xnHiV"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03351",
       "title": "The Callisto Protocol",
       "version": "v01.033",
