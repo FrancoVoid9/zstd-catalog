@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03351",
+      "title": "The Callisto Protocol",
+      "version": "v01.033",
+      "format": "ZSTD",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0222/a8y4xUnw4oThZxHuEBZvDzpz.jpg",
+      "description": "[ZSTD] FW: 4.++ | Backport 4++ aplicado USA con voces de España | Créditos: Jota Aravena",
+      "sizeBytes": 59055800320,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "ZSTD - VikingFile (v01.033, Jota Aravena)",
+          "url": "https://vikingfile.com/f/kxslQlTbs6"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA03004",
       "title": "Call Of Duty Black Ops 3",
       "version": "v1.33",
