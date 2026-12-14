@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA30528-2",
+      "title": "Red Dead Redemption",
+      "version": "v1.0.2",
+      "format": "FPKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0215/5d3791f0977136cb12752c21058ac27f6d78ac63c9ec55c5.jpg",
+      "description": "[FPKG] FW: 11.xx+ Declarado | Incluye su backport a 4.xx+ en un segundo link | Créditos: Kaz Marin",
+      "sizeBytes": 9749575762,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Fpkg - VikingFile (Enlace 1, v1.0.2, Kaz Marin)",
+          "url": "https://vikingfile.com/f/3lOYLe7By2"
+        },
+        {
+          "name": "Fpkg - VikingFile (Enlace 2, v1.0.2, Kaz Marin)",
+          "url": "https://vikingfile.com/f/VfSfUjxau1"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99204",
       "title": "Bayonetta 3 – PS5 Native Port",
       "version": "v01.000.000",
