@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99200-2",
+      "title": "Donkey Kong Bananza",
+      "version": "0.4.2",
+      "format": "PKG",
+      "posterUrl": "",
+      "description": "[PKG] FW: 1.xx+ | Incluye DLC Español Latino Dentro del juego presiona touchpad+options, para ajustes del recompilado. (Solo instala y listo, no necesitas mover nada manualmente) Esta versión tiene mejoras gráficas y mejoras en tiempos de carga En esta versión he traducido a español el Menu de ajustes de recompilado | Créditos: kXmpX",
+      "sizeBytes": 10136122819,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v0.4.2, kXmpX)",
+          "url": "https://vikingfile.com/f/WuLeE6n4Rf"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA01864",
       "title": "LEGO Star Wars The Skywalker Saga",
       "version": "v01.010.000",
