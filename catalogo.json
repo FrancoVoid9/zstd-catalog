@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01325",
+      "title": "ASTROs PLAYROOM",
+      "version": "v01.905",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1908/5c3f6eb25719d364f490736453e9dc420ed6b92761b8248b.png",
+      "description": "[PKG] FW: 4.++ | Version EUR Multiples idiomas incluido español | Créditos: Jota Aravena",
+      "sizeBytes": 10737418240,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.905, Jota Aravena)",
+          "url": "https://vikingfile.com/f/DEE4Faj5dG"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99200-2",
       "title": "Donkey Kong Bananza",
       "version": "0.4.2",
