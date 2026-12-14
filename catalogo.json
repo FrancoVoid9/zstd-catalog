@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA24884",
+      "title": "Starfield",
+      "version": "v01.000.002",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/0401/684c5b80f300383037e55dc15bf2ad90f1753bed86e519ee.jpg",
+      "description": "[PKG] FW: 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 150323855360,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.002, Jota Aravena)",
+          "url": "https://vikingfile.com/f/sQ3dpIC6UG"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA30528-2",
       "title": "Red Dead Redemption",
       "version": "v1.0.2",
