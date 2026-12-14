@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA05366",
+      "title": "A Plague Tale Requiem",
+      "version": "v01.005.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/1717/5fJ3kW3Q3iEfNP9NpJybaKsq.jpg",
+      "description": "[PKG] FW: 4++ | Link 1 juego base Link 2 DLC | Créditos: Jota Aravena",
+      "sizeBytes": 51539607552,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.005.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/bzOnoqRqhD"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, DLC, v01.005.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/ThuR9QNQG7"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99200",
       "title": "Donkey Kong Bananza",
       "version": "0.4.1",
