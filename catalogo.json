@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99204",
+      "title": "Bayonetta 3 – PS5 Native Port",
+      "version": "v01.000.000",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4.00+ | Port Nativo para PS5 con resolución 4K nativa (3840x2160),shaders mejorados y objetivo a 60fps. No requiere generación de frames. Mostrar usando Shadowmount+. Probado en firmware 13.60 Funciona en usb externo SSD (un poco lenta la primera carga) como interno. Recomiendo el EXT1 (carga rapida). | Créditos: PSXJowie",
+      "sizeBytes": 15998753178,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - VikingFile (v01.000.000, PSXJowie)",
+          "url": "https://vikingfile.com/f/EF24rB5cDt"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03671",
       "title": "MARVELSWOLVERINE",
       "version": "v01.001.005",
