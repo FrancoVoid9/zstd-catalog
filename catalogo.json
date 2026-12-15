@@ -2,6 +2,38 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA05389",
+      "title": "Uncharted Colección Legado de los Ladrones",
+      "version": "01.002.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/wZ31G6ToIH9otXTVHbg3I2Wl.png",
+      "description": "[PKG] FW: 4.xx+ | Español Latino | Créditos: kXmpX",
+      "sizeBytes": 88938035282,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.002.000, kXmpX)",
+          "url": "https://vikingfile.com/f/VlRtwsx8Vr"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99206",
+      "title": "Fire Emblem Fortune’s Weave",
+      "version": "v131072",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4.xx+ | Recomp Nativo de PS5 para Fire Emblem Fortune's Weave. El recomp es https://github.com/Cloudiny/fefw-ps5-recomp v0.1.3, yo solo hice el build. Probado en mi PS5 Slim con FW 13.60 a 60fps upscaled de 1440p a 4K. Instrucciones: Pasar la carpeta de PPSA99206 a Homebrew y fefw-ps5 a data; montar con SM+ | Créditos: Joel Estrada",
+      "sizeBytes": 29173565358,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - VikingFile (v131072, Joel Estrada)",
+          "url": "https://vikingfile.com/f/iko1SKjZLs"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA24884",
       "title": "Starfield",
       "version": "v01.000.002",
