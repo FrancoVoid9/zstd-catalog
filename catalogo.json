@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA08709",
+      "title": "Silent Hill 2 - Mod Latino",
+      "version": "v01.006",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/WJd8SY87zp3xUnCctOrulr5F.png",
+      "description": "[PKG] FW: 4.xx+ | Mod en latino, poner el idioma en inglés para disfrutar del mod en latino, se recomienda desactivar los subtítulos | Créditos: Juanpablo Cuenca",
+      "sizeBytes": 45097156608,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.006, Juanpablo Cuenca)",
+          "url": "https://vikingfile.com/f/0knJkjdN2p"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA05389",
       "title": "Uncharted Colección Legado de los Ladrones",
       "version": "01.002.000",
