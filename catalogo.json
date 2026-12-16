@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03952",
+      "title": "Resident Evil 3 REMAKE MOD LATINO",
+      "version": "v01.000.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/WmriZBRlSeXWEEDLJOWW7MdW.png",
+      "description": "[PKG] FW: 4.XX+ | Mod en Latino poner idioma en ingles para que funcione, DLC ya incluidos | Créditos: SNSD",
+      "sizeBytes": 21786221609,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.004, SNSD)",
+          "url": "https://vikingfile.com/f/1JCrPQu9p7"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA04288",
       "title": "Resident Evil 2 REMAKE MOD LATINO",
       "version": "v01.000.003",
