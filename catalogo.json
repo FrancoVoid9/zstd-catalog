@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA21382",
+      "title": "Tombi! Special Edition",
+      "version": "v01.003.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0515/ef13c69f64a4180fe959a4ef3df1cb64254a81c9db6402dd.jpg",
+      "description": "[PKG] FW: 11.60 | Créditos: Chema_2_2",
+      "sizeBytes": 4445291151,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.003.000, Chema_2_2)",
+          "url": "https://vikingfile.com/f/GoTRe7noAB"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03952",
       "title": "Resident Evil 3 REMAKE MOD LATINO",
       "version": "v01.000.004",
