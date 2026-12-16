@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA23012",
+      "title": "Call of Duty Modern Warfare II",
+      "version": "v01.001",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1700/9d625baa7694dab3e5c804999179ec6828219cfac5cf57bf.jpg",
+      "description": "[PKG] FW: 4.++ | Backport y DLC aplicados, Latino Campaña operativa | Créditos: Jota Aravena",
+      "sizeBytes": 107374182400,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.001, Jota Aravena)",
+          "url": "https://vikingfile.com/f/C0Y1yDxzT6"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA22327",
       "title": "Forza Horizon 5",
       "version": "v01.685.672",
