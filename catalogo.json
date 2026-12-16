@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA22327",
+      "title": "Forza Horizon 5",
+      "version": "v01.685.672",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1221/1cdbb2177cc3c6302027f05796073b27ca7f7ccf091c3127.png",
+      "description": "[PKG] FW: 4.++ | Backport 4 y DLC incluidos, Latino | Créditos: Jota Aravena",
+      "sizeBytes": 157840048128,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.685.672, Jota Aravena)",
+          "url": "https://vikingfile.com/f/tMOx7U67gc"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA08709",
       "title": "Silent Hill 2 - Mod Latino",
       "version": "v01.006",
