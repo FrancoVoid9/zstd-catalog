@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA04288",
+      "title": "Resident Evil 2 REMAKE MOD LATINO",
+      "version": "v01.000.003",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
+      "description": "[PKG] FW: 4.XX | mod en latino poner en idioma ingles para que inicie en latino, DLC ya incluido en el mismo PKG | Créditos: SNSD",
+      "sizeBytes": 23364622090,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.003, SNSD)",
+          "url": "https://vikingfile.com/f/btvguVzoYH"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA23012",
       "title": "Call of Duty Modern Warfare II",
       "version": "v01.001",
