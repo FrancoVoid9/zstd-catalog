@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03847",
+      "title": "Gran turismo 7",
+      "version": "v01.009.014",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202006/0907/qaEu0rBQJiitTH70jBiQRVwO.jpg",
+      "description": "[PKG] FW: 12.xx ++ | segundo enlace con backport para 4.xx - 11.xx | Créditos: gstxvo",
+      "sizeBytes": 134217728000,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, v01.009.014, gstxvo)",
+          "url": "https://vikingfile.com/f/ns5bBQq8HP"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, v01.009.014, gstxvo)",
+          "url": "https://vikingfile.com/f/NML17INcTG"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA18010",
       "title": "Tony Hawks Pro Skater 3 + 4",
       "version": "v01.000.007",
