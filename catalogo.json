@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03847-2",
+      "title": "Assetto Corsa Competizione",
+      "version": "v01.009.014",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202006/0907/qaEu0rBQJiitTH70jBiQRVwO.jpg",
+      "description": "[PKG] FW: 12.xx ++ | Créditos: gstxvo",
+      "sizeBytes": 19971597926,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.009.014, gstxvo)",
+          "url": "https://vikingfile.com/f/doGjD8N4zV"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA93339",
       "title": "The Legend of Zelda Ocarina of Time Remake",
       "version": "v1.0",
