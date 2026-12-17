@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA93339",
+      "title": "The Legend of Zelda Ocarina of Time Remake",
+      "version": "v1.0",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 13.60 | La primer ejecución después de la instalación, tarda 45 min aprox para generar los shaders, al terminar cerra y volver a ejecutar. Esta hecho con oberon 3.0.0 | Créditos: ego-D",
+      "sizeBytes": 36367635579,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - VikingFile (v1.0, ego-D)",
+          "url": "https://vikingfile.com/f/05U2dmTHfx"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03847",
       "title": "Gran turismo 7",
       "version": "v01.009.014",
