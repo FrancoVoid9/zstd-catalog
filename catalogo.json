@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA34579-4",
+      "title": "Phantom Blade Deluxe Edition",
+      "version": "(v01.304.642)",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/403f5d09dbeced62daea7907184de098522d9a5ce1aa4647.jpg",
+      "description": "[PKG] FW: 9.xx+ | Juego y Dlcs todo en uin mismo Pkg (Funciona de 9.xx en adelante) | Créditos: FonSy Diaz",
+      "sizeBytes": 133143986176,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.304.642, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/yITna0C0Zj"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA01443",
       "title": "Devil May Cry 5 Special Edition",
       "version": "v01.003.000",
