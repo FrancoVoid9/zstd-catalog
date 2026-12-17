@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA02176",
+      "title": "Tony Hawk’s Pro Skater 1 + 2",
+      "version": "v01.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1603/SO3OCkc1gcyGMoInvSvbRzfA.png",
+      "description": "[PKG] FW: 2.++ | Backport 2 aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 23622320128,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.004, Jota Aravena)",
+          "url": "https://vikingfile.com/f/FiKZlsHmwF"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA29866",
       "title": "Tombi! 2 The Evil Swine Return Special Edition",
       "version": "01.400.100",
