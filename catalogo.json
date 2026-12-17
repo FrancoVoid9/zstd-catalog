@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA26786",
+      "title": "Indiana Jones and The Great Circle",
+      "version": "v01.015.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1520/823fb7b3a6a2efb0cc848af4f4980f2bd71c68c16da85d47.jpg",
+      "description": "[PKG] FW: 4.++ | Créditos: Jota Aravena",
+      "sizeBytes": 152471339008,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.015.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/tez1GsBU7v"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34579-3",
       "title": "Phantom Blade Zero",
       "version": "v01.304.642",
