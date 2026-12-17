@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade",
+      "version": "1.0",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/403f5d09dbeced62daea7907184de098522d9a5ce1aa4647.jpg",
+      "description": "[PKG] FW: 13.60 | Créditos: PADRINO",
+      "sizeBytes": 133766756434,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v1.0, PADRINO)",
+          "url": "https://vikingfile.com/f/CWRY1J3Sr5"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03847-2",
       "title": "Assetto Corsa Competizione",
       "version": "v01.009.014",
