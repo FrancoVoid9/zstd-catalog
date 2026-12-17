@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA34579-2",
+      "title": "Phantom Blade",
+      "version": "v01.304.642",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/403f5d09dbeced62daea7907184de098522d9a5ce1aa4647.jpg",
+      "description": "[PKG] FW: 11.xx+ | Funciona de 11.xx+ | Créditos: FonSy Diaz",
+      "sizeBytes": 136365211648,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.304.642, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/oItlt3sv7s"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34579",
       "title": "Phantom Blade",
       "version": "1.0",
