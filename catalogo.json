@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01443",
+      "title": "Devil May Cry 5 Special Edition",
+      "version": "v01.003.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3012/lPldVWxsnIfFOUBvBTKXndnw.png",
+      "description": "[PKG] FW: 1.++ | Backpor 1++ aplicado, DLC incluidos | Créditos: Jota Aravena",
+      "sizeBytes": 45097156608,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.003.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/V0QmI9YcdP"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA26786",
       "title": "Indiana Jones and The Great Circle",
       "version": "v01.015.000",
