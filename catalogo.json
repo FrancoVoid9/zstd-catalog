@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA38720",
+      "title": "Well Dweller",
+      "version": "v01.000.002",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0917/deae49ad0a269666e20a7e6483eea2c9e47764075865b7c8.png",
+      "description": "[PKG] FW: 13.++ | Link 1 juego base, Link 2 Backpor 4, textos español | Créditos: Jota Aravena",
+      "sizeBytes": 858993459,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.000.002, Jota Aravena)",
+          "url": "https://vikingfile.com/f/LLKX2KzLQ0"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, v01.000.002, Jota Aravena)",
+          "url": "https://vikingfile.com/f/CjIxIicGfK"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA10695",
       "title": "Atomic Heart",
       "version": "v01.015.100",
