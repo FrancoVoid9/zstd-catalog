@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA10695",
+      "title": "Atomic Heart",
+      "version": "v01.015.100",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2815/wQEe1u0VwuBPArynFWFpEHqZ.jpg",
+      "description": "[PKG] FW: 4.++ | DLC y Backport 4 aplicados | Créditos: Jota Aravena",
+      "sizeBytes": 64424509440,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.015.100, Jota Aravena)",
+          "url": "https://vikingfile.com/f/dc9loqCU5b"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34579-4",
       "title": "Phantom Blade Deluxe Edition",
       "version": "(v01.304.642)",
