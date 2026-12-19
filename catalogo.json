@@ -2,6 +2,74 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA04404",
+      "title": "Resident Evil 7 Biohazard Gold Edition",
+      "version": "v01.000.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
+      "description": "[PKG] FW: 4++ | Backport 4++ aplicado, Voces españa | Créditos: Jota Aravena",
+      "sizeBytes": 32212254720,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.004, Jota Aravena)",
+          "url": "https://vikingfile.com/f/y2CBZh0Sf2"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA03977",
+      "title": "The Witcher 3 Wild Hunt Complete Edition",
+      "version": "v04.040.100",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/1711/b06ba2e4fbd25a3d70734631416d86ece025bff214fa147b.png",
+      "description": "[PKG] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 85899345920,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v04.040.100, Jota Aravena)",
+          "url": "https://vikingfile.com/f/C5Vn9O836s"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA01746",
+      "title": "Kena Bridge of Spirits",
+      "version": "v02.008.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202102/2307/5DwFII1MYsBn48HjmvUu0TEd.jpg",
+      "description": "[PKG] FW: 5++ | Link 1 juego base, Link 2 DLC + Backport 4++ | Créditos: Jota Aravena",
+      "sizeBytes": 21474836480,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v02.008.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/TQ6ydSGaDI"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, DLC + Backport, v02.008.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/S6VnoAwwTu"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA03355",
+      "title": "Hades",
+      "version": "v01.003.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202107/3019/PjItj51ArWa2bT86PVyR6OMI.jpg",
+      "description": "[PKG] FW: 2-++ | Backport 2++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 8589934592,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.003.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/pBaQp1jO7D"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA02181",
       "title": "Guilty Gear Strive",
       "version": "v02.005.000",
