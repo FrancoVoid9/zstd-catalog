@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03831",
+      "title": "Sonic Frontiers",
+      "version": "v01.041",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1716/tH6pqQHf0hXREt1vVX3ah5P5.png",
+      "description": "[PKG] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 37580963840,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.041, Jota Aravena)",
+          "url": "https://vikingfile.com/f/ibri4ZJ929"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA38720",
       "title": "Well Dweller",
       "version": "v01.000.002",
