@@ -18,22 +18,6 @@
       ]
     },
     {
-      "titleId": "PPSA35889-2",
-      "title": "NBA 2K27",
-      "version": "v01.007",
-      "format": "PKG",
-      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/d3b04b4276a47c4517cf711ccea18bc920e29d426ae05092.png",
-      "description": "[PKG] FW: 4.++ | Backport 4++ aplicado | Créditos: Jota Aravena",
-      "sizeBytes": 107374182400,
-      "category": "game",
-      "downloadLinks": [
-        {
-          "name": "PKG - VikingFile (v01.007, Jota Aravena)",
-          "url": "https://vikingfile.com/f/FuDkUI3uiX"
-        }
-      ]
-    },
-    {
       "titleId": "PPSA35889",
       "title": "NBA 2K27",
       "version": "v01.007",
