@@ -2,6 +2,26 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA07862",
+      "title": "Monster Hunter Wilds",
+      "version": "01.041.040",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0506/ad5fa6b96324ad533229a4efa620e84b5c9935a35e8ee3f0.png",
+      "description": "[PKG] FW: 12.70+ | DLC incluídos. Backports y fakelib removidos del PKG, por lo que ya no causa pantallas de error ni el problema de que no guarda las partidas (solo para firmware 12.70 en adelante, para firmwares anteriores se necesita el PKG con los backports, no este). Probado en PS5 Pro 13.60. | Créditos: JuanM412",
+      "sizeBytes": 64961380352,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, v01.041.040, JuanM412)",
+          "url": "https://vikingfile.com/f/QcYBk3x1hh"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, v01.041.040, JuanM412)",
+          "url": "https://vikingfile.com/f/XXwSwTJSct"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA01649",
       "title": "Call of duty MW4",
       "version": "V01.00",
