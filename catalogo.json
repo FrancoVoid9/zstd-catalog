@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01649",
+      "title": "Call of duty MW4",
+      "version": "V01.00",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2815/29a54cb76a7aec11b30ba337399ac966beebf5bfccbaebc5.png",
+      "description": "[PKG] FW: 4.xx | Créditos: Luiferr",
+      "sizeBytes": 70866960384,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.00, Luiferr)",
+          "url": "https://vikingfile.com/f/TnV4e2YaMQ"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA10662",
       "title": "The Last of Us Part II Remastered",
       "version": "v01.002.000",
@@ -1269,7 +1285,7 @@
         },
         {
           "name": "PKG - VikingFile (Enlace 2, Backport, v01.008.001, Jota Aravena)",
-          "url": "https://vikingfile.com/f/kamKYceAR0"
+          "url": "https://vik1ngf1le.online/f/3N9xZsOEsv"
         }
       ]
     },
