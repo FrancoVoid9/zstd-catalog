@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA10662",
+      "title": "The Last of Us Part II Remastered",
+      "version": "v01.002.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
+      "description": "[PKG] FW: 4.++ | Backport 4++ aplicado, audio latino | Créditos: Jota Aravena",
+      "sizeBytes": 96636764160,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.002.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/LrUBC43vPf"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA35889-2",
       "title": "NBA 2K27",
       "version": "v01.007",
