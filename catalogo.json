@@ -2,6 +2,70 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA02181",
+      "title": "Guilty Gear Strive",
+      "version": "v02.005.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202101/2010/3hxajNDLMtgO2KwJjJpTfYUw.png",
+      "description": "[PKG] FW: 5.++ | Backport 5++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 25769803776,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v02.005.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/UbH5dvbsow"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA20447",
+      "title": "The First Berserker Khazan",
+      "version": "v01.021.003",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/2604/27407ee04cd79fc83148f64bd67f16251651392174e3c569.png",
+      "description": "[PKG] FW: 4++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 26843545600,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.021.003, Jota Aravena)",
+          "url": "https://vikingfile.com/f/Tl5qqJKufr"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA06888",
+      "title": "Sonic Superstars",
+      "version": "v01.001.008",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2416/fec70275e0c46b9e69fcc130f65cd2abc7af951fab2d42d7.png",
+      "description": "[PKG] FW: 4++ | Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 10737418240,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.001.008, Jota Aravena)",
+          "url": "https://vikingfile.com/f/MrFXhoiGp9"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA05132",
+      "title": "Sifu",
+      "version": "v01.024.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202201/1616/qWlFPP5MaE785CHqObz7NdMz.png",
+      "description": "[PKG] FW: 3-++ | Backport 3++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 9663676416,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.024.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/uI9N5FTahy"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03831",
       "title": "Sonic Frontiers",
       "version": "v01.041",
