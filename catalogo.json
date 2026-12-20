@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99320",
+      "title": "Super Mario Oddysey",
+      "version": "v01.000.000",
+      "format": "EXFAT",
+      "posterUrl": "",
+      "description": "[EXFAT] FW: Todos | Instrucciones dentro del rar | Créditos: FonSy Diaz",
+      "sizeBytes": 8912057139,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "EXFAT - VikingFile (v01.000.000, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/WMetjeIJUP"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA26528",
       "title": "Code Violet",
       "version": "v01.000",
