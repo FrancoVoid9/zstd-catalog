@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA26528",
+      "title": "Code Violet",
+      "version": "v01.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/2720/a2d0480d83404e993a64590952a10161dab990aa2fdd9c24.png",
+      "description": "[PKG] FW: 9.xx+ | Convertido de ZSTD y Probado en 13.60 | Créditos: Sori_007",
+      "sizeBytes": 38869454029,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000, Sori_007)",
+          "url": "https://vikingfile.com/f/A4zBrp1CO3"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA14408",
       "title": "Metal Gear & Metal Gear 2 Solid Snake",
       "version": "01.500.000",
