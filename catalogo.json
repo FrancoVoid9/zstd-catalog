@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA17786",
+      "title": "Remorse the list",
+      "version": "V01.000.001",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1614/b88be7981ece1038a937809f0f35f5471d5aca36d0fab511.png",
+      "description": "[PKG] FW: 7.xx+ | Créditos: Masterwalker",
+      "sizeBytes": 2415919104,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.001, Masterwalker)",
+          "url": "https://vikingfile.com/f/r0tnne0C8w"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA06981",
       "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
       "version": "v01.007.001",
