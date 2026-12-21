@@ -2,6 +2,62 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA07257",
+      "title": "Gotham Knights",
+      "version": "v05.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1318/L7hnlLmSl7JT4Qmv2WAAPBxb.png",
+      "description": "[PKG] FW: 7.++ | Link 1 juego base, Link 2 backport 4 | Créditos: Jota Aravena",
+      "sizeBytes": 42949672960,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v05.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/uVKsNwZIM4"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, Backport, v05.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/M4JooKcSe8"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA09259",
+      "title": "Hell Is Us",
+      "version": "v01.007",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1909/3e387e59545ff37d4312cef4c0d25d6eee3156e003b3eded.jpg",
+      "description": "[PKG] FW: 4.++ | Backport aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 21474836480,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.007, Jota Aravena)",
+          "url": "https://vikingfile.com/f/qUfMMcUbGL"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25381",
+      "title": "ELDEN RING NIGHTREIGN",
+      "version": "v01.003.002",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/1301/308f8421ff74f3b061b231defc364d3f01e1710ea6fe6876.png",
+      "description": "[PKG] FW: 9.++ | Link 1 juego base, Link 2 backport 4++ | Créditos: Jota Aravena",
+      "sizeBytes": 21474836480,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.003.002, Jota Aravena)",
+          "url": "https://vikingfile.com/f/Nlpvd2oAiA"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, Backport, v01.003.002, Jota Aravena)",
+          "url": "https://vikingfile.com/f/xw6x6yoFqs"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28209",
       "title": "MindsEye",
       "version": "v01.017",
