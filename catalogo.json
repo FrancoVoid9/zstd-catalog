@@ -2,6 +2,42 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA15304",
+      "title": "Metal Gear Solid Delta Snake Eater",
+      "version": "v01.002.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0513/826f1fca50b94407783d34055362d0aae870396e5289d427.png",
+      "description": "[PKG] FW: 4.++ | Dlc y bakcport aplicados, voces ingles textos español | Créditos: Jota Aravena",
+      "sizeBytes": 107374182400,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.002.004, Jota Aravena)",
+          "url": "https://vikingfile.com/f/ZBgGZiALZ7"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA02387",
+      "title": "A Plague Tale Innocence",
+      "version": "v01.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2216/l786jmG4WHmfCcfiVyiL9xSQ.jpg",
+      "description": "[PKG] FW: 4.51 | Link 1 juego base, Link 2 DLC, Voces ingles textos español | Créditos: Jota Aravena",
+      "sizeBytes": 34359738368,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (Enlace 1, Juego base, v01.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/k9g0CLz8XY"
+        },
+        {
+          "name": "PKG - VikingFile (Enlace 2, DLC, v01.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/Acel6Z3aSY"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA06448",
       "title": "Alien Rogue Incursion PSVR2",
       "version": "v01.009",
