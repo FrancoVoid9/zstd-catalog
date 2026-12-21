@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99321",
+      "title": "Luigi Mansion 3",
+      "version": "v01.000.000",
+      "format": "EXFAT",
+      "posterUrl": "",
+      "description": "[EXFAT] FW: 2.xx+ | Pulsa strat+touchpad cambia el idioma y ponlo a 60 fps y todo va genial | Créditos: FonSy Diaz",
+      "sizeBytes": 9126805504,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "EXFAT - VikingFile (v01.000.000, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/wKuLkRgs8U"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA23909",
       "title": "CODE VEIN 2",
       "version": "v02.003.000",
