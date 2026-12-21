@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA23909",
+      "title": "CODE VEIN 2",
+      "version": "v02.003.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2820/d59c72a72ea277d0f1f769ad0a0940d5ddaa26cdfe7828d3.png",
+      "description": "[PKG] FW: 10.++ | Voces ingles, japones Textos Español | Créditos: Jota Aravena",
+      "sizeBytes": 80530636800,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v02.003.000, Jota Aravena)",
+          "url": "https://vikingfile.com/f/WXOsYognRd"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17191",
       "title": "Hi Fi RUSH Deluxe Edition",
       "version": "v01.004",
