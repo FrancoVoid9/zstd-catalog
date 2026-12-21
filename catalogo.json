@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA17943",
+      "title": "Dragon Quest VII Reimagined",
+      "version": "v01.001.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1808/3815dee3e2e5617493b54fc5da1405c1d187b91a05bbaeca.png",
+      "description": "[PKG] FW: 4.XX+ | Créditos: Masterwalker",
+      "sizeBytes": 7623566950,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.001.000, Masterwalker)",
+          "url": "https://vikingfile.com/f/2hy1hAqClJ"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17786",
       "title": "Remorse the list",
       "version": "V01.000.001",
