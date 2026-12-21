@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01649-2",
+      "title": "Call of Duty Modern Warfare 4",
+      "version": "v01.113.000",
+      "format": "ZSTD",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2815/29a54cb76a7aec11b30ba337399ac966beebf5bfccbaebc5.png",
+      "description": "[ZSTD] FW: 4.xx + | Probado en M2 Interno en 13.60 | Créditos: Robert Hard-Bass",
+      "sizeBytes": 75247827026,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "ZSTD - VikingFile (v01.113.000, Robert Hard-Bass)",
+          "url": "https://vikingfile.com/f/HDK0ZDLSL9"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA07257",
       "title": "Gotham Knights",
       "version": "v05.000",
