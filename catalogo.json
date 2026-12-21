@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA17191",
+      "title": "Hi Fi RUSH Deluxe Edition",
+      "version": "v01.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/0615/6cec20ba3402f1d66526651a2b1dddc8cf91f757e5ccdf22.jpg",
+      "description": "[PKG] FW: 7.++ | DLC y Backport 7++ aplicados | Créditos: Jota Aravena",
+      "sizeBytes": 16106127360,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.004, Jota Aravena)",
+          "url": "https://vikingfile.com/f/w88jEyQxWs"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17943",
       "title": "Dragon Quest VII Reimagined",
       "version": "v01.001.000",
