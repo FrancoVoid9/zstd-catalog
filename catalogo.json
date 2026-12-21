@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA06981",
+      "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+      "version": "v01.007.001",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2407/06ae9175e65c0965e44b12b4f34f7fe5aa491bbf7e5ce5c6.png",
+      "description": "[PKG] FW: 5.xx | tiene agregado ya los dlcs, no tiene backport por si a alguien no le funciona | Créditos: A N G E L",
+      "sizeBytes": 52613349376,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.007.001, A N G E L)",
+          "url": "https://vikingfile.com/f/UYxHgHv7Mp"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA01649-2",
       "title": "Call of Duty Modern Warfare 4",
       "version": "v01.113.000",
