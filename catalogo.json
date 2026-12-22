@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "CUSA96313",
+      "title": "Mario Tennis Fever Switch 2",
+      "version": "1.0",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 13.00 | Créditos: Romslab",
+      "sizeBytes": 15354508083,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - datanodes.to (v1.0, Romslab)",
+          "url": "https://datanodes.to/9vlik032ixul/Mario-Tennis-Fever-Switch-2.rar"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99321",
       "title": "Luigi Mansion 3",
       "version": "v01.000.000",
