@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA93222",
+      "title": "Mario Tennis Fever",
+      "version": "1.0",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 13 | CONTRASEÑA pspkg.com Para cambiar el idioma: presione Touchpad + Opciones. Presione L3 + R3 para abrir la configuración avanzada. | Créditos: PSPKG.COM",
+      "sizeBytes": 8557722337,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - VikingFile (v1.0, PSPKG.COM)",
+          "url": "https://vikingfile.com/f/jv6expCA3l"
+        }
+      ]
+    },
+    {
       "titleId": "CUSA96313",
       "title": "Mario Tennis Fever Switch 2",
       "version": "1.0",
