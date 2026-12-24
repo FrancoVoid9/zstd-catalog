@@ -2,6 +2,38 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99025-2",
+      "title": "Need for speed underground",
+      "version": "v01.000.000",
+      "format": "EXFAT",
+      "posterUrl": "",
+      "description": "[EXFAT] FW: todos | Créditos: FonSy Diaz",
+      "sizeBytes": 1642824991,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "EXFAT - VikingFile (v01.000.000, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/opiyOX48Iq"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99025",
+      "title": "Need for speed underground",
+      "version": "v01.000.000",
+      "format": "EXFAT",
+      "posterUrl": "",
+      "description": "[EXFAT] FW: todos | Créditos: FonSy Diaz",
+      "sizeBytes": 1610612736,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "EXFAT - VikingFile (v01.000.000, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/opiyOX48Iq"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA95001",
       "title": "Harry Potter y la piedra filosofal",
       "version": "v01.000.000",
