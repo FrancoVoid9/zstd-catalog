@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA95001",
+      "title": "Harry Potter y la piedra filosofal",
+      "version": "v01.000.000",
+      "format": "EXFAT",
+      "posterUrl": "",
+      "description": "[EXFAT] FW: todos | Créditos: FonSy Diaz",
+      "sizeBytes": 858993459,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "EXFAT - VikingFile (v01.000.000, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/wOpwVxB0Sy"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA00111",
       "title": "PES 2013",
       "version": "1.0",
