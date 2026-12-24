@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA13014",
+      "title": "Prince of persia-El alma del guerrero",
+      "version": "v01.000.000",
+      "format": "EXFAT",
+      "posterUrl": "",
+      "description": "[EXFAT] FW: Todos | Créditos: FonSy Diaz",
+      "sizeBytes": 4831838208,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "EXFAT - VikingFile (v01.000.000, FonSy Diaz)",
+          "url": "https://vikingfile.com/f/tCuTKM6ya5"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99023-2",
       "title": "Prince of Persia-Las arenas del tiempo",
       "version": "v01.000.000",
