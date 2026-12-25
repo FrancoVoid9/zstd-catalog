@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01925",
+      "title": "Alan Wake Remastered",
+      "version": "01.000.003",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202108/2509/CFBfn2b9gcMhj9zqfnL7KM79.jpg",
+      "description": "[PKG] FW: 3.XX+ | REGION EUR | Créditos: Masterwalker",
+      "sizeBytes": 29420525978,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.003, Masterwalker)",
+          "url": "https://vikingfile.com/f/R43Do38CLw"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA13014",
       "title": "Prince of persia-El alma del guerrero",
       "version": "v01.000.000",
