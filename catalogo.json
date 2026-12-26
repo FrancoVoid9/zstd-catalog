@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA01685",
+      "title": "Sniper Elite 5",
+      "version": "v01.004",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2116/c7SeX9ELz4PR3L3m8DQnu2lM.png",
+      "description": "[PKG] FW: 4.++ | DLC y Backport 4++ aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 93415538688,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.004, Jota Aravena)",
+          "url": "https://vikingfile.com/f/2KsmV0BfPK"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA01925",
       "title": "Alan Wake Remastered",
       "version": "01.000.003",
