@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA17232",
+      "title": "Sniper Elite Resistance",
+      "version": "v01.010",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1309/3d97b646894fd99af3f2013455b6d5e591be5bd9abd0eba7.png",
+      "description": "[PKG] FW: 1.++ | Créditos: Jota Aravena",
+      "sizeBytes": 55834574848,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.010, Jota Aravena)",
+          "url": "https://vikingfile.com/f/JS0uo7dc7b"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA03845",
       "title": "Dead Space",
       "version": "v01.000.006",
