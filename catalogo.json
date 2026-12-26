@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA03845",
+      "title": "Dead Space",
+      "version": "v01.000.006",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2113/ZqpcW1r97RADDwHsYz2q2VaK.png",
+      "description": "[PKG] FW: 4.++ | Backport Aplicado | Créditos: Jota Aravena",
+      "sizeBytes": 32212254720,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.006, Jota Aravena)",
+          "url": "https://vikingfile.com/f/FmfwuDBu73"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA24913",
       "title": "Ace Combat 8 Wings of Theve",
       "version": "v01.001.001",
