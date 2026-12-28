@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA09771",
+      "title": "Unicorn Overlord",
+      "version": "v01.005",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2707/12d140bb7e253bc48bf892ab5a63b892b64f5d1da4ba28f8.jpg",
+      "description": "[PKG] FW: 8.xx | Transformado de carpeta a PKG, probado en 12.70. A diferencia de otros, esta es la version EUR, LA CUAL SI TRAE ESPAÑOL En otros sitios solo estaba la versión HK que no traía textos en español ni inglés. Disfrútenlo, buen juego. | Créditos: Neversillo",
+      "sizeBytes": 7849052733,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.005, Neversillo)",
+          "url": "https://vikingfile.com/f/XUTwTNA8F5"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA89208",
       "title": "Xenoblade Chronicles 3: Switch 2 edition",
       "version": "1.4.1",
