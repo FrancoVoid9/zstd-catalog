@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA07370",
+      "title": "MADiSON",
+      "version": "v01.000",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/0516/Jo2Ml8Zp2063EwPKoJ54fTYt.jpg",
+      "description": "[PKG] FW: 4.xx | Créditos: A N G E L",
+      "sizeBytes": 3940632494,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000, A N G E L)",
+          "url": "https://vikingfile.com/f/GJYwC6GXSV"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA17232",
       "title": "Sniper Elite Resistance",
       "version": "v01.010",
