@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA89208",
+      "title": "Xenoblade Chronicles 3: Switch 2 edition",
+      "version": "1.4.1",
+      "format": "FFPKG",
+      "posterUrl": "",
+      "description": "[FFPKG] FW: 13.60 | Probado en 13.60 | Créditos: Nemurenai",
+      "sizeBytes": 35809289830,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "FFPKG - VikingFile (v1.4.1, Nemurenai)",
+          "url": "https://vikingfile.com/f/kUZ9OciUzr"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA07370",
       "title": "MADiSON",
       "version": "v01.000",
