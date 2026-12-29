@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA07570",
+      "title": "Mortal Kombat 1",
+      "version": "01.010.001",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1515/93797636f47b37b74e9d3740e17ae1306aaf539c7952a703.jpg",
+      "description": "[PKG] FW: 4.00+ | Créditos: High-Speed007 - Pippo26442999",
+      "sizeBytes": 151397597184,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - GoFile (v01.010.001, High-Speed007 – Pippo26442999)",
+          "url": "https://gofile.io/d/mlzEYhN8"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA24516",
       "title": "Mafia 3 Definitive Edition",
       "version": "v01.000.002",
