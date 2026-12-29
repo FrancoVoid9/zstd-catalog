@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA24516",
+      "title": "Mafia 3 Definitive Edition",
+      "version": "v01.000.002",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0807/0879956d0345a7fdc684b6eeb8a98e3581954d5f3d059b32.jpg",
+      "description": "[PKG] FW: 4.++ | Backport y DLC aplicados, Voces España Textos latinos | Créditos: Jota Aravena",
+      "sizeBytes": 53687091200,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.002, Jota Aravena)",
+          "url": "https://vikingfile.com/f/Gsb2cDqq8c"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA09771",
       "title": "Unicorn Overlord",
       "version": "v01.005",
