@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA25286",
+      "title": "Crimson Desert Enhanced",
+      "version": "v01.000.828",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/2006/e8f306c89efa555a13e4d3910dafda994a14b2355f342802.png",
+      "description": "[PKG] FW: 11.xx+ | Créditos: Jfcd1000",
+      "sizeBytes": 90838558310,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - datanodes.to (v01.000.828, Jfcd1000)",
+          "url": "https://datanodes.to/download?f=zvz7i6ffigxclikxgpgclta"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA07570",
       "title": "Mortal Kombat 1",
       "version": "01.010.001",
