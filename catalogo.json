@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA34547-2",
+      "title": "CONTROL Resonant",
+      "version": "v01.500.100",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2212/a30316cd25cb98a4942e75b4c612cdfead3cb10c008c55b9.jpg",
+      "description": "[PKG] FW: 12.xx+ | Update de diciembre en formato pgk region EUR | Créditos: Jfcd1000",
+      "sizeBytes": 91268055040,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - datanodes.to (v01.500.100, Jfcd1000)",
+          "url": "https://datanodes.to/download?f=zvz7i6ffigxclikxgpgclta"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA25286",
       "title": "Crimson Desert Enhanced",
       "version": "v01.000.828",
