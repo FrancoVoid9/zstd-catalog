@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99317",
+      "title": "Mario Kart 8 Deluxe",
+      "version": "v01",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4.xx+ | Incluye DLC | Créditos: Millo Go",
+      "sizeBytes": 16106127360,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - VikingFile (v01, Millo Go)",
+          "url": "https://vikingfile.com/f/A6eRChKmal"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA38500-3",
       "title": "Mario Kart World: Pit Stop",
       "version": "v01.003.001",
