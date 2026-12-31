@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA38500-3",
+      "title": "Mario Kart World: Pit Stop",
+      "version": "v01.003.001",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/2ebe6fa868c682fcd3d7c5bc866bc95697c02aa4c8f16dc2.jpg",
+      "description": "[PKG] FW: 13.20 | Probado en kstuff-ng 1.6 + shadowMount 1.7beta, el juego no presento cierres o crasheos y menus se ven completos. | Créditos: By Pippo26442999 & Scene",
+      "sizeBytes": 24696061952,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.003.001, By Pippo26442999 & Scene)",
+          "url": "https://vikingfile.com/f/WMcJBLCoIn"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA34547-2",
       "title": "CONTROL Resonant",
       "version": "v01.500.100",
