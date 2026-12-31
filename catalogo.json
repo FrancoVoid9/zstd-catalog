@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA99305",
+      "title": "The Legend Of Zelda Twilight Princess",
+      "version": "v01",
+      "format": "PORTS",
+      "posterUrl": "",
+      "description": "[PORTS] FW: 4xx+ | Cambio de idioma (Settings): el juego inicia en Portugués de Brasil (opción PT-BR) en el primer arranque. Español, Inglés, Francés y Alemán son 100% originales — cámbialo directamente desde el propio menú Settings del juego y tu elección se guarda para los próximos inicios. Touchpad =Settings | Créditos: Millo Go",
+      "sizeBytes": 3221225472,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "Ports - VikingFile (v01, Millo Go)",
+          "url": "https://vikingfile.com/f/jR5nacwfoI"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA99317",
       "title": "Mario Kart 8 Deluxe",
       "version": "v01",
