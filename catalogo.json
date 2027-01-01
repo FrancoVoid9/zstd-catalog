@@ -2,6 +2,22 @@
   "name": "Catálogo PS5 jailbreak",
   "packages": [
     {
+      "titleId": "PPSA16527",
+      "title": "SpongeBob SquarePants: The Cosmic Shake",
+      "version": "01.000.001",
+      "format": "PKG",
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1815/3fd1c928f1e126e73b38ad9e3a3089fa1dd226f9de7971da.jpg",
+      "description": "[PKG] FW: 7.00+ | Idiomas de-DE, en-GB, en-US, es-419, es-ES, fr-FR, id-ID, it-IT, ja-JP, ko-KR, pl-PL, pt-BR, pt-PT, ru-RU, zh-Hans, zh-Hant | Créditos: Gall3ta",
+      "sizeBytes": 7043746365,
+      "category": "game",
+      "downloadLinks": [
+        {
+          "name": "PKG - VikingFile (v01.000.001, Gall3ta)",
+          "url": "https://vikingfile.com/f/11PBLrRQWR"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA28502",
       "title": "Pure Pool Pro",
       "version": "v01.011.000",
